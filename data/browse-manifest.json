@@ -1,0 +1,3415 @@
+{
+  "records": 681,
+  "resources": 598,
+  "weeks": 83,
+  "groups": 261,
+  "events": 258,
+  "sitemapUrls": 963,
+  "paths": [
+    {
+      "name": "21_21 DESIGN SIGHT",
+      "url": "https://www.2121designsight.jp/en/",
+      "path": "browse/resources/21-21-design-sight-ho38qn/"
+    },
+    {
+      "name": "3daysofdesign",
+      "url": "https://www.3daysofdesign.dk/",
+      "path": "browse/weeks/3daysofdesign-wx4bre/"
+    },
+    {
+      "name": "4TU.Design United",
+      "url": "https://www.4tu.nl/du/",
+      "path": "browse/resources/4tu-design-united-1foy3gv/"
+    },
+    {
+      "name": "A+D Architecture and Design Museum",
+      "url": "https://aplusd.org/",
+      "path": "browse/resources/a-d-architecture-and-design-museum-1da9w4/"
+    },
+    {
+      "name": "Academy of Neuroscience for Architecture (ANFA)",
+      "url": "https://anfarch.org/",
+      "path": "browse/resources/academy-of-neuroscience-for-architecture-anfa-yzksa/"
+    },
+    {
+      "name": "ACC Art Books",
+      "url": "https://www.accartbooks.com/",
+      "path": "browse/resources/acc-art-books-175749l/"
+    },
+    {
+      "name": "ACE Mentor Program of America",
+      "url": "https://www.acementor.org/",
+      "path": "browse/resources/ace-mentor-program-of-america-1ccgtxm/"
+    },
+    {
+      "name": "ACM Digital Library",
+      "url": "https://dl.acm.org/",
+      "path": "browse/resources/acm-digital-library-v2k5tc/"
+    },
+    {
+      "name": "ACM SIGCHI",
+      "url": "https://sigchi.org/",
+      "path": "browse/resources/acm-sigchi-18jcocw/"
+    },
+    {
+      "name": "ADI Design Museum",
+      "url": "https://www.adidesignmuseum.org/en/",
+      "path": "browse/resources/adi-design-museum-cfi8zu/"
+    },
+    {
+      "name": "Adobe MAX",
+      "url": "https://www.adobe.com/max.html",
+      "path": "browse/resources/adobe-max-fu99u9/"
+    },
+    {
+      "name": "ADPList",
+      "url": "https://adplist.org/",
+      "path": "browse/resources/adplist-129lkem/"
+    },
+    {
+      "name": "Advanced Design",
+      "url": "https://advdes.org/",
+      "path": "browse/resources/advanced-design-18usbom/"
+    },
+    {
+      "name": "Aga Khan Documentation Center at MIT",
+      "url": "https://libraries.mit.edu/akdc/",
+      "path": "browse/resources/aga-khan-documentation-center-at-mit-xo4cvu/"
+    },
+    {
+      "name": "AI in Design 2026: Designer Fund",
+      "url": "https://designerfund.com/blog/ai-in-design-2026",
+      "path": "browse/resources/ai-in-design-2026-designer-fund-wqwzjv/"
+    },
+    {
+      "name": "AIA Conference on Architecture & Design",
+      "url": "https://www.aia.org/community/events/aia-conference-architecture-design",
+      "path": "browse/resources/aia-conference-on-architecture-design-1c9tk2i/"
+    },
+    {
+      "name": "AIA Mentoring",
+      "url": "https://www.aia.org/career-growth/mentoring",
+      "path": "browse/resources/aia-mentoring-jxarkj/"
+    },
+    {
+      "name": "AIGA",
+      "url": "https://www.aiga.org/",
+      "path": "browse/resources/aiga-eieskk/"
+    },
+    {
+      "name": "AIGA Design Conference",
+      "url": "https://www.aiga.org/design/aiga-design-conference",
+      "path": "browse/resources/aiga-design-conference-z3qoyb/"
+    },
+    {
+      "name": "AIGA Design Educators Community",
+      "url": "https://educators.aiga.org/",
+      "path": "browse/resources/aiga-design-educators-community-49p299/"
+    },
+    {
+      "name": "Album Cover Bank",
+      "url": "https://www.albumcoverbank.com/",
+      "path": "browse/resources/album-cover-bank-n2ibmv/"
+    },
+    {
+      "name": "Alliance Graphique Internationale (AGI)",
+      "url": "https://a-g-i.org/",
+      "path": "browse/resources/alliance-graphique-internationale-agi-14nra18/"
+    },
+    {
+      "name": "American College of Healthcare Architects (ACHA)",
+      "url": "https://www.healtharchitects.org/",
+      "path": "browse/resources/american-college-of-healthcare-architects-acha-1e2equg/"
+    },
+    {
+      "name": "American Concrete Institute (ACI)",
+      "url": "https://www.concrete.org/",
+      "path": "browse/resources/american-concrete-institute-aci-1yj9d5f/"
+    },
+    {
+      "name": "American Correctional Association (ACA)",
+      "url": "https://www.aca.org/",
+      "path": "browse/resources/american-correctional-association-aca-sdbh21/"
+    },
+    {
+      "name": "American Council of Engineering Companies (ACEC)",
+      "url": "https://www.acec.org/",
+      "path": "browse/resources/american-council-of-engineering-companies-acec-mc7r5m/"
+    },
+    {
+      "name": "American Institute of Aeronautics and Astronautics (AIAA)",
+      "url": "https://aiaa.org/",
+      "path": "browse/resources/american-institute-of-aeronautics-and-astronautics-aiaa-tu87hr/"
+    },
+    {
+      "name": "American Institute of Architects (AIA)",
+      "url": "https://www.aia.org/",
+      "path": "browse/resources/american-institute-of-architects-aia-ag98rb/"
+    },
+    {
+      "name": "American Society of Interior Designers (ASID)",
+      "url": "https://www.asid.org/",
+      "path": "browse/resources/american-society-of-interior-designers-asid-1gjvkut/"
+    },
+    {
+      "name": "American Society of Landscape Architects (ASLA)",
+      "url": "https://www.asla.org/",
+      "path": "browse/resources/american-society-of-landscape-architects-asla-17j922z/"
+    },
+    {
+      "name": "American Society of Mechanical Engineers (ASME)",
+      "url": "https://www.asme.org/",
+      "path": "browse/resources/american-society-of-mechanical-engineers-asme-vq3hj4/"
+    },
+    {
+      "name": "American Society of Plumbing Engineers (ASPE)",
+      "url": "https://aspe.org/",
+      "path": "browse/resources/american-society-of-plumbing-engineers-aspe-7kisfu/"
+    },
+    {
+      "name": "American Society of Theatre Consultants (ASTC)",
+      "url": "https://theatreconsultants.org/",
+      "path": "browse/resources/american-society-of-theatre-consultants-astc-1n9f2vy/"
+    },
+    {
+      "name": "Anchorage Design Week",
+      "url": "https://www.anchoragemuseum.org/programs/special-events/anchorage-design-week/",
+      "path": "browse/weeks/anchorage-design-week-1myf2b7/"
+    },
+    {
+      "name": "ANTICIPATE Cultural Foresight: Where Futures Meet People",
+      "url": "https://www.anticipate.dk/cultural-foresight",
+      "path": "browse/resources/anticipate-cultural-foresight-where-futures-meet-people-1op4j71/"
+    },
+    {
+      "name": "ANTICIPATE Megatrends 2025",
+      "url": "https://www.anticipate.dk/megatrends",
+      "path": "browse/resources/anticipate-megatrends-2025-yymoqr/"
+    },
+    {
+      "name": "ANTICIPATE Signals, Trends, Megatrends: How to Tell the Difference",
+      "url": "https://www.anticipate.dk/insights/signals-trends-megatrends-difference",
+      "path": "browse/resources/anticipate-signals-trends-megatrends-how-to-tell-the-difference-1u271ym/"
+    },
+    {
+      "name": "Anticipation Conference",
+      "url": "https://anticipationconference.net/",
+      "path": "browse/resources/anticipation-conference-s4cip5/"
+    },
+    {
+      "name": "Arabic Design Archive",
+      "url": "https://www.arabicdesignarchive.com/",
+      "path": "browse/resources/arabic-design-archive-1pegzjl/"
+    },
+    {
+      "name": "Arbeitskreis Provenienzforschung",
+      "url": "https://www.arbeitskreis-provenienzforschung.org/en/about-us/",
+      "path": "browse/resources/arbeitskreis-provenienzforschung-uca481/"
+    },
+    {
+      "name": "Architectural Engineering Institute (AEI), ASCE",
+      "url": "https://www.asce.org/communities/institutes-and-technical-groups/architectural-engineering-institute/",
+      "path": "browse/resources/architectural-engineering-institute-aei-asce-rq761g/"
+    },
+    {
+      "name": "Architectural League of New York",
+      "url": "https://archleague.org/",
+      "path": "browse/resources/architectural-league-of-new-york-tsu0w0/"
+    },
+    {
+      "name": "Architecture & Design Museum Helsinki",
+      "url": "https://admuseo.fi/en/",
+      "path": "browse/resources/architecture-design-museum-helsinki-1qqjpxe/"
+    },
+    {
+      "name": "Architecture 2030: Educational Resources",
+      "url": "https://www.architecture2030.org/education/",
+      "path": "browse/resources/architecture-2030-educational-resources-qubl0n/"
+    },
+    {
+      "name": "Archivo Gráfico Venezuela",
+      "url": "https://archivografico.org/",
+      "path": "browse/resources/archivo-grafico-venezuela-jsp2qq/"
+    },
+    {
+      "name": "Archnet",
+      "url": "https://www.archnet.org/",
+      "path": "browse/resources/archnet-1a7xmap/"
+    },
+    {
+      "name": "Arctic Design Week",
+      "url": "https://www.arcticdesignweek.fi/en/",
+      "path": "browse/weeks/arctic-design-week-1k9zsl1/"
+    },
+    {
+      "name": "Art Basel",
+      "url": "https://www.artbasel.com/",
+      "path": "browse/resources/art-basel-tz3k0b/"
+    },
+    {
+      "name": "Art Institute of Chicago Open Collection",
+      "url": "https://www.artic.edu/collection",
+      "path": "browse/resources/art-institute-of-chicago-open-collection-t2gval/"
+    },
+    {
+      "name": "Arts at CERN",
+      "url": "https://arts.cern/",
+      "path": "browse/resources/arts-at-cern-vn7uy7/"
+    },
+    {
+      "name": "Artvee",
+      "url": "https://artvee.com/",
+      "path": "browse/resources/artvee-1du717n/"
+    },
+    {
+      "name": "arXiv",
+      "url": "https://arxiv.org/",
+      "path": "browse/resources/arxiv-187t0ox/"
+    },
+    {
+      "name": "ASHRAE",
+      "url": "https://www.ashrae.org/",
+      "path": "browse/resources/ashrae-1pr7912/"
+    },
+    {
+      "name": "Asia Art Archive Research Collections",
+      "url": "https://aaa.org.hk/en/collections/",
+      "path": "browse/resources/asia-art-archive-research-collections-1vzpgxj/"
+    },
+    {
+      "name": "AskNature: Biomimicry Knowledge Base",
+      "url": "https://asknature.org/",
+      "path": "browse/resources/asknature-biomimicry-knowledge-base-39q8el/"
+    },
+    {
+      "name": "Assemblage",
+      "url": "https://assemblage.rocks/",
+      "path": "browse/resources/assemblage-oq5vov/"
+    },
+    {
+      "name": "Association of Illustrators",
+      "url": "https://theaoi.com/",
+      "path": "browse/resources/association-of-illustrators-qbx9b8/"
+    },
+    {
+      "name": "Association of Professional Futurists",
+      "url": "https://www.profuturists.org/",
+      "path": "browse/resources/association-of-professional-futurists-k7h9y6/"
+    },
+    {
+      "name": "ASTM International",
+      "url": "https://www.astm.org/",
+      "path": "browse/resources/astm-international-lf4h1b/"
+    },
+    {
+      "name": "Atlanta Design Festival",
+      "url": "https://atlantadesignfestival.net/",
+      "path": "browse/weeks/atlanta-design-festival-82jwpb/"
+    },
+    {
+      "name": "ATLAS.ti",
+      "url": "https://atlasti.com/",
+      "path": "browse/resources/atlas-ti-1ngg4im/"
+    },
+    {
+      "name": "ATypI Conference",
+      "url": "https://atypi.org/conferences-events/",
+      "path": "browse/resources/atypi-conference-1i99pwa/"
+    },
+    {
+      "name": "ATypI: Association Typographique Internationale",
+      "url": "https://atypi.org/",
+      "path": "browse/resources/atypi-association-typographique-internationale-1wgtjsa/"
+    },
+    {
+      "name": "Auburn Rural Studio: Front Porch Initiative",
+      "url": "https://frontporch.ruralstudio.org/",
+      "path": "browse/resources/auburn-rural-studio-front-porch-initiative-omq6vu/"
+    },
+    {
+      "name": "Audio Engineering Society (AES)",
+      "url": "https://aes.org/",
+      "path": "browse/resources/audio-engineering-society-aes-volnze/"
+    },
+    {
+      "name": "Austin Forum on Technology & Society: Public Programs and Archive",
+      "url": "https://www.austinforum.org/events-archive",
+      "path": "browse/resources/austin-forum-on-technology-society-public-programs-and-archive-v27sd3/"
+    },
+    {
+      "name": "Australian Institute of Architects",
+      "url": "https://www.architecture.com.au/",
+      "path": "browse/resources/australian-institute-of-architects-65u1m4/"
+    },
+    {
+      "name": "Australian Institute of Architects National Mentoring Program",
+      "url": "https://www.architecture.com.au/cpd/national-mentoring-program",
+      "path": "browse/resources/australian-institute-of-architects-national-mentoring-program-1pmq41n/"
+    },
+    {
+      "name": "Autodesk: State of Design & Make Research",
+      "url": "https://www.autodesk.com/design-make/research",
+      "path": "browse/resources/autodesk-state-of-design-make-research-tst3m0/"
+    },
+    {
+      "name": "AVIXA: Audiovisual and Integrated Experience Association",
+      "url": "https://www.avixa.org/",
+      "path": "browse/resources/avixa-audiovisual-and-integrated-experience-association-nkbn0v/"
+    },
+    {
+      "name": "Awagami Factory",
+      "url": "https://awagami.com/",
+      "path": "browse/resources/awagami-factory-o96y5d/"
+    },
+    {
+      "name": "B Lab",
+      "url": "https://www.bcorporation.net/en-us/",
+      "path": "browse/resources/b-lab-r72req/"
+    },
+    {
+      "name": "Bangkok Design Week",
+      "url": "https://www.bangkokdesignweek.com/bkkdw2027",
+      "path": "browse/weeks/bangkok-design-week-83cr10/"
+    },
+    {
+      "name": "Barcelona Design Week",
+      "url": "https://barcelonadesignweek.com/en/",
+      "path": "browse/weeks/barcelona-design-week-12qv4bd/"
+    },
+    {
+      "name": "Bauhaus Dessau Foundation Collection",
+      "url": "https://bauhaus-dessau.de/en/institution/collection/",
+      "path": "browse/resources/bauhaus-dessau-foundation-collection-4fbast/"
+    },
+    {
+      "name": "Bauhaus-Archiv / Museum für Gestaltung",
+      "url": "https://www.bauhaus.de/en/",
+      "path": "browse/resources/bauhaus-archiv-museum-fur-gestaltung-aocga2/"
+    },
+    {
+      "name": "BEDA: Bureau of European Design Associations",
+      "url": "https://beda.org/",
+      "path": "browse/resources/beda-bureau-of-european-design-associations-1uyptoh/"
+    },
+    {
+      "name": "Beijing Design Week",
+      "url": "https://www.worlddesignweeks.org/members/beijing-design-week",
+      "path": "browse/weeks/beijing-design-week-b9t147/"
+    },
+    {
+      "name": "Berlin Design Week",
+      "url": "https://berlindesignweek.com/en/",
+      "path": "browse/weeks/berlin-design-week-1x0orqs/"
+    },
+    {
+      "name": "Berlin Science Week",
+      "url": "https://berlinscienceweek.com/",
+      "path": "browse/resources/berlin-science-week-ip70es/"
+    },
+    {
+      "name": "Bi-City Biennale of Urbanism/Architecture (Shenzhen)",
+      "url": "https://www.uabb-sz.com/en",
+      "path": "browse/resources/bi-city-biennale-of-urbanism-architecture-shenzhen-1p6jktq/"
+    },
+    {
+      "name": "Biennale Architettura: Venice Architecture Biennale",
+      "url": "https://www.labiennale.org/en/architecture/2027",
+      "path": "browse/resources/biennale-architettura-venice-architecture-biennale-1rh5ewa/"
+    },
+    {
+      "name": "Biennale Arte (Venice Art Biennale)",
+      "url": "https://www.labiennale.org/en/art/2026",
+      "path": "browse/resources/biennale-arte-venice-art-biennale-xhny5p/"
+    },
+    {
+      "name": "Biennale Internationale Design Saint-Étienne",
+      "url": "https://www.biennale-design.com/saint-etienne/2025/en/",
+      "path": "browse/resources/biennale-internationale-design-saint-etienne-onp22h/"
+    },
+    {
+      "name": "Biennale of Sydney",
+      "url": "https://www.biennaleofsydney.art/",
+      "path": "browse/resources/biennale-of-sydney-5n97p8/"
+    },
+    {
+      "name": "Biennial of Design Ljubljana (BIO)",
+      "url": "https://www.bio.si/en",
+      "path": "browse/resources/biennial-of-design-ljubljana-bio-1gfoep/"
+    },
+    {
+      "name": "BigLAM: BigScience Libraries, Archives and Museums",
+      "url": "https://huggingface.co/biglam",
+      "path": "browse/resources/biglam-bigscience-libraries-archives-and-museums-mxsscd/"
+    },
+    {
+      "name": "Biodesign Challenge",
+      "url": "https://www.biodesignchallenge.org/",
+      "path": "browse/resources/biodesign-challenge-1rfiuqx/"
+    },
+    {
+      "name": "Biosphere Futures",
+      "url": "https://biospherefutures.net/",
+      "path": "browse/resources/biosphere-futures-vcha8z/"
+    },
+    {
+      "name": "Birmingham Design Festival",
+      "url": "https://birminghamdesignfestival.org.uk/",
+      "path": "browse/weeks/birmingham-design-festival-uumeh9/"
+    },
+    {
+      "name": "Black Architects and Interior Designers Association (BAIDA)",
+      "url": "https://www.baida.ca/",
+      "path": "browse/resources/black-architects-and-interior-designers-association-baida-xmi72r/"
+    },
+    {
+      "name": "Blick Art Materials",
+      "url": "https://www.dickblick.com/",
+      "path": "browse/resources/blick-art-materials-jhqw7x/"
+    },
+    {
+      "name": "Board of Innovation",
+      "url": "https://www.boardofinnovation.com/tools/",
+      "path": "browse/resources/board-of-innovation-iy8ipv/"
+    },
+    {
+      "name": "Bogotá Design Festival",
+      "url": "https://www.bogotadesignfestival.co/",
+      "path": "browse/weeks/bogota-design-festival-b14dv4/"
+    },
+    {
+      "name": "BRAFA Art Fair",
+      "url": "https://www.brafa.art/en",
+      "path": "browse/resources/brafa-art-fair-yxp6qs/"
+    },
+    {
+      "name": "Branches from the Same Tree: National Academies",
+      "url": "https://www.nationalacademies.org/read/24988/chapter/1",
+      "path": "browse/resources/branches-from-the-same-tree-national-academies-cmxzp0/"
+    },
+    {
+      "name": "Bread and Heart Festival",
+      "url": "https://breadandheartfestival.al/",
+      "path": "browse/resources/bread-and-heart-festival-zs7fyf/"
+    },
+    {
+      "name": "British Council Cultural Relations and Development",
+      "url": "https://www.britishcouncil.org/sites/default/files/20240522_cultural_relations_development_report_pdf_v.02_0.pdf",
+      "path": "browse/resources/british-council-cultural-relations-and-development-110el1d/"
+    },
+    {
+      "name": "British Council Global Perceptions 2023",
+      "url": "https://www.britishcouncil.org/sites/default/files/global_perceptions_2023_how_18-34_year_olds_see_the_uk_and_the_world.pdf",
+      "path": "browse/resources/british-council-global-perceptions-2023-mop8sh/"
+    },
+    {
+      "name": "British Library Endangered Archives Programme",
+      "url": "https://eap.bl.uk/",
+      "path": "browse/resources/british-library-endangered-archives-programme-1mabq7f/"
+    },
+    {
+      "name": "British Museum Collection Online",
+      "url": "https://www.britishmuseum.org/collection",
+      "path": "browse/resources/british-museum-collection-online-afl899/"
+    },
+    {
+      "name": "Bucharest Design Festival",
+      "url": "https://www.institute.ro/bucharestdesignfestival",
+      "path": "browse/weeks/bucharest-design-festival-1q995kz/"
+    },
+    {
+      "name": "Building Commissioning Certification Board (BCCB)",
+      "url": "https://bccbonline.org/",
+      "path": "browse/resources/building-commissioning-certification-board-bccb-1mzen8c/"
+    },
+    {
+      "name": "Business of Design Week",
+      "url": "https://www.bodw.com/en/",
+      "path": "browse/weeks/business-of-design-week-18n6h23/"
+    },
+    {
+      "name": "Cairo Design Week",
+      "url": "https://cairodesignweek.net/",
+      "path": "browse/weeks/cairo-design-week-u176q6/"
+    },
+    {
+      "name": "Cambridge Inclusive Design Toolkit",
+      "url": "https://www.inclusivedesigntoolkit.com/",
+      "path": "browse/resources/cambridge-inclusive-design-toolkit-8qnh2d/"
+    },
+    {
+      "name": "CAMP Center for Architecture and Metropolitan Planning",
+      "url": "https://praha.camp/",
+      "path": "browse/resources/camp-center-for-architecture-and-metropolitan-planning-1vvudg4/"
+    },
+    {
+      "name": "Canadian Centre for Architecture",
+      "url": "https://www.cca.qc.ca/en/",
+      "path": "browse/resources/canadian-centre-for-architecture-hvpzq1/"
+    },
+    {
+      "name": "Caracas Design Week",
+      "url": "https://www.worlddesignweeks.org/members/caracas-design-week",
+      "path": "browse/weeks/caracas-design-week-a53b4b/"
+    },
+    {
+      "name": "CASCA Archive",
+      "url": "https://casca-archive.org/",
+      "path": "browse/resources/casca-archive-1jlqge5/"
+    },
+    {
+      "name": "Cave Bureau",
+      "url": "https://www.cave.co.ke/",
+      "path": "browse/resources/cave-bureau-1fql28z/"
+    },
+    {
+      "name": "Center for Book Arts",
+      "url": "https://centerforbookarts.org/",
+      "path": "browse/resources/center-for-book-arts-ljc0yq/"
+    },
+    {
+      "name": "Center for Health Design",
+      "url": "https://www.healthdesign.org/",
+      "path": "browse/resources/center-for-health-design-16ezt7y/"
+    },
+    {
+      "name": "Center for Urban Pedagogy (CUP)",
+      "url": "https://welcometocup.org/",
+      "path": "browse/resources/center-for-urban-pedagogy-cup-1sdanc2/"
+    },
+    {
+      "name": "ceramic brussels",
+      "url": "https://www.ceramic.brussels/en/",
+      "path": "browse/resources/ceramic-brussels-ks86d5/"
+    },
+    {
+      "name": "CERN Open Data Portal",
+      "url": "https://opendata.cern.ch/",
+      "path": "browse/resources/cern-open-data-portal-4ho2gm/"
+    },
+    {
+      "name": "Chain Drain: Built Environment White Paper and Research Database",
+      "url": "https://www.bryanboyer.com/chaindrain/",
+      "path": "browse/resources/chain-drain-built-environment-white-paper-and-research-database-9h7z92/"
+    },
+    {
+      "name": "Chartered Society of Designers",
+      "url": "https://www.csd.org.uk/",
+      "path": "browse/resources/chartered-society-of-designers-1xzmnp2/"
+    },
+    {
+      "name": "Checklist Design",
+      "url": "https://www.checklist.design/",
+      "path": "browse/resources/checklist-design-edbjlm/"
+    },
+    {
+      "name": "CHEMARTS (Aalto University)",
+      "url": "https://chemarts.aalto.fi/",
+      "path": "browse/resources/chemarts-aalto-university-ylsrdo/"
+    },
+    {
+      "name": "Chengdu Creativity & Design Week",
+      "url": "https://www.worlddesignweeks.org/members/chengdu-creativity-design-week",
+      "path": "browse/weeks/chengdu-creativity-design-week-zgi4g/"
+    },
+    {
+      "name": "Chiang Mai Design Week",
+      "url": "https://www.worlddesignweeks.org/members/chiang-mai-design-week",
+      "path": "browse/weeks/chiang-mai-design-week-1pwid99/"
+    },
+    {
+      "name": "Chicago Architecture Biennial",
+      "url": "https://chicagoarchitecturebiennial.org/",
+      "path": "browse/resources/chicago-architecture-biennial-bumwa4/"
+    },
+    {
+      "name": "Chicago Athenaeum",
+      "url": "https://www.chicagoathenaeum.org/",
+      "path": "browse/resources/chicago-athenaeum-16xyudy/"
+    },
+    {
+      "name": "Chris Woebken Studio",
+      "url": "https://chriswoebken.com/",
+      "path": "browse/resources/chris-woebken-studio-1cq48am/"
+    },
+    {
+      "name": "CIFF Shanghai",
+      "url": "https://www.ciff-sh.com/2026/",
+      "path": "browse/resources/ciff-shanghai-8op664/"
+    },
+    {
+      "name": "CIID Pop-up Schools",
+      "url": "https://www.ciid.dk/pop-up-schools",
+      "path": "browse/resources/ciid-pop-up-schools-1jz5x0n/"
+    },
+    {
+      "name": "Civic Tech Field Guide",
+      "url": "https://civictech.guide/",
+      "path": "browse/resources/civic-tech-field-guide-157tvnn/"
+    },
+    {
+      "name": "Collaborative Foresight: Major Research Trajectories and Future Research Agenda (2026)",
+      "url": "https://cris.vtt.fi/en/publications/collaborative-foresight-major-research-trajectories-and-future-re/",
+      "path": "browse/resources/collaborative-foresight-major-research-trajectories-and-future-research-agenda-2026-11b8ce9/"
+    },
+    {
+      "name": "COLLECTIBLE",
+      "url": "https://collectible.design/",
+      "path": "browse/resources/collectible-118sjkp/"
+    },
+    {
+      "name": "College Art Association (CAA)",
+      "url": "https://www.collegeart.org/",
+      "path": "browse/resources/college-art-association-caa-tabdk0/"
+    },
+    {
+      "name": "Commercial Real Estate Development Association (CREDA, formerly NAIOP)",
+      "url": "https://www.credaglobal.org/",
+      "path": "browse/resources/commercial-real-estate-development-association-creda-formerly-naiop-adxbjc/"
+    },
+    {
+      "name": "Complexity Explorer: Santa Fe Institute",
+      "url": "https://www.complexityexplorer.org/courses/",
+      "path": "browse/resources/complexity-explorer-santa-fe-institute-1r5ajtc/"
+    },
+    {
+      "name": "Connected Papers",
+      "url": "https://www.connectedpapers.com/",
+      "path": "browse/resources/connected-papers-1bmbu1l/"
+    },
+    {
+      "name": "Consensus",
+      "url": "https://consensus.app/",
+      "path": "browse/resources/consensus-8vrvc9/"
+    },
+    {
+      "name": "Construction Management Association of America (CMAA)",
+      "url": "https://www.cmaanet.org/",
+      "path": "browse/resources/construction-management-association-of-america-cmaa-15t7ia7/"
+    },
+    {
+      "name": "Construction Specifications Institute (CSI)",
+      "url": "https://www.csiresources.org/",
+      "path": "browse/resources/construction-specifications-institute-csi-1v22yio/"
+    },
+    {
+      "name": "Cooper Hewitt, Smithsonian Design Museum",
+      "url": "https://www.cooperhewitt.org/",
+      "path": "browse/resources/cooper-hewitt-smithsonian-design-museum-m9e5hd/"
+    },
+    {
+      "name": "Copenhagen Architecture Biennial",
+      "url": "https://www.cafx.dk/biennial/biennial-home",
+      "path": "browse/resources/copenhagen-architecture-biennial-2sbmus/"
+    },
+    {
+      "name": "Copenhagen Institute for Futures Studies (CIFS)",
+      "url": "https://www.cifs.dk/",
+      "path": "browse/resources/copenhagen-institute-for-futures-studies-cifs-vj8556/"
+    },
+    {
+      "name": "Copenhagen Institute for Futures Studies: Megatrends 2026",
+      "url": "https://www.cifs.dk/read-listen/reports-knowledge/megatrends",
+      "path": "browse/resources/copenhagen-institute-for-futures-studies-megatrends-2026-s3s4l6/"
+    },
+    {
+      "name": "Copenhagen Institute of Interaction Design (CIID)",
+      "url": "https://www.ciid.dk/interaction-design-programme",
+      "path": "browse/resources/copenhagen-institute-of-interaction-design-ciid-1enrrsy/"
+    },
+    {
+      "name": "CORE Open Access Research",
+      "url": "https://core.ac.uk/",
+      "path": "browse/resources/core-open-access-research-1ovo8y6/"
+    },
+    {
+      "name": "CoreNet Global",
+      "url": "https://www.corenetglobal.org/",
+      "path": "browse/resources/corenet-global-qfidd3/"
+    },
+    {
+      "name": "Cornell University Library Digital Collections",
+      "url": "https://digital.library.cornell.edu/",
+      "path": "browse/resources/cornell-university-library-digital-collections-qkr3sv/"
+    },
+    {
+      "name": "Cradle to Cradle Products Innovation Institute",
+      "url": "https://c2ccertified.org/",
+      "path": "browse/resources/cradle-to-cradle-products-innovation-institute-tma3oy/"
+    },
+    {
+      "name": "Craft Industry Alliance",
+      "url": "https://craftindustryalliance.org/",
+      "path": "browse/resources/craft-industry-alliance-gv73ds/"
+    },
+    {
+      "name": "Crafts Council (UK)",
+      "url": "https://www.craftscouncil.org.uk/",
+      "path": "browse/resources/crafts-council-uk-18cvwfq/"
+    },
+    {
+      "name": "Cranbrook Art Museum",
+      "url": "https://cranbrookartmuseum.org/",
+      "path": "browse/resources/cranbrook-art-museum-fgzh0d/"
+    },
+    {
+      "name": "Creative Dialogues",
+      "url": "https://creativedialogues.co/",
+      "path": "browse/resources/creative-dialogues-1xfujnv/"
+    },
+    {
+      "name": "Creative Industries Policy and Evidence Centre (Creative PEC)",
+      "url": "https://pec.ac.uk/",
+      "path": "browse/resources/creative-industries-policy-and-evidence-centre-creative-pec-oq026j/"
+    },
+    {
+      "name": "Creative Mentor Network",
+      "url": "https://www.creativementornetwork.org/",
+      "path": "browse/resources/creative-mentor-network-1pbkutm/"
+    },
+    {
+      "name": "CreativePro Week",
+      "url": "https://creativeproweek.com/",
+      "path": "browse/resources/creativepro-week-18v23yi/"
+    },
+    {
+      "name": "CREW Network",
+      "url": "https://crewnetwork.org/",
+      "path": "browse/resources/crew-network-o26nrw/"
+    },
+    {
+      "name": "Crossref",
+      "url": "https://www.crossref.org/",
+      "path": "browse/resources/crossref-1jb4r1l/"
+    },
+    {
+      "name": "Cubic Journal",
+      "url": "https://cubicjournal.org/",
+      "path": "browse/resources/cubic-journal-we9wak/"
+    },
+    {
+      "name": "Culturalyst Dallas",
+      "url": "https://dallas.culturalyst.com/explore",
+      "path": "browse/resources/culturalyst-dallas-gxn6wi/"
+    },
+    {
+      "name": "Cumulus Association",
+      "url": "https://cumulusassociation.org/",
+      "path": "browse/resources/cumulus-association-1sr59g4/"
+    },
+    {
+      "name": "Cumulus Conference",
+      "url": "https://cumulusassociation.org/events/cumulus-conferences",
+      "path": "browse/resources/cumulus-conference-kscsru/"
+    },
+    {
+      "name": "Czech Design Week",
+      "url": "https://www.worlddesignweeks.org/members/czech-design-week",
+      "path": "browse/weeks/czech-design-week-128ubmy/"
+    },
+    {
+      "name": "d_archive",
+      "url": "https://darchive.io/",
+      "path": "browse/resources/d-archive-1wjsz17/"
+    },
+    {
+      "name": "d.mba",
+      "url": "https://d.mba/",
+      "path": "browse/resources/d-mba-1kvwibj/"
+    },
+    {
+      "name": "D&AD",
+      "url": "https://www.dandad.org/",
+      "path": "browse/resources/d-ad-5x49my/"
+    },
+    {
+      "name": "Dallas Design Week",
+      "url": "https://www.dallasmarketcenter.com/calendar/",
+      "path": "browse/weeks/dallas-design-week-1j8maa0/"
+    },
+    {
+      "name": "Dallas Makerspace",
+      "url": "https://dallasmakerspace.org/",
+      "path": "browse/resources/dallas-makerspace-1vko6oc/"
+    },
+    {
+      "name": "Dalton Maag",
+      "url": "https://www.daltonmaag.com/",
+      "path": "browse/resources/dalton-maag-1mj8abn/"
+    },
+    {
+      "name": "Danish Architecture Center",
+      "url": "https://dac.dk/en",
+      "path": "browse/resources/danish-architecture-center-ry2rzl/"
+    },
+    {
+      "name": "Danish Design Center",
+      "url": "https://ddc.dk/",
+      "path": "browse/resources/danish-design-center-1thii3b/"
+    },
+    {
+      "name": "DARIAH-EU",
+      "url": "https://www.dariah.eu/",
+      "path": "browse/resources/dariah-eu-1m114gr/"
+    },
+    {
+      "name": "Data & Society Research Institute",
+      "url": "https://datasociety.net/",
+      "path": "browse/resources/data-society-research-institute-sd85pi/"
+    },
+    {
+      "name": "Data Vandals Newsstand: Survey Results",
+      "url": "https://datavandals.com/newsstand-survey-results",
+      "path": "browse/resources/data-vandals-newsstand-survey-results-1e9jdve/"
+    },
+    {
+      "name": "Data Visualization Society: Outlier Archive",
+      "url": "https://datavisualizationsociety.org/outlier/",
+      "path": "browse/resources/data-visualization-society-outlier-archive-1ne0v6s/"
+    },
+    {
+      "name": "Datawrapper",
+      "url": "https://www.datawrapper.de/",
+      "path": "browse/resources/datawrapper-nzd9u2/"
+    },
+    {
+      "name": "DC Design Week",
+      "url": "https://www.dcdesignweek.org/",
+      "path": "browse/weeks/dc-design-week-1isdt6f/"
+    },
+    {
+      "name": "Decorex Africa",
+      "url": "https://www.decorex.co.za/",
+      "path": "browse/resources/decorex-africa-17n542l/"
+    },
+    {
+      "name": "Decorex London",
+      "url": "https://www.decorex.com/",
+      "path": "browse/resources/decorex-london-rfjk79/"
+    },
+    {
+      "name": "Design & Technology Association",
+      "url": "https://www.designtechnology.org.uk/",
+      "path": "browse/resources/design-technology-association-1x650am/"
+    },
+    {
+      "name": "Design Better",
+      "url": "https://designbetter.com/",
+      "path": "browse/resources/design-better-1a2xa0y/"
+    },
+    {
+      "name": "Design Council",
+      "url": "https://www.designcouncil.org.uk/",
+      "path": "browse/resources/design-council-1pwvqrp/"
+    },
+    {
+      "name": "Design Doha Biennial",
+      "url": "https://designdoha.org.qa/en/biennial/",
+      "path": "browse/weeks/design-doha-biennial-1qkk3p4/"
+    },
+    {
+      "name": "Design Economy 2026: Design Council",
+      "url": "https://www.designcouncil.org.uk/our-work/design-economy/",
+      "path": "browse/resources/design-economy-2026-design-council-mftj2y/"
+    },
+    {
+      "name": "Design Fest Gent",
+      "url": "https://www.designfestgent.be/en/home",
+      "path": "browse/weeks/design-fest-gent-1amq616/"
+    },
+    {
+      "name": "Design for Good",
+      "url": "https://www.designforgood.org/",
+      "path": "browse/resources/design-for-good-12rl10c/"
+    },
+    {
+      "name": "Design Futures Aotearoa",
+      "url": "https://www.designfutures.nz/",
+      "path": "browse/resources/design-futures-aotearoa-10l10pe/"
+    },
+    {
+      "name": "Design History Society",
+      "url": "https://www.designhistorysociety.org/",
+      "path": "browse/resources/design-history-society-1bb84wq/"
+    },
+    {
+      "name": "Design Incubation",
+      "url": "https://designincubation.com/",
+      "path": "browse/resources/design-incubation-432r18/"
+    },
+    {
+      "name": "Design Indaba Archive",
+      "url": "https://www.designindaba.com/archive",
+      "path": "browse/resources/design-indaba-archive-qd8rss/"
+    },
+    {
+      "name": "Design Issues (MIT Press)",
+      "url": "https://direct.mit.edu/desi",
+      "path": "browse/resources/design-issues-mit-press-1368hst/"
+    },
+    {
+      "name": "Design Justice Network",
+      "url": "https://designjustice.org/resources-overview",
+      "path": "browse/resources/design-justice-network-1cudv39/"
+    },
+    {
+      "name": "Design Management Institute (DMI)",
+      "url": "https://www.dmi.org/",
+      "path": "browse/resources/design-management-institute-dmi-195cipe/"
+    },
+    {
+      "name": "Design Miami",
+      "url": "https://designmiami.com/",
+      "path": "browse/resources/design-miami-wswb5h/"
+    },
+    {
+      "name": "Design Mumbai",
+      "url": "https://designmumbai.com/",
+      "path": "browse/resources/design-mumbai-hxi7q1/"
+    },
+    {
+      "name": "Design Mumbai",
+      "url": "https://designmumbai.com/",
+      "path": "browse/weeks/design-mumbai-hxi7q1/"
+    },
+    {
+      "name": "Design Museum Brussels",
+      "url": "https://designmuseum.brussels/en/",
+      "path": "browse/resources/design-museum-brussels-ib3z1c/"
+    },
+    {
+      "name": "Design Museum Gent",
+      "url": "https://designmuseumgent.be/en/",
+      "path": "browse/resources/design-museum-gent-1xx507e/"
+    },
+    {
+      "name": "Design Museum London",
+      "url": "https://designmuseum.org/",
+      "path": "browse/resources/design-museum-london-3e884p/"
+    },
+    {
+      "name": "Design Principles",
+      "url": "https://principles.design/",
+      "path": "browse/resources/design-principles-1068woe/"
+    },
+    {
+      "name": "Design Research Collective (Carnegie Mellon University)",
+      "url": "https://cmudrc.github.io/",
+      "path": "browse/resources/design-research-collective-carnegie-mellon-university-2bcy72/"
+    },
+    {
+      "name": "Design Research Society",
+      "url": "https://www.designresearchsociety.org/",
+      "path": "browse/resources/design-research-society-10758g5/"
+    },
+    {
+      "name": "Design Research Society Digital Library",
+      "url": "https://dl.designresearchsociety.org/",
+      "path": "browse/resources/design-research-society-digital-library-12t0oxo/"
+    },
+    {
+      "name": "Design Research Society: Special Interest Groups",
+      "url": "https://www.designresearchsociety.org/cpages/sigs",
+      "path": "browse/resources/design-research-society-special-interest-groups-1dxewbp/"
+    },
+    {
+      "name": "Design Science (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/journals/design-science",
+      "path": "browse/resources/design-science-cambridge-university-press-16fsmby/"
+    },
+    {
+      "name": "Design Shanghai",
+      "url": "https://www.designshanghai.com/shanghai-homepage",
+      "path": "browse/resources/design-shanghai-jwlwhm/"
+    },
+    {
+      "name": "Design Singapore",
+      "url": "https://designsingapore.org/",
+      "path": "browse/resources/design-singapore-adpflj/"
+    },
+    {
+      "name": "Design System Checklist",
+      "url": "https://www.designsystemchecklist.com/",
+      "path": "browse/resources/design-system-checklist-gvath6/"
+    },
+    {
+      "name": "Design System News",
+      "url": "https://news.design.systems/",
+      "path": "browse/resources/design-system-news-1nrwh1w/"
+    },
+    {
+      "name": "Design Tactics",
+      "url": "https://ridd.substack.com/",
+      "path": "browse/resources/design-tactics-tw1v9n/"
+    },
+    {
+      "name": "Design Trust for Public Space",
+      "url": "https://www.designtrust.org/",
+      "path": "browse/resources/design-trust-for-public-space-120dqv0/"
+    },
+    {
+      "name": "Design Week Lagos",
+      "url": "https://designweeklagos.com/",
+      "path": "browse/weeks/design-week-lagos-1cqk4vq/"
+    },
+    {
+      "name": "Design Week Mexico",
+      "url": "https://designweekmexico.com/en/",
+      "path": "browse/weeks/design-week-mexico-v9f7vj/"
+    },
+    {
+      "name": "Design Week POA",
+      "url": "https://www.designweekpoa.com/",
+      "path": "browse/weeks/design-week-poa-1hsyudr/"
+    },
+    {
+      "name": "Design Week Santiago",
+      "url": "https://www.worlddesignweeks.org/members/design-week-santiago-5129d",
+      "path": "browse/weeks/design-week-santiago-vs1vgt/"
+    },
+    {
+      "name": "Design Week South Africa",
+      "url": "https://designweeksouthafrica.com/",
+      "path": "browse/weeks/design-week-south-africa-1fy3ljx/"
+    },
+    {
+      "name": "Design-Build Institute of America (DBIA)",
+      "url": "https://dbia.org/",
+      "path": "browse/resources/design-build-institute-of-america-dbia-1h1y0bz/"
+    },
+    {
+      "name": "DESIGNART TOKYO",
+      "url": "https://www.designart.jp/en/",
+      "path": "browse/weeks/designart-tokyo-1ujf263/"
+    },
+    {
+      "name": "DesignBlok: Prague International Design Festival",
+      "url": "https://www.designblok.cz/en/",
+      "path": "browse/weeks/designblok-prague-international-design-festival-1grrw2d/"
+    },
+    {
+      "name": "Designer Fund",
+      "url": "https://designerfund.com/",
+      "path": "browse/resources/designer-fund-1rsirn8/"
+    },
+    {
+      "name": "Designers' Saturday Oslo",
+      "url": "https://www.designerssaturday.no/en",
+      "path": "browse/weeks/designers-saturday-oslo-1bre25n/"
+    },
+    {
+      "name": "DesignMarch",
+      "url": "https://www.honnunarmidstod.is/en/honnunarmars",
+      "path": "browse/weeks/designmarch-de9qrz/"
+    },
+    {
+      "name": "DesignMeets",
+      "url": "https://designmeets.ca/",
+      "path": "browse/resources/designmeets-66gr5r/"
+    },
+    {
+      "name": "Designmuseum Danmark",
+      "url": "https://designmuseum.dk/en/",
+      "path": "browse/resources/designmuseum-danmark-1dzuz50/"
+    },
+    {
+      "name": "DESIGNTIDE TOKYO",
+      "url": "https://designtide.tokyo/en/",
+      "path": "browse/weeks/designtide-tokyo-1tdrblv/"
+    },
+    {
+      "name": "DesignTO Festival",
+      "url": "https://designto.org/",
+      "path": "browse/weeks/designto-festival-99i082/"
+    },
+    {
+      "name": "DESIGNxRI: Design Business Programs and Alumni Directory",
+      "url": "https://www.designxri.com/",
+      "path": "browse/resources/designxri-design-business-programs-and-alumni-directory-pwuwc0/"
+    },
+    {
+      "name": "Detroit Month of Design",
+      "url": "https://www.detroitmonthofdesign.org/",
+      "path": "browse/weeks/detroit-month-of-design-1hpu07q/"
+    },
+    {
+      "name": "Die Neue Sammlung: The Design Museum",
+      "url": "https://www.die-neue-sammlung.de/",
+      "path": "browse/resources/die-neue-sammlung-the-design-museum-r2ye2i/"
+    },
+    {
+      "name": "Digital Commonwealth",
+      "url": "https://www.digitalcommonwealth.org/",
+      "path": "browse/resources/digital-commonwealth-15wxotc/"
+    },
+    {
+      "name": "Digital Curation Centre: Research Data Guidance",
+      "url": "https://www.dcc.ac.uk/guidance",
+      "path": "browse/resources/digital-curation-centre-research-data-guidance-1dg2zgo/"
+    },
+    {
+      "name": "Digital Preservation Handbook (Digital Preservation Coalition)",
+      "url": "https://www.dpconline.org/handbook",
+      "path": "browse/resources/digital-preservation-handbook-digital-preservation-coalition-1yrn0ja/"
+    },
+    {
+      "name": "Digital Public Library of America (DPLA)",
+      "url": "https://dp.la/",
+      "path": "browse/resources/digital-public-library-of-america-dpla-19j2qf8/"
+    },
+    {
+      "name": "Directory of Open Access Journals (DOAJ)",
+      "url": "https://doaj.org/",
+      "path": "browse/resources/directory-of-open-access-journals-doaj-1p733k9/"
+    },
+    {
+      "name": "Diseña",
+      "url": "https://revistadisena.uc.cl/index.php/Disena/",
+      "path": "browse/resources/disena-gt9k4k/"
+    },
+    {
+      "name": "Dizaino savaitė (Lithuanian Design Week)",
+      "url": "https://dizainosavaite.lt/dizaino-savaite-2026/",
+      "path": "browse/weeks/dizaino-savaite-lithuanian-design-week-8lwh1y/"
+    },
+    {
+      "name": "DOM Publishers",
+      "url": "https://dom-publishers.com/",
+      "path": "browse/resources/dom-publishers-4x6440/"
+    },
+    {
+      "name": "Dongdaemun Design Plaza (DDP)",
+      "url": "https://english.seoul.go.kr/dongdaemun-digital-plaza-ddp/",
+      "path": "browse/resources/dongdaemun-design-plaza-ddp-7tj9no/"
+    },
+    {
+      "name": "Dot Ateliers",
+      "url": "https://dotateliers.space/",
+      "path": "browse/resources/dot-ateliers-1wmnrw5/"
+    },
+    {
+      "name": "Dovetail",
+      "url": "https://dovetail.com/",
+      "path": "browse/resources/dovetail-1qadl1g/"
+    },
+    {
+      "name": "Dsource: Design Learning Resource",
+      "url": "https://www.dsource.in/",
+      "path": "browse/resources/dsource-design-learning-resource-88niuw/"
+    },
+    {
+      "name": "Dubai Design Week",
+      "url": "https://www.dubaidesignweek.ae/",
+      "path": "browse/weeks/dubai-design-week-2o2e3x/"
+    },
+    {
+      "name": "Dutch Design Week",
+      "url": "https://ddw.nl/en",
+      "path": "browse/weeks/dutch-design-week-ifowjp/"
+    },
+    {
+      "name": "Dutch L'Oréal-UNESCO For Women in Science Fellowships",
+      "url": "https://unesco.nl/publicatie/het-loreal-unesco-women-in-science-programma",
+      "path": "browse/resources/dutch-l-oreal-unesco-for-women-in-science-fellowships-m4m7df/"
+    },
+    {
+      "name": "DW! São Paulo Design Week",
+      "url": "https://dwsemanadedesign.com.br/",
+      "path": "browse/weeks/dw-sao-paulo-design-week-10uhm0x/"
+    },
+    {
+      "name": "East Asian Graphics Archive",
+      "url": "https://eastasiangraphicsarchive.com/",
+      "path": "browse/resources/east-asian-graphics-archive-7v7gpm/"
+    },
+    {
+      "name": "EDIT Napoli",
+      "url": "https://editnapoli.com/edition/2026-edition/",
+      "path": "browse/resources/edit-napoli-p9ll0i/"
+    },
+    {
+      "name": "Elicit",
+      "url": "https://elicit.com/",
+      "path": "browse/resources/elicit-ejcr32/"
+    },
+    {
+      "name": "European Commission Collection of Foresight Engagement Tools",
+      "url": "https://knowledge-for-policy.ec.europa.eu/collection-foresight-engagement-tools_en",
+      "path": "browse/resources/european-commission-collection-of-foresight-engagement-tools-18sx5zs/"
+    },
+    {
+      "name": "European Commission Megatrends Hub",
+      "url": "https://knowledge-for-policy.ec.europa.eu/foresight/tool/megatrends-hub_en",
+      "path": "browse/resources/european-commission-megatrends-hub-1schy35/"
+    },
+    {
+      "name": "European Data Protection Supervisor: TechSonar",
+      "url": "https://www.edps.europa.eu/data-protection/technology-monitoring/techsonar_en",
+      "path": "browse/resources/european-data-protection-supervisor-techsonar-1xw2bas/"
+    },
+    {
+      "name": "European Journal of Futures Research",
+      "url": "https://link.springer.com/journal/40309",
+      "path": "browse/resources/european-journal-of-futures-research-1ajthnw/"
+    },
+    {
+      "name": "European Partnership for Resilient Cultural Heritage (RCH)",
+      "url": "https://www.heritageresearch-hub.eu/european-partnership-for-resilient-cultural-heritage/",
+      "path": "browse/resources/european-partnership-for-resilient-cultural-heritage-rch-dr7cec/"
+    },
+    {
+      "name": "Europeana for Research",
+      "url": "https://www.europeana.eu/en/research",
+      "path": "browse/resources/europeana-for-research-jup977/"
+    },
+    {
+      "name": "Exploratorium Tinkering Studio",
+      "url": "https://www.exploratorium.edu/tinkering",
+      "path": "browse/resources/exploratorium-tinkering-studio-n0duka/"
+    },
+    {
+      "name": "Extrapolation Factory",
+      "url": "https://extrapolationfactory.com/",
+      "path": "browse/resources/extrapolation-factory-124u19e/"
+    },
+    {
+      "name": "Fab Foundation and Global Fab Lab Network",
+      "url": "https://fabfoundation.org/",
+      "path": "browse/resources/fab-foundation-and-global-fab-lab-network-19ctmy3/"
+    },
+    {
+      "name": "Fabriano Paper",
+      "url": "https://fabriano.com/",
+      "path": "browse/resources/fabriano-paper-889s8a/"
+    },
+    {
+      "name": "Fake Clients",
+      "url": "https://fakeclients.com/",
+      "path": "browse/resources/fake-clients-sn6exf/"
+    },
+    {
+      "name": "Fast Company Design",
+      "url": "https://www.fastcompany.com/co-design",
+      "path": "browse/resources/fast-company-design-izr6x9/"
+    },
+    {
+      "name": "Fedrigoni Paper",
+      "url": "https://fedrigoni.com/",
+      "path": "browse/resources/fedrigoni-paper-zcibx5/"
+    },
+    {
+      "name": "Female Design Council",
+      "url": "https://www.femaledesigncouncil.org/",
+      "path": "browse/resources/female-design-council-xz4ejv/"
+    },
+    {
+      "name": "Fernanda Canales",
+      "url": "https://fernandacanales.com/",
+      "path": "browse/resources/fernanda-canales-uj4re6/"
+    },
+    {
+      "name": "FilmMemory: Erasmus Mundus Joint Master in European Film Heritage",
+      "url": "https://filmmemory.eu/academic-info/academic-programme-mobility",
+      "path": "browse/resources/filmmemory-erasmus-mundus-joint-master-in-european-film-heritage-rw4ywp/"
+    },
+    {
+      "name": "Finland Futures Research Centre (University of Turku)",
+      "url": "https://www.utu.fi/en/university/turku-school-of-economics/finland-futures-research-centre",
+      "path": "browse/resources/finland-futures-research-centre-university-of-turku-1s66z3d/"
+    },
+    {
+      "name": "Fitwel",
+      "url": "https://www.fitwel.org/",
+      "path": "browse/resources/fitwel-1t15nb1/"
+    },
+    {
+      "name": "FOG Design+Art",
+      "url": "https://www.fogfair.com/",
+      "path": "browse/resources/fog-design-art-1loflo7/"
+    },
+    {
+      "name": "Food Lab Network",
+      "url": "https://foodlabnetwork.org/",
+      "path": "browse/resources/food-lab-network-1133pi/"
+    },
+    {
+      "name": "Footprint",
+      "url": "https://journals.open.tudelft.nl/footprint",
+      "path": "browse/resources/footprint-1iv06zg/"
+    },
+    {
+      "name": "Foresight Directory (SOIF and IDRC)",
+      "url": "https://foresight.directory/directory",
+      "path": "browse/resources/foresight-directory-soif-and-idrc-12n9h9k/"
+    },
+    {
+      "name": "FormAkademisk",
+      "url": "https://journals.oslomet.no/formakademisk",
+      "path": "browse/resources/formakademisk-3pphxh/"
+    },
+    {
+      "name": "Formex",
+      "url": "https://formex.se/en/",
+      "path": "browse/resources/formex-oxj71e/"
+    },
+    {
+      "name": "From Empathy to Vulnerability (4TU.Design United)",
+      "url": "https://www.4tu.nl/du/projects/From-Empathy-to-Vulnerability/",
+      "path": "browse/resources/from-empathy-to-vulnerability-4tu-design-united-1uuekxd/"
+    },
+    {
+      "name": "Future Archeologies Canvas: Speculative Futures Method (2026)",
+      "url": "https://doi.org/10.1017/pds.2026.10365",
+      "path": "browse/resources/future-archeologies-canvas-speculative-futures-method-2026-pgab54/"
+    },
+    {
+      "name": "Future Days",
+      "url": "https://www.futuredays.io/",
+      "path": "browse/resources/future-days-yv4jpa/"
+    },
+    {
+      "name": "Future Forum (UK)",
+      "url": "https://futureforum.co/",
+      "path": "browse/resources/future-forum-uk-135ogqn/"
+    },
+    {
+      "name": "Future London Academy",
+      "url": "https://futurelondonacademy.co.uk/",
+      "path": "browse/resources/future-london-academy-1fpws5a/"
+    },
+    {
+      "name": "Future Today Strategy Group: Foresight Reports",
+      "url": "https://ftsg.com/convergence/",
+      "path": "browse/resources/future-today-strategy-group-foresight-reports-1vbajfw/"
+    },
+    {
+      "name": "futurehain",
+      "url": "https://futurehain.com/science-services-projects",
+      "path": "browse/resources/futurehain-11ks8cj/"
+    },
+    {
+      "name": "Futures & Sustainability",
+      "url": "https://www.futuresandsustainability.com/events",
+      "path": "browse/resources/futures-sustainability-ao3qwy/"
+    },
+    {
+      "name": "Futures Glossary",
+      "url": "https://futuresglossary.net/",
+      "path": "browse/resources/futures-glossary-1xcv10s/"
+    },
+    {
+      "name": "FutureScapes: Urban Scenario Models and Narratives (2026)",
+      "url": "https://doi.org/10.1177/23998083261438856",
+      "path": "browse/resources/futurescapes-urban-scenario-models-and-narratives-2026-rrtmom/"
+    },
+    {
+      "name": "FutureSearch",
+      "url": "https://futuresearch.ai/",
+      "path": "browse/resources/futuresearch-e5kgqo/"
+    },
+    {
+      "name": "Futurespaces",
+      "url": "https://www.futurespaces.com/upcoming",
+      "path": "browse/resources/futurespaces-182pmg1/"
+    },
+    {
+      "name": "Galicia Design Week",
+      "url": "https://gdw.gal/",
+      "path": "browse/weeks/galicia-design-week-exd0kd/"
+    },
+    {
+      "name": "Gdynia Design Days",
+      "url": "https://gdyniadesigndays.eu/en/",
+      "path": "browse/weeks/gdynia-design-days-12ufzrg/"
+    },
+    {
+      "name": "General Assembly",
+      "url": "https://www.generalassemb.ly/",
+      "path": "browse/resources/general-assembly-xingfu/"
+    },
+    {
+      "name": "Genova Design Week",
+      "url": "https://www.didegenova.it/",
+      "path": "browse/weeks/genova-design-week-1jftijn/"
+    },
+    {
+      "name": "Gensler Research Institute: Research Library",
+      "url": "https://www.gensler.com/research-library",
+      "path": "browse/resources/gensler-research-institute-research-library-eusgp8/"
+    },
+    {
+      "name": "Genspace",
+      "url": "https://www.genspace.org/",
+      "path": "browse/resources/genspace-1l059uu/"
+    },
+    {
+      "name": "Gephi",
+      "url": "https://gephi.org/",
+      "path": "browse/resources/gephi-1wkqdl6/"
+    },
+    {
+      "name": "German Design Graduates",
+      "url": "https://germandesigngraduates.com/",
+      "path": "browse/resources/german-design-graduates-jngeoo/"
+    },
+    {
+      "name": "Getty Art & Architecture Thesaurus (AAT)",
+      "url": "https://www.getty.edu/research/tools/vocabularies/aat/",
+      "path": "browse/resources/getty-art-architecture-thesaurus-aat-15f2ltv/"
+    },
+    {
+      "name": "Getty Open Content Program",
+      "url": "https://www.getty.edu/projects/open-content-program/",
+      "path": "browse/resources/getty-open-content-program-lxhm3c/"
+    },
+    {
+      "name": "Getty Research Institute",
+      "url": "https://www.getty.edu/research-institute/",
+      "path": "browse/resources/getty-research-institute-7hrueh/"
+    },
+    {
+      "name": "GF Smith",
+      "url": "https://www.gfsmith.com/",
+      "path": "browse/resources/gf-smith-1s5jrw1/"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/",
+      "path": "browse/resources/github-1hcoq7z/"
+    },
+    {
+      "name": "Goldstein Museum of Design Collection",
+      "url": "https://design.umn.edu/goldstein-museum-design/collection",
+      "path": "browse/resources/goldstein-museum-of-design-collection-1h2ymod/"
+    },
+    {
+      "name": "Good Brief",
+      "url": "https://goodbrief.io/",
+      "path": "browse/resources/good-brief-1xss5ki/"
+    },
+    {
+      "name": "Good Design Week (Swinburne Sarawak)",
+      "url": "https://www.swinburne.edu.my/events/good-design-week-2026/",
+      "path": "browse/weeks/good-design-week-swinburne-sarawak-qalnow/"
+    },
+    {
+      "name": "Google Arts & Culture",
+      "url": "https://artsandculture.google.com/",
+      "path": "browse/resources/google-arts-culture-1iiez4q/"
+    },
+    {
+      "name": "Google Scholar",
+      "url": "https://scholar.google.com/",
+      "path": "browse/resources/google-scholar-1jj31vn/"
+    },
+    {
+      "name": "Gráfica Latina",
+      "url": "https://graficalatina.com/",
+      "path": "browse/resources/grafica-latina-x139x6/"
+    },
+    {
+      "name": "Graphics Atlas",
+      "url": "https://www.graphicsatlas.org/",
+      "path": "browse/resources/graphics-atlas-1xj1rog/"
+    },
+    {
+      "name": "Gwangju Design Biennale",
+      "url": "https://www.gdb.or.kr/content/intro",
+      "path": "browse/resources/gwangju-design-biennale-1twakvl/"
+    },
+    {
+      "name": "Hacking Gutenberg",
+      "url": "https://www.hackinggutenberg.berlin/",
+      "path": "browse/resources/hacking-gutenberg-16shte/"
+    },
+    {
+      "name": "Hahnemühle FineArt",
+      "url": "https://www.hahnemuehle.com/",
+      "path": "browse/resources/hahnemuhle-fineart-d35pp1/"
+    },
+    {
+      "name": "Hamilton Wood Type & Printing Museum",
+      "url": "https://woodtype.org/",
+      "path": "browse/resources/hamilton-wood-type-printing-museum-1n9c13k/"
+    },
+    {
+      "name": "Harvard Art Museums Collections",
+      "url": "https://harvardartmuseums.org/collections",
+      "path": "browse/resources/harvard-art-museums-collections-152jtee/"
+    },
+    {
+      "name": "Harvard Graduate School of Design: Public Programs",
+      "url": "https://www.gsd.harvard.edu/public-programs/",
+      "path": "browse/resources/harvard-graduate-school-of-design-public-programs-1k4nns0/"
+    },
+    {
+      "name": "Healthy Materials Lab (Parsons School of Design)",
+      "url": "https://healthymaterialslab.org/",
+      "path": "browse/resources/healthy-materials-lab-parsons-school-of-design-1r1e8f7/"
+    },
+    {
+      "name": "Hebei International Design Week",
+      "url": "https://www.worlddesignweeks.org/members/hebei-international-design-week",
+      "path": "browse/weeks/hebei-international-design-week-1k4zb9h/"
+    },
+    {
+      "name": "Helsinki Design Week",
+      "url": "https://helsinkidesignweek.com/?lang=en",
+      "path": "browse/weeks/helsinki-design-week-1kxnhv8/"
+    },
+    {
+      "name": "Historic Jeddah UNESCO World Heritage Site",
+      "url": "https://whc.unesco.org/en/list/1361/",
+      "path": "browse/resources/historic-jeddah-unesco-world-heritage-site-qaqpa7/"
+    },
+    {
+      "name": "Homo Faber Biennial",
+      "url": "https://www.homofaber.com/en/biennial/homofaber-2026",
+      "path": "browse/resources/homo-faber-biennial-u3548j/"
+    },
+    {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/",
+      "path": "browse/resources/hugging-face-1cb58st/"
+    },
+    {
+      "name": "Hyper Hypo",
+      "url": "https://hyperhypo.gr/",
+      "path": "browse/resources/hyper-hypo-edbaey/"
+    },
+    {
+      "name": "IEEE Xplore Digital Library",
+      "url": "https://ieeexplore.ieee.org/",
+      "path": "browse/resources/ieee-xplore-digital-library-1gemwzt/"
+    },
+    {
+      "name": "IEEE: Technology Megatrends 2030",
+      "url": "https://engage.ieee.org/FD-Megatrends-2030.html",
+      "path": "browse/resources/ieee-technology-megatrends-2030-17864dw/"
+    },
+    {
+      "name": "If You Could",
+      "url": "https://www.ifyoucouldjobs.com/",
+      "path": "browse/resources/if-you-could-1j8qqju/"
+    },
+    {
+      "name": "IIIF: Standards and Cookbook",
+      "url": "https://iiif.io/get-started/cookbook/",
+      "path": "browse/resources/iiif-standards-and-cookbook-1gb7vpl/"
+    },
+    {
+      "name": "Illuminating Engineering Society (IES)",
+      "url": "https://ies.org/",
+      "path": "browse/resources/illuminating-engineering-society-ies-4km9w2/"
+    },
+    {
+      "name": "imm cologne",
+      "url": "https://www.imm-cologne.com/",
+      "path": "browse/resources/imm-cologne-1ljqlcy/"
+    },
+    {
+      "name": "Independent Projects (Architectural League / NYSCA)",
+      "url": "https://archleague.org/competition/independent-projects/",
+      "path": "browse/resources/independent-projects-architectural-league-nysca-11eggtw/"
+    },
+    {
+      "name": "India Street Lettering",
+      "url": "https://indiastreetlettering.com/",
+      "path": "browse/resources/india-street-lettering-jve1c2/"
+    },
+    {
+      "name": "Industrial Designers Society of America (IDSA)",
+      "url": "https://www.idsa.org/",
+      "path": "browse/resources/industrial-designers-society-of-america-idsa-1d1h8wl/"
+    },
+    {
+      "name": "Indy Design Week",
+      "url": "https://www.indydesignweek.com/",
+      "path": "browse/weeks/indy-design-week-1k47j8l/"
+    },
+    {
+      "name": "Information+ Conference",
+      "url": "https://informationplusconference.com/",
+      "path": "browse/resources/information-conference-16i98py/"
+    },
+    {
+      "name": "Institute of Classical Architecture & Art (ICAA)",
+      "url": "https://www.classicist.org/",
+      "path": "browse/resources/institute-of-classical-architecture-art-icaa-18mn0mq/"
+    },
+    {
+      "name": "Instituto Moreira Salles Archives",
+      "url": "https://ims.com.br/",
+      "path": "browse/resources/instituto-moreira-salles-archives-1o31eo1/"
+    },
+    {
+      "name": "Intentional Spaces: The Power of Place (Roadmap, 2026)",
+      "url": "https://www.artsandmindlab.org/resource/the-intentional-spaces-the-power-of-place-roadmap/",
+      "path": "browse/resources/intentional-spaces-the-power-of-place-roadmap-2026-a10azk/"
+    },
+    {
+      "name": "Interior Design Show Toronto",
+      "url": "https://interiordesignshow.com/toronto/",
+      "path": "browse/resources/interior-design-show-toronto-1j2pwk9/"
+    },
+    {
+      "name": "International Architecture Biennale Rotterdam (IABR)",
+      "url": "https://iabr.nl/en",
+      "path": "browse/resources/international-architecture-biennale-rotterdam-iabr-9u9cfu/"
+    },
+    {
+      "name": "International Arts + Mind Lab (Johns Hopkins)",
+      "url": "https://www.artsandmindlab.org/",
+      "path": "browse/resources/international-arts-mind-lab-johns-hopkins-rsumvw/"
+    },
+    {
+      "name": "International Association of Societies of Design Research (IASDR)",
+      "url": "https://www.iasdr.net/",
+      "path": "browse/resources/international-association-of-societies-of-design-research-iasdr-18diz0k/"
+    },
+    {
+      "name": "International Council of Design (ICoD)",
+      "url": "https://www.theicod.org/",
+      "path": "browse/resources/international-council-of-design-icod-1qro4ts/"
+    },
+    {
+      "name": "International Council of Design: Design Lexicon",
+      "url": "https://www.theicod.org/en/resources/lexicon",
+      "path": "browse/resources/international-council-of-design-design-lexicon-4locra/"
+    },
+    {
+      "name": "International Council of Museums (ICOM)",
+      "url": "https://icom.museum/",
+      "path": "browse/resources/international-council-of-museums-icom-kga24h/"
+    },
+    {
+      "name": "International Day of Education",
+      "url": "https://www.unesco.org/en/days/education",
+      "path": "browse/resources/international-day-of-education-4kalr5/"
+    },
+    {
+      "name": "International Design Day",
+      "url": "https://www.theicod.org/en/activities/international-design-day",
+      "path": "browse/resources/international-design-day-tusk8s/"
+    },
+    {
+      "name": "International Federation of Interior Architects/Designers (IFI)",
+      "url": "https://ifiworld.org/",
+      "path": "browse/resources/international-federation-of-interior-architects-designers-ifi-1eb3321/"
+    },
+    {
+      "name": "International Interior Design Association (IIDA)",
+      "url": "https://iida.org/",
+      "path": "browse/resources/international-interior-design-association-iida-hyfe4/"
+    },
+    {
+      "name": "International Journal of Design",
+      "url": "https://www.ijdesign.org/index.php/IJDesign",
+      "path": "browse/resources/international-journal-of-design-1pg0h03/"
+    },
+    {
+      "name": "International Museum Day",
+      "url": "https://icom.museum/en/international-museum-day-2/",
+      "path": "browse/resources/international-museum-day-1rygy6t/"
+    },
+    {
+      "name": "International Union of Architects (UIA)",
+      "url": "https://www.uia-architectes.org/en/",
+      "path": "browse/resources/international-union-of-architects-uia-1i1t3vv/"
+    },
+    {
+      "name": "International Youth Day",
+      "url": "https://www.un.org/en/observances/youth-day",
+      "path": "browse/resources/international-youth-day-1e6spib/"
+    },
+    {
+      "name": "intoux design",
+      "url": "https://www.intoux.design/",
+      "path": "browse/resources/intoux-design-1bcqxsb/"
+    },
+    {
+      "name": "Ipsos: What the Future",
+      "url": "https://www.ipsos.com/en-us/future",
+      "path": "browse/resources/ipsos-what-the-future-qfbo09/"
+    },
+    {
+      "name": "Irish Design Week",
+      "url": "https://www.dcci.ie/whats-on/irish-design-week-2026/",
+      "path": "browse/weeks/irish-design-week-1q9wgh2/"
+    },
+    {
+      "name": "Isan Creative Festival",
+      "url": "https://www.isancreativefestival.com/en/isancf2026",
+      "path": "browse/weeks/isan-creative-festival-8l7m93/"
+    },
+    {
+      "name": "ISS African Futures",
+      "url": "https://futures.issafrica.org/",
+      "path": "browse/resources/iss-african-futures-1xiamu8/"
+    },
+    {
+      "name": "Istanbul Biennial",
+      "url": "https://bienal.iksv.org/en",
+      "path": "browse/resources/istanbul-biennial-d4vtve/"
+    },
+    {
+      "name": "Ithra: Charting the Transformation",
+      "url": "https://www.ithra.com/files/2216/6186/1276/ITHRA_CHARTING_THE_TRANSFORMATION_EN_Website_compressed.pdf",
+      "path": "browse/resources/ithra-charting-the-transformation-zgc5w3/"
+    },
+    {
+      "name": "Ithra: Culture in the 21st Century",
+      "url": "https://www.ithra.com/files/3516/6186/1250/ITHRA_MAPPING_CULTRE_EN_Website_compressed.pdf",
+      "path": "browse/resources/ithra-culture-in-the-21st-century-c70blr/"
+    },
+    {
+      "name": "Jackson's Art",
+      "url": "https://www.jacksonsart.com/",
+      "path": "browse/resources/jackson-s-art-1xz02gw/"
+    },
+    {
+      "name": "Jan van Eyck Academie",
+      "url": "https://www.janvaneyck.nl/",
+      "path": "browse/resources/jan-van-eyck-academie-4rssiu/"
+    },
+    {
+      "name": "Japan Institute of Design Promotion (JDP)",
+      "url": "https://www.jidp.or.jp/en/",
+      "path": "browse/resources/japan-institute-of-design-promotion-jdp-1bko01e/"
+    },
+    {
+      "name": "JetPens",
+      "url": "https://www.jetpens.com/",
+      "path": "browse/resources/jetpens-1ic7r8w/"
+    },
+    {
+      "name": "Jia CURATED",
+      "url": "https://www.jiacurated.com/",
+      "path": "browse/resources/jia-curated-1r1oagt/"
+    },
+    {
+      "name": "Journal of Futures Studies",
+      "url": "https://jfsdigital.org/",
+      "path": "browse/resources/journal-of-futures-studies-xf4yem/"
+    },
+    {
+      "name": "JSTOR",
+      "url": "https://www.jstor.org/",
+      "path": "browse/resources/jstor-1vuimmg/"
+    },
+    {
+      "name": "KÉK: Contemporary Architecture Centre",
+      "url": "https://www.kek.org.hu/en/",
+      "path": "browse/resources/kek-contemporary-architecture-centre-1u1xsqo/"
+    },
+    {
+      "name": "Khan Academy Art History",
+      "url": "https://www.khanacademy.org/humanities/art-history",
+      "path": "browse/resources/khan-academy-art-history-hgp0f2/"
+    },
+    {
+      "name": "King Abdulaziz Center for World Culture (Ithra)",
+      "url": "https://www.ithra.com/en",
+      "path": "browse/resources/king-abdulaziz-center-for-world-culture-ithra-1tigtlc/"
+    },
+    {
+      "name": "King Abdulaziz Foundation for Research and Archives (Darah)",
+      "url": "https://www.darah.org.sa/",
+      "path": "browse/resources/king-abdulaziz-foundation-for-research-and-archives-darah-1x9x3fi/"
+    },
+    {
+      "name": "Kingdom Creatives Public Resources",
+      "url": "https://kingdomcreatives.io/resources/",
+      "path": "browse/resources/kingdom-creatives-public-resources-193v176/"
+    },
+    {
+      "name": "Knowledge of Design",
+      "url": "https://brandiejanow.github.io/Knowledge-of-Design/index.html",
+      "path": "browse/resources/knowledge-of-design-me7dqd/"
+    },
+    {
+      "name": "LA Design Week/end",
+      "url": "https://www.ladesignweekend.com/",
+      "path": "browse/weeks/la-design-week-end-123k1q3/"
+    },
+    {
+      "name": "La Feria de Diseño Medellín",
+      "url": "https://laferiadediseno.com/",
+      "path": "browse/resources/la-feria-de-diseno-medellin-1b2tmdx/"
+    },
+    {
+      "name": "Lake Como Design Festival",
+      "url": "https://www.lakecomodesignfestival.com/en",
+      "path": "browse/weeks/lake-como-design-festival-i8pbih/"
+    },
+    {
+      "name": "Lars Müller Publishers",
+      "url": "https://www.lars-mueller-publishers.com/",
+      "path": "browse/resources/lars-muller-publishers-2zpmzk/"
+    },
+    {
+      "name": "Leonardo Scholarly Publications",
+      "url": "https://leonardo.info/Publications",
+      "path": "browse/resources/leonardo-scholarly-publications-19eus5m/"
+    },
+    {
+      "name": "Leonardo/ISAST",
+      "url": "https://leonardo.info/home",
+      "path": "browse/resources/leonardo-isast-fyjz4u/"
+    },
+    {
+      "name": "Letterform Archive",
+      "url": "https://letterformarchive.org/",
+      "path": "browse/resources/letterform-archive-16ziidz/"
+    },
+    {
+      "name": "Library of Congress Prints and Photographs",
+      "url": "https://www.loc.gov/research-centers/prints-and-photographs/researcher-resources/prints-and-photographs-online-catalog/",
+      "path": "browse/resources/library-of-congress-prints-and-photographs-123oka4/"
+    },
+    {
+      "name": "Library of Congress: Architecture, Design and Engineering Collections Guide",
+      "url": "https://guides.loc.gov/architecture-design-engineering-collections",
+      "path": "browse/resources/library-of-congress-architecture-design-and-engineering-collections-guide-qsh2ys/"
+    },
+    {
+      "name": "Library of Congress: Architecture, Design and Engineering Drawings",
+      "url": "https://www.loc.gov/collections/architecture-design-and-engineering-drawings/about-this-collection/",
+      "path": "browse/resources/library-of-congress-architecture-design-and-engineering-drawings-tuv0u1/"
+    },
+    {
+      "name": "Lima Design Week",
+      "url": "https://www.limadesignweek.pe/",
+      "path": "browse/weeks/lima-design-week-ma4oec/"
+    },
+    {
+      "name": "Limbo Accra",
+      "url": "https://limboaccra.online/",
+      "path": "browse/resources/limbo-accra-k3yhtz/"
+    },
+    {
+      "name": "Lineto",
+      "url": "https://lineto.com/",
+      "path": "browse/resources/lineto-rd41kv/"
+    },
+    {
+      "name": "Lisbon Architecture Triennale",
+      "url": "https://2025.trienaldelisboa.com/",
+      "path": "browse/resources/lisbon-architecture-triennale-ul37x7/"
+    },
+    {
+      "name": "Lisbon Design Week",
+      "url": "https://lisbondesignweek.com/",
+      "path": "browse/weeks/lisbon-design-week-16x403l/"
+    },
+    {
+      "name": "Litmaps",
+      "url": "https://www.litmaps.com/",
+      "path": "browse/resources/litmaps-1j2xow3/"
+    },
+    {
+      "name": "Livable Futures (Stanford University Press)",
+      "url": "https://www.sup.org/series/livable-futures",
+      "path": "browse/resources/livable-futures-stanford-university-press-15f5dio/"
+    },
+    {
+      "name": "Living Future",
+      "url": "https://living-future.org/",
+      "path": "browse/resources/living-future-sq9rn2/"
+    },
+    {
+      "name": "Living Future Conference",
+      "url": "https://living-future.org/upcoming-events/",
+      "path": "browse/resources/living-future-conference-h3di4v/"
+    },
+    {
+      "name": "Łódź Design Festival",
+      "url": "https://lodzdesign.com/en/",
+      "path": "browse/weeks/odz-design-festival-1t5hl93/"
+    },
+    {
+      "name": "London Design Biennale",
+      "url": "https://londondesignbiennale.com/",
+      "path": "browse/resources/london-design-biennale-ldtu56/"
+    },
+    {
+      "name": "London Design Festival",
+      "url": "https://londondesignfestival.com/",
+      "path": "browse/weeks/london-design-festival-wjp0ye/"
+    },
+    {
+      "name": "London Festival of Architecture",
+      "url": "https://www.londonfestivalofarchitecture.org/",
+      "path": "browse/resources/london-festival-of-architecture-11jf9ya/"
+    },
+    {
+      "name": "M+",
+      "url": "https://www.mplus.org.hk/en/",
+      "path": "browse/resources/m-102doac/"
+    },
+    {
+      "name": "MACK Books",
+      "url": "https://mackbooks.co.uk/",
+      "path": "browse/resources/mack-books-mu5k23/"
+    },
+    {
+      "name": "Madrid Design Festival",
+      "url": "https://madriddesignfestival.lafabrica.com/",
+      "path": "browse/weeks/madrid-design-festival-76mh66/"
+    },
+    {
+      "name": "Mainstreaming Biodiversity Through Urban Nature Plans",
+      "url": "https://link.springer.com/book/10.1007/978-3-032-41804-3",
+      "path": "browse/resources/mainstreaming-biodiversity-through-urban-nature-plans-1n0cuqe/"
+    },
+    {
+      "name": "Maison&Objet",
+      "url": "https://www.maison-objet.com/en/paris",
+      "path": "browse/resources/maison-objet-16b01x6/"
+    },
+    {
+      "name": "MAK: Museum of Applied Arts Vienna",
+      "url": "https://www.mak.at/en",
+      "path": "browse/resources/mak-museum-of-applied-arts-vienna-1j4wjoz/"
+    },
+    {
+      "name": "Making Inclusive Museums Now",
+      "url": "https://archleague.org/publications/making-inclusive-museums-now/",
+      "path": "browse/resources/making-inclusive-museums-now-1hgmyys/"
+    },
+    {
+      "name": "Mapping Design Research Methods: Foundations for a Design Research Quality Hub (2026)",
+      "url": "https://www.cambridge.org/core/journals/proceedings-of-the-design-society/article/mapping-design-research-methods-foundations-for-a-design-research-quality-hub/0FDA6D94D1C4346A5CDC611CE8174462",
+      "path": "browse/resources/mapping-design-research-methods-foundations-for-a-design-research-quality-hub-2026-1vxhjda/"
+    },
+    {
+      "name": "Marmomac",
+      "url": "https://www.marmomac.com/en/",
+      "path": "browse/resources/marmomac-1nzl05e/"
+    },
+    {
+      "name": "Material ConneXion: Materials Library",
+      "url": "https://insights.materialconnexion.com/material-library/",
+      "path": "browse/resources/material-connexion-materials-library-mbdhsl/"
+    },
+    {
+      "name": "Materials Project",
+      "url": "https://materialsproject.org/",
+      "path": "browse/resources/materials-project-151bgd2/"
+    },
+    {
+      "name": "Materiom Commons",
+      "url": "https://www.materiom.org/solutions/commons",
+      "path": "browse/resources/materiom-commons-gc1ixf/"
+    },
+    {
+      "name": "Mathaf Encyclopedia of Modern and Contemporary Arab Art",
+      "url": "https://mathaf.org.qa/en/encyclopedia/",
+      "path": "browse/resources/mathaf-encyclopedia-of-modern-and-contemporary-arab-art-pf0tqf/"
+    },
+    {
+      "name": "MAXQDA",
+      "url": "https://www.maxqda.com/",
+      "path": "browse/resources/maxqda-guhcfh/"
+    },
+    {
+      "name": "Media Evolution: Collaborative Foresight",
+      "url": "https://www.mediaevolution.se/engage/collaborative-foresight",
+      "path": "browse/resources/media-evolution-collaborative-foresight-125gvx0/"
+    },
+    {
+      "name": "Melbourne Design Week",
+      "url": "https://designweek.melbourne/",
+      "path": "browse/weeks/melbourne-design-week-lh2fqm/"
+    },
+    {
+      "name": "Merrill C. Berman Collection",
+      "url": "https://mcbcollection.com/",
+      "path": "browse/resources/merrill-c-berman-collection-1yh52bg/"
+    },
+    {
+      "name": "Milan Design Week / Fuorisalone",
+      "url": "https://www.fuorisalone.it/en",
+      "path": "browse/weeks/milan-design-week-fuorisalone-1ay4ygr/"
+    },
+    {
+      "name": "Mining Conversations: The Futurepasts of …",
+      "url": "https://www.gea.mpg.de/194081/online-discussion-series-mining-conversations-the-futurepasts-of.html",
+      "path": "browse/resources/mining-conversations-the-futurepasts-of-10p436w/"
+    },
+    {
+      "name": "Mississippi State Gulf Coast Community Design Studio",
+      "url": "https://www.gulfcoaststudio.msstate.edu/",
+      "path": "browse/resources/mississippi-state-gulf-coast-community-design-studio-10q3oud/"
+    },
+    {
+      "name": "MIT Architecture Public Programs",
+      "url": "https://architecture.mit.edu/events",
+      "path": "browse/resources/mit-architecture-public-programs-flxk5t/"
+    },
+    {
+      "name": "MIT Center for Bits and Atoms",
+      "url": "https://catalog.mit.edu/mit/research/center-bits-atoms/",
+      "path": "browse/resources/mit-center-for-bits-and-atoms-1935k8n/"
+    },
+    {
+      "name": "MIT Media Lab",
+      "url": "https://www.media.mit.edu/about/overview/",
+      "path": "browse/resources/mit-media-lab-jx4lr4/"
+    },
+    {
+      "name": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/",
+      "path": "browse/resources/mit-opencourseware-setizw/"
+    },
+    {
+      "name": "ML+ DESIGN",
+      "url": "https://machinelearning.design/",
+      "path": "browse/resources/ml-design-13kytcc/"
+    },
+    {
+      "name": "MLLMto3D: Agentic Architectural Modeling Research (2026)",
+      "url": "https://doi.org/10.3390/buildings16122437",
+      "path": "browse/resources/mllmto3d-agentic-architectural-modeling-research-2026-fhcc6l/"
+    },
+    {
+      "name": "Mohammed Mashary Alnaim | Architecture and Urbanism Research",
+      "url": "https://mohaalnaim.lovable.app/research",
+      "path": "browse/resources/mohammed-mashary-alnaim-architecture-and-urbanism-research-h09zgf/"
+    },
+    {
+      "name": "MoMA Architecture and Design",
+      "url": "https://www.moma.org/about/curatorial-departments/architecture-design/",
+      "path": "browse/resources/moma-architecture-and-design-v90aro/"
+    },
+    {
+      "name": "Monade",
+      "url": "https://www.monadebooks.com/",
+      "path": "browse/resources/monade-1lej3od/"
+    },
+    {
+      "name": "Monash University Library: Design Subject Guide",
+      "url": "https://guides.lib.monash.edu/design",
+      "path": "browse/resources/monash-university-library-design-subject-guide-mgyhor/"
+    },
+    {
+      "name": "Monocle: Design Editorial",
+      "url": "https://monocle.com/design/",
+      "path": "browse/resources/monocle-design-editorial-1gicf4y/"
+    },
+    {
+      "name": "Montréal Design Week",
+      "url": "https://www.semainedesigndemontreal.com/",
+      "path": "browse/weeks/montreal-design-week-qj8tjo/"
+    },
+    {
+      "name": "Morgan Conservatory",
+      "url": "https://www.morganconservatory.org/",
+      "path": "browse/resources/morgan-conservatory-uqp5iv/"
+    },
+    {
+      "name": "Mozilla Foundation Incubator",
+      "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/",
+      "path": "browse/resources/mozilla-foundation-incubator-1c3dhm1/"
+    },
+    {
+      "name": "mudac: Museum of Contemporary Design and Applied Arts",
+      "url": "https://mudac.ch/en/",
+      "path": "browse/resources/mudac-museum-of-contemporary-design-and-applied-arts-vnnv0a/"
+    },
+    {
+      "name": "Munich Creative Business Week",
+      "url": "https://www.worlddesignweeks.org/members/munich-creative-business-week",
+      "path": "browse/weeks/munich-creative-business-week-1hsoz9j/"
+    },
+    {
+      "name": "Musée des Arts Décoratifs",
+      "url": "https://madparis.fr/en",
+      "path": "browse/resources/musee-des-arts-decoratifs-c2bcx3/"
+    },
+    {
+      "name": "Museum Computer Network (MCN)",
+      "url": "https://mcn.edu/",
+      "path": "browse/resources/museum-computer-network-mcn-1yp2pm7/"
+    },
+    {
+      "name": "Museum für Gestaltung Zürich",
+      "url": "https://museum-gestaltung.ch/",
+      "path": "browse/resources/museum-fur-gestaltung-zurich-1gu1nxl/"
+    },
+    {
+      "name": "Museum of Arts and Design",
+      "url": "https://madmuseum.org/",
+      "path": "browse/resources/museum-of-arts-and-design-ao3usd/"
+    },
+    {
+      "name": "Museum of Decorative Arts in Prague",
+      "url": "https://www.upm.cz/en/",
+      "path": "browse/resources/museum-of-decorative-arts-in-prague-vzrz15/"
+    },
+    {
+      "name": "Museum of Design Atlanta (MODA)",
+      "url": "https://www.museumofdesign.org/",
+      "path": "browse/resources/museum-of-design-atlanta-moda-1udhkn7/"
+    },
+    {
+      "name": "Museum of Design in Plastics (MoDiP)",
+      "url": "https://aub.ac.uk/campus/modip",
+      "path": "browse/resources/museum-of-design-in-plastics-modip-9th650/"
+    },
+    {
+      "name": "Museum of the Moving Image (MoMI)",
+      "url": "https://movingimage.org/",
+      "path": "browse/resources/museum-of-the-moving-image-momi-msxnvm/"
+    },
+    {
+      "name": "MuseumNext: Museum Practice and Conference Resources",
+      "url": "https://www.museumnext.com/blog/",
+      "path": "browse/resources/museumnext-museum-practice-and-conference-resources-wny5p9/"
+    },
+    {
+      "name": "Nairobi Design Week",
+      "url": "https://www.worlddesignweeks.org/festivals/nairobi-design-week-2026",
+      "path": "browse/weeks/nairobi-design-week-7vrwqe/"
+    },
+    {
+      "name": "NASA Open Science",
+      "url": "https://science.nasa.gov/open-science/",
+      "path": "browse/resources/nasa-open-science-15ozrv2/"
+    },
+    {
+      "name": "NASA STEM Learning Resources",
+      "url": "https://www.nasa.gov/learning-resources/",
+      "path": "browse/resources/nasa-stem-learning-resources-hjg5p2/"
+    },
+    {
+      "name": "Nashville Design Week",
+      "url": "https://www.nashvilledesignweek.org/",
+      "path": "browse/weeks/nashville-design-week-16cnfk8/"
+    },
+    {
+      "name": "National Association of Women in Construction (NAWIC)",
+      "url": "https://nawic.org/",
+      "path": "browse/resources/national-association-of-women-in-construction-nawic-1uww0yh/"
+    },
+    {
+      "name": "National Center for Science and Engineering Statistics (NCSES)",
+      "url": "https://ncses.nsf.gov/",
+      "path": "browse/resources/national-center-for-science-and-engineering-statistics-ncses-15uiyba/"
+    },
+    {
+      "name": "National Council of Structural Engineers Associations (NCSEA)",
+      "url": "https://www.ncsea.com/",
+      "path": "browse/resources/national-council-of-structural-engineers-associations-ncsea-g60q5r/"
+    },
+    {
+      "name": "National Fire Protection Association (NFPA)",
+      "url": "https://www.nfpa.org/",
+      "path": "browse/resources/national-fire-protection-association-nfpa-1ywcjmf/"
+    },
+    {
+      "name": "National Gallery of Art Open Access",
+      "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+      "path": "browse/resources/national-gallery-of-art-open-access-wbrtp5/"
+    },
+    {
+      "name": "National Industrial Design Day",
+      "url": "https://www.idsa.org/events/national-industrial-design-day/",
+      "path": "browse/resources/national-industrial-design-day-cdz9iu/"
+    },
+    {
+      "name": "National Museum of Saudi Arabia",
+      "url": "https://www.nationalmuseum.sa/",
+      "path": "browse/resources/national-museum-of-saudi-arabia-bq1wkw/"
+    },
+    {
+      "name": "National Organization of Minority Architects (NOMA)",
+      "url": "https://www.noma.net/",
+      "path": "browse/resources/national-organization-of-minority-architects-noma-1publde/"
+    },
+    {
+      "name": "National Society of Black Engineers (NSBE)",
+      "url": "https://nsbe.org/",
+      "path": "browse/resources/national-society-of-black-engineers-nsbe-1tlyuf5/"
+    },
+    {
+      "name": "National Society of Professional Engineers (NSPE)",
+      "url": "https://www.nspe.org/",
+      "path": "browse/resources/national-society-of-professional-engineers-nspe-mv2dti/"
+    },
+    {
+      "name": "NCARB Architectural Experience Program (AXP)",
+      "url": "https://www.ncarb.org/gain-axp-experience",
+      "path": "browse/resources/ncarb-architectural-experience-program-axp-10hvpty/"
+    },
+    {
+      "name": "Near Future Laboratory",
+      "url": "https://nearfuturelaboratory.com/",
+      "path": "browse/resources/near-future-laboratory-y6s10m/"
+    },
+    {
+      "name": "Nevada Museum of Art Institute for Art + Environment",
+      "url": "https://www.nevadaart.org/art/the-institute/",
+      "path": "browse/resources/nevada-museum-of-art-institute-for-art-environment-1dlcycw/"
+    },
+    {
+      "name": "New Designers",
+      "url": "https://www.newdesigners.com/",
+      "path": "browse/resources/new-designers-xsqg57/"
+    },
+    {
+      "name": "New Zealand Design Week",
+      "url": "https://nzdesignweek.com/",
+      "path": "browse/weeks/new-zealand-design-week-z7p9js/"
+    },
+    {
+      "name": "NEWH: The Global Hospitality Network",
+      "url": "https://newh.org/",
+      "path": "browse/resources/newh-the-global-hospitality-network-1s1flyl/"
+    },
+    {
+      "name": "Nicer Tuesdays: Creative Talks Archive",
+      "url": "https://nicertuesdays.itsnicethat.com/archive",
+      "path": "browse/resources/nicer-tuesdays-creative-talks-archive-lzkijt/"
+    },
+    {
+      "name": "NID Master of Design in Design Education",
+      "url": "https://www.nid.edu/academics/programmes/master-of-design-mdes/design-education-mdes.html",
+      "path": "browse/resources/nid-master-of-design-in-design-education-qazt7s/"
+    },
+    {
+      "name": "Nielsen Norman Group: UX Disciplines Glossary (2026)",
+      "url": "https://www.nngroup.com/articles/ux-disciplines-glossary/",
+      "path": "browse/resources/nielsen-norman-group-ux-disciplines-glossary-2026-9cus3n/"
+    },
+    {
+      "name": "Nielsen Norman Group: Visual Design Glossary",
+      "url": "https://www.nngroup.com/articles/visual-design-cheat-sheet/",
+      "path": "browse/resources/nielsen-norman-group-visual-design-glossary-wvlde2/"
+    },
+    {
+      "name": "Nieuwe Instituut",
+      "url": "https://nieuweinstituut.nl/en/",
+      "path": "browse/resources/nieuwe-instituut-1tjdket/"
+    },
+    {
+      "name": "NIST AI Risk Management Framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "path": "browse/resources/nist-ai-risk-management-framework-5qfzyx/"
+    },
+    {
+      "name": "NOMAD",
+      "url": "https://www.nomad-circle.com/",
+      "path": "browse/resources/nomad-1r39y45/"
+    },
+    {
+      "name": "Norient: Sound, Culture and Research",
+      "url": "https://norient.com/specials",
+      "path": "browse/resources/norient-sound-culture-and-research-1ahdu2r/"
+    },
+    {
+      "name": "NYCxDESIGN Festival",
+      "url": "https://nycxdesign.org/festival/",
+      "path": "browse/weeks/nycxdesign-festival-p30ywo/"
+    },
+    {
+      "name": "NYPL Digital Collections",
+      "url": "https://digitalcollections.nypl.org/",
+      "path": "browse/resources/nypl-digital-collections-6g4gmb/"
+    },
+    {
+      "name": "NYU Tisch Interactive Telecommunications Program (ITP)",
+      "url": "https://itp.nyu.edu/itp/",
+      "path": "browse/resources/nyu-tisch-interactive-telecommunications-program-itp-1lqdd56/"
+    },
+    {
+      "name": "OECD Data Explorer",
+      "url": "https://www.oecd.org/en/data.html",
+      "path": "browse/resources/oecd-data-explorer-fd7a1s/"
+    },
+    {
+      "name": "OECD OPSI Futures and Foresight Guide",
+      "url": "https://oecd-opsi.org/guide/futures-and-foresight/",
+      "path": "browse/resources/oecd-opsi-futures-and-foresight-guide-4crwxe/"
+    },
+    {
+      "name": "OECD Strategic Foresight Toolkit for Resilient Public Policy",
+      "url": "https://www.oecd.org/en/publications/foresight-toolkit-for-resilient-public-policy_bcdd9304-en.html",
+      "path": "browse/resources/oecd-strategic-foresight-toolkit-for-resilient-public-policy-1gvapc3/"
+    },
+    {
+      "name": "OECD Well-being Data Monitor",
+      "url": "https://www.oecd.org/en/data/tools/well-being-data-monitor.html",
+      "path": "browse/resources/oecd-well-being-data-monitor-t5fdzj/"
+    },
+    {
+      "name": "OECD: AI adoption by small and medium-sized enterprises (2025)",
+      "url": "https://www.oecd.org/en/publications/ai-adoption-by-small-and-medium-sized-enterprises_426399c1-en.html",
+      "path": "browse/resources/oecd-ai-adoption-by-small-and-medium-sized-enterprises-2025-169k8x8/"
+    },
+    {
+      "name": "Ofcom: Online Nation",
+      "url": "https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/online-nation",
+      "path": "browse/resources/ofcom-online-nation-1jubj3m/"
+    },
+    {
+      "name": "OFFF Barcelona",
+      "url": "https://www.offf.barcelona/",
+      "path": "browse/resources/offf-barcelona-1lu3hf8/"
+    },
+    {
+      "name": "OpenAIRE EXPLORE",
+      "url": "https://explore.openaire.eu/",
+      "path": "browse/resources/openaire-explore-1gfj50f/"
+    },
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/",
+      "path": "browse/resources/openalex-1yfaus3/"
+    },
+    {
+      "name": "OpenRefine",
+      "url": "https://openrefine.org/",
+      "path": "browse/resources/openrefine-isgguk/"
+    },
+    {
+      "name": "ORCID",
+      "url": "https://orcid.org/",
+      "path": "browse/resources/orcid-1rsveim/"
+    },
+    {
+      "name": "Oslo Architecture Triennale",
+      "url": "https://oslotriennale.no/",
+      "path": "browse/resources/oslo-architecture-triennale-dnt879/"
+    },
+    {
+      "name": "Oslo Design Fair",
+      "url": "https://oslodesignfair.no/",
+      "path": "browse/resources/oslo-design-fair-qovycv/"
+    },
+    {
+      "name": "Overleaf",
+      "url": "https://www.overleaf.com/",
+      "path": "browse/resources/overleaf-1hh8iip/"
+    },
+    {
+      "name": "PAD Fairs",
+      "url": "https://www.padesignart.com/en/",
+      "path": "browse/resources/pad-fairs-11nytih/"
+    },
+    {
+      "name": "Pan Afrikan Design Week",
+      "url": "https://thepadi.org/adw2026sa/",
+      "path": "browse/weeks/pan-afrikan-design-week-hwacuj/"
+    },
+    {
+      "name": "Pan-African Architecture Biennale",
+      "url": "https://www.panafricanbiennale.org/",
+      "path": "browse/resources/pan-african-architecture-biennale-12yewil/"
+    },
+    {
+      "name": "Paperpal",
+      "url": "https://paperpal.com/",
+      "path": "browse/resources/paperpal-oypjzj/"
+    },
+    {
+      "name": "Paperpile",
+      "url": "https://paperpile.com/",
+      "path": "browse/resources/paperpile-lhs4hg/"
+    },
+    {
+      "name": "Paris Design Week",
+      "url": "https://www.maison-objet.com/en/paris-design-week",
+      "path": "browse/weeks/paris-design-week-1c2jf62/"
+    },
+    {
+      "name": "Parsons School of Design — Online Programs and Courses",
+      "url": "https://www.newschool.edu/parsons/online-programs-courses/",
+      "path": "browse/resources/parsons-school-of-design-online-programs-and-courses-bseh8a/"
+    },
+    {
+      "name": "Participatory Design Conference (PDC)",
+      "url": "https://www.pdc2026.polimi.it/",
+      "path": "browse/resources/participatory-design-conference-pdc-u3kkw2/"
+    },
+    {
+      "name": "Participedia",
+      "url": "https://participedia.net/",
+      "path": "browse/resources/participedia-v99p3t/"
+    },
+    {
+      "name": "Pennsylvania Horticultural Society (PHS): Landscape Programs and McLean Library",
+      "url": "https://phsonline.org/",
+      "path": "browse/resources/pennsylvania-horticultural-society-phs-landscape-programs-and-mclean-library-pr9dsl/"
+    },
+    {
+      "name": "Pictoplasma",
+      "url": "https://pictoplasma.com/",
+      "path": "browse/resources/pictoplasma-1iuzy7n/"
+    },
+    {
+      "name": "Policy Horizons Canada: Foresight Training Resources",
+      "url": "https://horizons.service.canada.ca/en/resources/",
+      "path": "browse/resources/policy-horizons-canada-foresight-training-resources-wvxdaw/"
+    },
+    {
+      "name": "Poster House",
+      "url": "https://posterhouse.org/",
+      "path": "browse/resources/poster-house-7jrw3e/"
+    },
+    {
+      "name": "Practice of Architecture",
+      "url": "https://practiceofarchitecture.com/",
+      "path": "browse/resources/practice-of-architecture-ma6ydn/"
+    },
+    {
+      "name": "Prestel Publishing",
+      "url": "https://prestel.com/",
+      "path": "browse/resources/prestel-publishing-15y5sb/"
+    },
+    {
+      "name": "Princeton University Art Museum Collections",
+      "url": "https://artmuseum.princeton.edu/art/collections",
+      "path": "browse/resources/princeton-university-art-museum-collections-qx7xu5/"
+    },
+    {
+      "name": "Print Studio",
+      "url": "https://rodighiero.github.io/print-studio/",
+      "path": "browse/resources/print-studio-6pgln3/"
+    },
+    {
+      "name": "Project Jupyter",
+      "url": "https://jupyter.org/",
+      "path": "browse/resources/project-jupyter-1mdlg98/"
+    },
+    {
+      "name": "Project Management Institute (PMI)",
+      "url": "https://www.pmi.org/",
+      "path": "browse/resources/project-management-institute-pmi-8js46m/"
+    },
+    {
+      "name": "Public Design Atlas",
+      "url": "https://www.designatlas.org/en/",
+      "path": "browse/resources/public-design-atlas-jpw73l/"
+    },
+    {
+      "name": "Q08 Design Store",
+      "url": "https://q08design.com/",
+      "path": "browse/resources/q08-design-store-1k4jdtx/"
+    },
+    {
+      "name": "Qatar Digital Library",
+      "url": "https://www.qdl.qa/en",
+      "path": "browse/resources/qatar-digital-library-1sua11q/"
+    },
+    {
+      "name": "Queretaro Design Week",
+      "url": "https://www.worlddesignweeks.org/members/queretaro-design-week",
+      "path": "browse/weeks/queretaro-design-week-l75u39/"
+    },
+    {
+      "name": "RADAR",
+      "url": "https://www.radardao.xyz/",
+      "path": "browse/resources/radar-euvmvp/"
+    },
+    {
+      "name": "Rayyan",
+      "url": "https://www.rayyan.ai/",
+      "path": "browse/resources/rayyan-1gtfl8s/"
+    },
+    {
+      "name": "Red Dot Design Museum Essen",
+      "url": "https://www.red-dot-design-museum.org/essen",
+      "path": "browse/resources/red-dot-design-museum-essen-1en5krr/"
+    },
+    {
+      "name": "Red Dot Design Museum Singapore",
+      "url": "https://museum.red-dot.sg/",
+      "path": "browse/resources/red-dot-design-museum-singapore-6tni0c/"
+    },
+    {
+      "name": "Red Sea International Film Festival",
+      "url": "https://redseafilmfest.com/",
+      "path": "browse/resources/red-sea-international-film-festival-1rzp3cw/"
+    },
+    {
+      "name": "Regenerative Ecologies of Design & Production (RED&Pro)",
+      "url": "https://cordis.europa.eu/project/id/101286792",
+      "path": "browse/resources/regenerative-ecologies-of-design-production-red-pro-1wciz1p/"
+    },
+    {
+      "name": "Research Through Design (RTD): Conference Series and Proceedings",
+      "url": "https://researchthroughdesign.org/conference-series/",
+      "path": "browse/resources/research-through-design-rtd-conference-series-and-proceedings-1dwsol2/"
+    },
+    {
+      "name": "ResearchRabbit",
+      "url": "https://www.researchrabbit.ai/",
+      "path": "browse/resources/researchrabbit-16gz4x5/"
+    },
+    {
+      "name": "RESET: Building Performance Standards",
+      "url": "https://www.reset.build/",
+      "path": "browse/resources/reset-building-performance-standards-1779j6f/"
+    },
+    {
+      "name": "Reuters Institute for the Study of Journalism: Research",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/research",
+      "path": "browse/resources/reuters-institute-for-the-study-of-journalism-research-qfndk1/"
+    },
+    {
+      "name": "Revolution Crossroads",
+      "url": "https://huggingface.co/RevolutionCrossroads",
+      "path": "browse/resources/revolution-crossroads-1tuehth/"
+    },
+    {
+      "name": "Rhino MCP Platform",
+      "url": "https://mcneel.github.io/RhinoAI/",
+      "path": "browse/resources/rhino-mcp-platform-1yhtxzh/"
+    },
+    {
+      "name": "RIBA Future Architects",
+      "url": "https://www.riba.org/learn/become-an-architect/apprenticeships/future-architects/",
+      "path": "browse/resources/riba-future-architects-1flessv/"
+    },
+    {
+      "name": "Right Aligned Academy",
+      "url": "https://rightalignedacademy.com/",
+      "path": "browse/resources/right-aligned-academy-14rpm5e/"
+    },
+    {
+      "name": "Rijksmuseum Online Collection",
+      "url": "https://www.rijksmuseum.nl/en/collection",
+      "path": "browse/resources/rijksmuseum-online-collection-1lcca5v/"
+    },
+    {
+      "name": "RISD Museum Digital Collection",
+      "url": "https://risdmuseum.org/art-design/collection",
+      "path": "browse/resources/risd-museum-digital-collection-1b5rqvk/"
+    },
+    {
+      "name": "RISD Nature Lab",
+      "url": "https://naturelab.risd.edu/",
+      "path": "browse/resources/risd-nature-lab-15q03ab/"
+    },
+    {
+      "name": "Rizzoli International Publications",
+      "url": "https://www.rizzoliusa.com/",
+      "path": "browse/resources/rizzoli-international-publications-1l16x2v/"
+    },
+    {
+      "name": "RMIT University Practice Research Portal",
+      "url": "https://practice-research.com/",
+      "path": "browse/resources/rmit-university-practice-research-portal-1se3m19/"
+    },
+    {
+      "name": "Royal Institute of British Architects (RIBA)",
+      "url": "https://www.riba.org/",
+      "path": "browse/resources/royal-institute-of-british-architects-riba-1k02miq/"
+    },
+    {
+      "name": "RPDC Design Week",
+      "url": "https://www.worlddesignweeks.org/members/rpdc-design-week",
+      "path": "browse/weeks/rpdc-design-week-2y8wpk/"
+    },
+    {
+      "name": "RSD Systemic Design Repository",
+      "url": "https://rsdsymposium.org/",
+      "path": "browse/resources/rsd-systemic-design-repository-19uxjla/"
+    },
+    {
+      "name": "Sage Research Methods",
+      "url": "https://learningresources.sagepub.com/research-methods",
+      "path": "browse/resources/sage-research-methods-1op05aa/"
+    },
+    {
+      "name": "Salone del Mobile.Milano",
+      "url": "https://www.salonemilano.it/en",
+      "path": "browse/resources/salone-del-mobile-milano-jijglk/"
+    },
+    {
+      "name": "San Diego Design Week",
+      "url": "https://sddesignweek.org/",
+      "path": "browse/weeks/san-diego-design-week-4a68bw/"
+    },
+    {
+      "name": "Sanford Underground Research Facility Artist-in-Residence",
+      "url": "https://sanfordlab.org/programs/SURFAiR",
+      "path": "browse/resources/sanford-underground-research-facility-artist-in-residence-1y9p6yn/"
+    },
+    {
+      "name": "São Paulo International Architecture Biennale",
+      "url": "https://bienaldearquitetura.org.br/en/",
+      "path": "browse/resources/sao-paulo-international-architecture-biennale-ibkt50/"
+    },
+    {
+      "name": "Saudi State of Culture 2023 Report",
+      "url": "https://spa.gov.sa/N2165521",
+      "path": "browse/resources/saudi-state-of-culture-2023-report-n10345/"
+    },
+    {
+      "name": "Saudi Vision 2030 Annual Report 2023",
+      "url": "https://www.vision2030.gov.sa/media/xi2jlj0y/english_vision2030_annual_report_2023.pdf",
+      "path": "browse/resources/saudi-vision-2030-annual-report-2023-bd7k4y/"
+    },
+    {
+      "name": "School of Critical Design",
+      "url": "https://www.critical.design/thinking",
+      "path": "browse/resources/school-of-critical-design-1wg2zt/"
+    },
+    {
+      "name": "Science Gallery Network",
+      "url": "https://sciencegallery.org/",
+      "path": "browse/resources/science-gallery-network-ksb8mv/"
+    },
+    {
+      "name": "Scite",
+      "url": "https://scite.ai/",
+      "path": "browse/resources/scite-1ebckb5/"
+    },
+    {
+      "name": "Seattle Design Festival",
+      "url": "https://seadesignfest.org/",
+      "path": "browse/weeks/seattle-design-festival-1lhaoha/"
+    },
+    {
+      "name": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/",
+      "path": "browse/resources/semantic-scholar-24j7km/"
+    },
+    {
+      "name": "Seoul Biennale of Architecture and Urbanism",
+      "url": "https://seoulbiennale.org/front/eng/about/biennaleinfo.do",
+      "path": "browse/resources/seoul-biennale-of-architecture-and-urbanism-wgtmar/"
+    },
+    {
+      "name": "Seoul Design Festival",
+      "url": "https://seoul.designfestival.co.kr/en/main/",
+      "path": "browse/weeks/seoul-design-festival-c3liv4/"
+    },
+    {
+      "name": "Serpentine Pavilion",
+      "url": "https://www.serpentinegalleries.org/whats-on/serpentine-pavilion-2026-by-isabel-abascal-and-alessandro-arienzo-lanza-atelier/",
+      "path": "browse/resources/serpentine-pavilion-6u78jc/"
+    },
+    {
+      "name": "Service Design Network",
+      "url": "https://service-design-network.org/",
+      "path": "browse/resources/service-design-network-lou5xe/"
+    },
+    {
+      "name": "Service Design Network: Service Design Glossary",
+      "url": "https://www.service-design-network.org/service-design-glossary",
+      "path": "browse/resources/service-design-network-service-design-glossary-vinl8y/"
+    },
+    {
+      "name": "Service Design Tools",
+      "url": "https://servicedesigntools.org/",
+      "path": "browse/resources/service-design-tools-1vj8upv/"
+    },
+    {
+      "name": "Sharjah Architecture Triennial",
+      "url": "https://www.sharjaharchitecture.org/",
+      "path": "browse/resources/sharjah-architecture-triennial-rydoxc/"
+    },
+    {
+      "name": "Sharjah Biennial",
+      "url": "https://www.sharjahart.org/en/sharjah-biennial/sb-17",
+      "path": "browse/resources/sharjah-biennial-mnqxep/"
+    },
+    {
+      "name": "Sharpen",
+      "url": "https://sharpen.design/",
+      "path": "browse/resources/sharpen-1qn4ru4/"
+    },
+    {
+      "name": "She Ji: The Journal of Design, Economics, and Innovation",
+      "url": "https://www.keaipublishing.com/en/journals/she-ji-the-journal-of-design-economics-and-innovation/",
+      "path": "browse/resources/she-ji-the-journal-of-design-economics-and-innovation-15tqyy6/"
+    },
+    {
+      "name": "Shenzhen Design Week",
+      "url": "https://www.worlddesignweeks.org/members/shenzhen-design-week",
+      "path": "browse/weeks/shenzhen-design-week-1sfeha/"
+    },
+    {
+      "name": "Singapore Art Week",
+      "url": "https://www.artweek.sg/",
+      "path": "browse/resources/singapore-art-week-5oqthz/"
+    },
+    {
+      "name": "Singapore Design Biennale",
+      "url": "https://sdb.designsingapore.org/",
+      "path": "browse/weeks/singapore-design-biennale-hbakfw/"
+    },
+    {
+      "name": "Smithsonian Archives of American Art",
+      "url": "https://www.aaa.si.edu/",
+      "path": "browse/resources/smithsonian-archives-of-american-art-12zzpur/"
+    },
+    {
+      "name": "Smithsonian Learning Lab",
+      "url": "https://learninglab.si.edu/",
+      "path": "browse/resources/smithsonian-learning-lab-yvn5e2/"
+    },
+    {
+      "name": "Smithsonian National Museum of African Art",
+      "url": "https://africa.si.edu/",
+      "path": "browse/resources/smithsonian-national-museum-of-african-art-156u0k9/"
+    },
+    {
+      "name": "Smithsonian Open Access",
+      "url": "https://www.si.edu/openaccess",
+      "path": "browse/resources/smithsonian-open-access-bnoice/"
+    },
+    {
+      "name": "Smithsonian Transcription Center",
+      "url": "https://transcription.si.edu/",
+      "path": "browse/resources/smithsonian-transcription-center-418v5v/"
+    },
+    {
+      "name": "Social Design Network",
+      "url": "https://socialdesignnetwork.org/",
+      "path": "browse/resources/social-design-network-10clpko/"
+    },
+    {
+      "name": "Social Design Network Conference 2025: Program Archive",
+      "url": "https://conference.socialdesignnetwork.org/",
+      "path": "browse/resources/social-design-network-conference-2025-program-archive-zi77kk/"
+    },
+    {
+      "name": "Social Workers Who Design",
+      "url": "https://www.socialworkerswho.design/",
+      "path": "browse/resources/social-workers-who-design-jdbxjm/"
+    },
+    {
+      "name": "Society for College and University Planning (SCUP)",
+      "url": "https://www.scup.org/",
+      "path": "browse/resources/society-for-college-and-university-planning-scup-oxp0gr/"
+    },
+    {
+      "name": "Society for Design Administration (SDA)",
+      "url": "https://www.sdanational.org/",
+      "path": "browse/resources/society-for-design-administration-sda-e5w0ik/"
+    },
+    {
+      "name": "Society for Experiential Graphic Design (SEGD)",
+      "url": "https://segd.org/",
+      "path": "browse/resources/society-for-experiential-graphic-design-segd-y2n4x2/"
+    },
+    {
+      "name": "Society for Marketing Professional Services (SMPS)",
+      "url": "https://smps.org/",
+      "path": "browse/resources/society-for-marketing-professional-services-smps-1ojgkus/"
+    },
+    {
+      "name": "Society of American Archivists: Finding Design Records",
+      "url": "https://www2.archivists.org/groups/design-records-section/finding-design-records",
+      "path": "browse/resources/society-of-american-archivists-finding-design-records-1wzt3li/"
+    },
+    {
+      "name": "Society of American Military Engineers (SAME)",
+      "url": "https://www.same.org/",
+      "path": "browse/resources/society-of-american-military-engineers-same-12ak7h0/"
+    },
+    {
+      "name": "Society of Architectural Historians",
+      "url": "https://sah.org/",
+      "path": "browse/resources/society-of-architectural-historians-1nu54ar/"
+    },
+    {
+      "name": "Society of Typographic Aficionados (SOTA)",
+      "url": "https://www.typecon.com/sota",
+      "path": "browse/resources/society-of-typographic-aficionados-sota-17n8o4s/"
+    },
+    {
+      "name": "Society of Women Engineers (SWE)",
+      "url": "https://swe.org/",
+      "path": "browse/resources/society-of-women-engineers-swe-13bttbk/"
+    },
+    {
+      "name": "Sotheby's Institute of Art — Online Continuing Education",
+      "url": "https://sothebysinstitute.com/continuing-education/online/",
+      "path": "browse/resources/sotheby-s-institute-of-art-online-continuing-education-1kw7y38/"
+    },
+    {
+      "name": "Speculative Futures / Design Futures Initiative (DFI)",
+      "url": "https://www.speculativefutures.design/",
+      "path": "browse/resources/speculative-futures-design-futures-initiative-dfi-wcqt1p/"
+    },
+    {
+      "name": "Stanford HAI AI Index 2026",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+      "path": "browse/resources/stanford-hai-ai-index-2026-1xi1j9p/"
+    },
+    {
+      "name": "Stanford NeuroDesign Research",
+      "url": "https://neurodesign.stanford.edu/",
+      "path": "browse/resources/stanford-neurodesign-research-1w7zq71/"
+    },
+    {
+      "name": "State of the Designer 2026: Figma",
+      "url": "https://www.figma.com/reports/state-of-the-designer-2026/",
+      "path": "browse/resources/state-of-the-designer-2026-figma-10jsm7y/"
+    },
+    {
+      "name": "Stockholm Design Week",
+      "url": "https://stockholmdesignweek.com/",
+      "path": "browse/weeks/stockholm-design-week-1n4kxvo/"
+    },
+    {
+      "name": "SuperFriendly",
+      "url": "https://superfriendlydesign.systems/",
+      "path": "browse/resources/superfriendly-1cid93h/"
+    },
+    {
+      "name": "Systematic Review of Foresight Scenario Methods (2026)",
+      "url": "https://doi.org/10.1186/s40309-026-00298-4",
+      "path": "browse/resources/systematic-review-of-foresight-scenario-methods-2026-18zf89y/"
+    },
+    {
+      "name": "Systemic Design Practice Wheel",
+      "url": "https://www.newknow.how/resources/systemic-design-practice-wheel",
+      "path": "browse/resources/systemic-design-practice-wheel-rk9t3v/"
+    },
+    {
+      "name": "Taiwan Design Museum",
+      "url": "https://www.tdri.org.tw/en/service-and-space/taiwan-design-museum",
+      "path": "browse/resources/taiwan-design-museum-zxokll/"
+    },
+    {
+      "name": "Taiwan Design Week",
+      "url": "https://www.tdri.org.tw/en",
+      "path": "browse/weeks/taiwan-design-week-1x851br/"
+    },
+    {
+      "name": "Tallinn Architecture Biennale",
+      "url": "https://2026.tab.ee/",
+      "path": "browse/resources/tallinn-architecture-biennale-1hzk204/"
+    },
+    {
+      "name": "Tallinn Design Festival / Disainiöö",
+      "url": "https://www.tallinndesignfestival.com/",
+      "path": "browse/weeks/tallinn-design-festival-disainioo-45m9s9/"
+    },
+    {
+      "name": "Tashkent Design Week",
+      "url": "https://www.designweek.uz/",
+      "path": "browse/weeks/tashkent-design-week-1ltsfot/"
+    },
+    {
+      "name": "TBD Catalog: Design Fiction Case Study",
+      "url": "https://nearfuturelaboratory.com/projects/en/tbd-catalog/",
+      "path": "browse/resources/tbd-catalog-design-fiction-case-study-o1fq76/"
+    },
+    {
+      "name": "Tbilisi Architecture Biennial",
+      "url": "https://biennial.ge/",
+      "path": "browse/resources/tbilisi-architecture-biennial-1kv3ev3/"
+    },
+    {
+      "name": "Teaching Design",
+      "url": "https://teachingdesign.substack.com/",
+      "path": "browse/resources/teaching-design-1i5b6lv/"
+    },
+    {
+      "name": "Texas Design Week",
+      "url": "https://www.texasdesignweek.com/",
+      "path": "browse/weeks/texas-design-week-s9gzgk/"
+    },
+    {
+      "name": "Texas Society of Architects (TxA)",
+      "url": "https://texasarchitects.org/",
+      "path": "browse/resources/texas-society-of-architects-txa-181dzww/"
+    },
+    {
+      "name": "Textile Futures 2040",
+      "url": "https://www.textilefutures2040.com/",
+      "path": "browse/resources/textile-futures-2040-ls51sc/"
+    },
+    {
+      "name": "Textile Research Centre Leiden",
+      "url": "https://www.trc-leiden.nl/",
+      "path": "browse/resources/textile-research-centre-leiden-1wujlov/"
+    },
+    {
+      "name": "The Design Index",
+      "url": "https://designindex.directory/",
+      "path": "browse/resources/the-design-index-1mqrzrq/"
+    },
+    {
+      "name": "The Design Kids",
+      "url": "https://thedesignkids.org/",
+      "path": "browse/resources/the-design-kids-1gz5wpn/"
+    },
+    {
+      "name": "The Design Society",
+      "url": "https://www.designsociety.org/",
+      "path": "browse/resources/the-design-society-1qcg41k/"
+    },
+    {
+      "name": "The Dots",
+      "url": "https://the-dots.com/",
+      "path": "browse/resources/the-dots-wunmnk/"
+    },
+    {
+      "name": "The Experiential Design Index",
+      "url": "https://sitara.systems/experiential-design-index/",
+      "path": "browse/resources/the-experiential-design-index-10j797y/"
+    },
+    {
+      "name": "The Future Laboratory",
+      "url": "https://www.thefuturelaboratory.com/",
+      "path": "browse/resources/the-future-laboratory-11q8aoq/"
+    },
+    {
+      "name": "The Gardens of New Netherland: Cultivating a Sense of Belonging",
+      "url": "https://niche-canada.org/2026/11/26/the-gardens-of-new-netherland-cultivating-a-sense-of-belonging/",
+      "path": "browse/resources/the-gardens-of-new-netherland-cultivating-a-sense-of-belonging-1membsu/"
+    },
+    {
+      "name": "The Graphics Fairy",
+      "url": "https://thegraphicsfairy.com/",
+      "path": "browse/resources/the-graphics-fairy-1s2c69z/"
+    },
+    {
+      "name": "The History of Iranian Graphic Design: A Visual Encyclopedia",
+      "url": "https://a-g-i.org/design/book-the-history-of-iranian-graphic-design-2026",
+      "path": "browse/resources/the-history-of-iranian-graphic-design-a-visual-encyclopedia-8t18p7/"
+    },
+    {
+      "name": "The Human Experience (The Creativity Conference)",
+      "url": "https://www.playhuman.com/networks/thehumanexperience",
+      "path": "browse/resources/the-human-experience-the-creativity-conference-4j06pc/"
+    },
+    {
+      "name": "The Metropolitan Museum of Art Collection",
+      "url": "https://www.metmuseum.org/art/collection",
+      "path": "browse/resources/the-metropolitan-museum-of-art-collection-l6jtz8/"
+    },
+    {
+      "name": "The Millennium Project",
+      "url": "https://www.millennium-project.org/",
+      "path": "browse/resources/the-millennium-project-gm8m80/"
+    },
+    {
+      "name": "The Moment",
+      "url": "https://www.themoment.is/",
+      "path": "browse/resources/the-moment-xq55xn/"
+    },
+    {
+      "name": "The One Club for Creativity",
+      "url": "https://www.oneclub.org/",
+      "path": "browse/resources/the-one-club-for-creativity-kz654g/"
+    },
+    {
+      "name": "The Pitch Canvas",
+      "url": "https://best3minutes.com/the-pitch-canvas/",
+      "path": "browse/resources/the-pitch-canvas-8mpru6/"
+    },
+    {
+      "name": "The Public Domain Review",
+      "url": "https://publicdomainreview.org/",
+      "path": "browse/resources/the-public-domain-review-1b2lqvw/"
+    },
+    {
+      "name": "The Swiss Innovation Academy",
+      "url": "https://store.swissinnovation.academy/",
+      "path": "browse/resources/the-swiss-innovation-academy-1g64cw6/"
+    },
+    {
+      "name": "The Textile Atlas",
+      "url": "https://www.thetextileatlas.com/",
+      "path": "browse/resources/the-textile-atlas-j01vk4/"
+    },
+    {
+      "name": "The Textile Museum at George Washington University",
+      "url": "https://museum.gwu.edu/collections",
+      "path": "browse/resources/the-textile-museum-at-george-washington-university-gbyt9d/"
+    },
+    {
+      "name": "The Trend File",
+      "url": "https://thetrendfile.com/",
+      "path": "browse/resources/the-trend-file-2mji/"
+    },
+    {
+      "name": "The World in 2050: Global UNESCO Chair Lecture Series",
+      "url": "https://www.eurac.edu/en/unesco-chair/unesco-lehrstuhl/the-world-in-2050-designing-global-futures",
+      "path": "browse/resources/the-world-in-2050-global-unesco-chair-lecture-series-1pglwho/"
+    },
+    {
+      "name": "Tijuana Design Week",
+      "url": "https://www.worlddesignweeks.org/members/tijuana-design-week",
+      "path": "browse/weeks/tijuana-design-week-1a0kg0x/"
+    },
+    {
+      "name": "Trans4Demo",
+      "url": "https://trans4demo.eu/",
+      "path": "browse/resources/trans4demo-id4co2/"
+    },
+    {
+      "name": "Triennale Milano",
+      "url": "https://triennale.org/en",
+      "path": "browse/resources/triennale-milano-nl4ghw/"
+    },
+    {
+      "name": "Triennale Milano International Exhibition",
+      "url": "https://triennale.org/en/24th-international-exhibition",
+      "path": "browse/resources/triennale-milano-international-exhibition-1n3e8v8/"
+    },
+    {
+      "name": "Tropy",
+      "url": "https://tropy.org/",
+      "path": "browse/resources/tropy-ytrjlv/"
+    },
+    {
+      "name": "TxA Annual Conference & Design Expo",
+      "url": "https://texasarchitects.org/design-expo/",
+      "path": "browse/resources/txa-annual-conference-design-expo-1003vze/"
+    },
+    {
+      "name": "Type Directors Club",
+      "url": "https://tdc.org/",
+      "path": "browse/resources/type-directors-club-5ihlag/"
+    },
+    {
+      "name": "Typotheque",
+      "url": "https://www.typotheque.com/",
+      "path": "browse/resources/typotheque-1t5knht/"
+    },
+    {
+      "name": "U.S. Green Building Council (USGBC)",
+      "url": "https://www.usgbc.org/",
+      "path": "browse/resources/u-s-green-building-council-usgbc-1r06ufu/"
+    },
+    {
+      "name": "U.S. Institute of Building Documentation (USIBD)",
+      "url": "https://usibd.org/",
+      "path": "browse/resources/u-s-institute-of-building-documentation-usibd-1wa5apg/"
+    },
+    {
+      "name": "UCDA Design Conference",
+      "url": "https://www.ucda.com/events/231/",
+      "path": "browse/resources/ucda-design-conference-1upmfrr/"
+    },
+    {
+      "name": "UCLA Art Sci Center and Lab",
+      "url": "https://www.artsci.ucla.edu/research",
+      "path": "browse/resources/ucla-art-sci-center-and-lab-7s277y/"
+    },
+    {
+      "name": "UCLA Modern Endangered Archives Program (MEAP)",
+      "url": "https://meap.library.ucla.edu/",
+      "path": "browse/resources/ucla-modern-endangered-archives-program-meap-3nlvio/"
+    },
+    {
+      "name": "UIA World Congress of Architects",
+      "url": "https://www.uia-architectes.org/en/architecture-events/world-congresses-of-architects/",
+      "path": "browse/resources/uia-world-congress-of-architects-4v42co/"
+    },
+    {
+      "name": "UK Government Futures Toolkit",
+      "url": "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html",
+      "path": "browse/resources/uk-government-futures-toolkit-u18sk/"
+    },
+    {
+      "name": "Ukrainian Design & Innovation Week",
+      "url": "https://www.worlddesignweeks.org/members/ukrainian-design-innovation-week",
+      "path": "browse/weeks/ukrainian-design-innovation-week-13ynndn/"
+    },
+    {
+      "name": "UNCTAD Creative Economy Outlook 2024",
+      "url": "https://unctad.org/publication/creative-economy-outlook-2024",
+      "path": "browse/resources/unctad-creative-economy-outlook-2024-cir8sc/"
+    },
+    {
+      "name": "UNCTAD Data Hub: Creative Goods and Services",
+      "url": "https://unctadstat.unctad.org/insights/theme/233",
+      "path": "browse/resources/unctad-data-hub-creative-goods-and-services-6e8a5l/"
+    },
+    {
+      "name": "UNDP Foresight for Strategic Planning Toolkit (2026)",
+      "url": "https://www.undp.org/future-development/publications/undps-foresight-strategic-planning-toolkit",
+      "path": "browse/resources/undp-foresight-for-strategic-planning-toolkit-2026-mbyz7h/"
+    },
+    {
+      "name": "UNESCO Framework for Cultural Statistics (2025)",
+      "url": "https://www.uis.unesco.org/en/methods-and-tools/framework-cultural-statistics",
+      "path": "browse/resources/unesco-framework-for-cultural-statistics-2025-1owjqis/"
+    },
+    {
+      "name": "UNESCO Futures Literacy Resources",
+      "url": "https://www.unesco.org/en/futures-literacy/resources",
+      "path": "browse/resources/unesco-futures-literacy-resources-1q22nsv/"
+    },
+    {
+      "name": "UNESCO Global Anticipatory Policy (GAP) Coalition",
+      "url": "https://www.unesco.org/en/futures-literacy/gap-coalition",
+      "path": "browse/resources/unesco-global-anticipatory-policy-gap-coalition-z67fpf/"
+    },
+    {
+      "name": "UNESCO Institute for Statistics Data Browser",
+      "url": "https://databrowser.uis.unesco.org/",
+      "path": "browse/resources/unesco-institute-for-statistics-data-browser-1jy8kgn/"
+    },
+    {
+      "name": "UNESCO Open Science Toolkit",
+      "url": "https://www.unesco.org/en/open-science/toolkit",
+      "path": "browse/resources/unesco-open-science-toolkit-15v6mb9/"
+    },
+    {
+      "name": "UNESCO Thesaurus",
+      "url": "https://vocabularies.unesco.org/unesco/en/",
+      "path": "browse/resources/unesco-thesaurus-1xaqv14/"
+    },
+    {
+      "name": "United States Institute for Theatre Technology (USITT)",
+      "url": "https://www.usitt.org/",
+      "path": "browse/resources/united-states-institute-for-theatre-technology-usitt-5k1nd1/"
+    },
+    {
+      "name": "University & College Designers Association (UCDA)",
+      "url": "https://www.ucda.com/",
+      "path": "browse/resources/university-college-designers-association-ucda-12i2jr6/"
+    },
+    {
+      "name": "University of Brighton Design Archives",
+      "url": "https://designarchives.brighton.ac.uk/",
+      "path": "browse/resources/university-of-brighton-design-archives-1qvqzvv/"
+    },
+    {
+      "name": "University of Wyoming Ann Simpson Artmobile",
+      "url": "https://www.uwyo.edu/artmuseum/education/ann-simpson-artmobile/index.html",
+      "path": "browse/resources/university-of-wyoming-ann-simpson-artmobile-v1g60a/"
+    },
+    {
+      "name": "Unstable Design Lab (University of Colorado Boulder)",
+      "url": "https://unstable.design/",
+      "path": "browse/resources/unstable-design-lab-university-of-colorado-boulder-1cjgez/"
+    },
+    {
+      "name": "Urban Design for the Public Good: Dutch Urbanism",
+      "url": "https://learningforlife.tudelft.nl/urban-design-for-the-public-good-dutch-urbanism/",
+      "path": "browse/resources/urban-design-for-the-public-good-dutch-urbanism-1r83n23/"
+    },
+    {
+      "name": "Urban Land Institute (ULI)",
+      "url": "https://uli.org/",
+      "path": "browse/resources/urban-land-institute-uli-136mbxz/"
+    },
+    {
+      "name": "UXtweak",
+      "url": "https://www.uxtweak.com/",
+      "path": "browse/resources/uxtweak-13vk4wo/"
+    },
+    {
+      "name": "V&A Archive of Art and Design",
+      "url": "https://www.vam.ac.uk/info/archive-of-art-and-design",
+      "path": "browse/resources/v-a-archive-of-art-and-design-bdfut2/"
+    },
+    {
+      "name": "V&A Digital Art & Design Collection",
+      "url": "https://www.vam.ac.uk/collections/digital-art-design",
+      "path": "browse/resources/v-a-digital-art-design-collection-k22cmf/"
+    },
+    {
+      "name": "VADS: Visual Arts Data Service",
+      "url": "https://vads.ac.uk/",
+      "path": "browse/resources/vads-visual-arts-data-service-g7w1ez/"
+    },
+    {
+      "name": "Van Alen Institute",
+      "url": "https://www.vanalen.org/",
+      "path": "browse/resources/van-alen-institute-11fiuvh/"
+    },
+    {
+      "name": "Venice Design Week",
+      "url": "https://www.venicedesignweek.com/",
+      "path": "browse/weeks/venice-design-week-7zf4r9/"
+    },
+    {
+      "name": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/",
+      "path": "browse/resources/victoria-and-albert-museum-1o3xnrg/"
+    },
+    {
+      "name": "Vienna Design Week",
+      "url": "https://www.viennadesignweek.at/en/",
+      "path": "browse/weeks/vienna-design-week-zqtyh8/"
+    },
+    {
+      "name": "Virginia Tech Institute for Creativity, Arts, and Technology (ICAT)",
+      "url": "https://icat.vt.edu/",
+      "path": "browse/resources/virginia-tech-institute-for-creativity-arts-and-technology-icat-18q1t0s/"
+    },
+    {
+      "name": "Vitra Design Museum",
+      "url": "https://www.design-museum.de/en/",
+      "path": "browse/resources/vitra-design-museum-dcqtls/"
+    },
+    {
+      "name": "VMARK Vietnam Design Week",
+      "url": "https://www.vietnamdesignweek.org/",
+      "path": "browse/weeks/vmark-vietnam-design-week-sx69gi/"
+    },
+    {
+      "name": "W3C WAI Accessibility Tutorials",
+      "url": "https://www.w3.org/WAI/tutorials/",
+      "path": "browse/resources/w3c-wai-accessibility-tutorials-dmlhmc/"
+    },
+    {
+      "name": "WFSF Futures Publications and Journals",
+      "url": "https://wfsf.org/futures-publications-journals/",
+      "path": "browse/resources/wfsf-futures-publications-and-journals-9rnelr/"
+    },
+    {
+      "name": "Wharton Human-AI Research",
+      "url": "https://ai.wharton.upenn.edu/",
+      "path": "browse/resources/wharton-human-ai-research-11t6p2c/"
+    },
+    {
+      "name": "Winterthur Library Digital Resources",
+      "url": "https://www.winterthur.org/exhibitions-and-collections/library/digital-resources/",
+      "path": "browse/resources/winterthur-library-digital-resources-13asj3i/"
+    },
+    {
+      "name": "WIPO Global Design Database",
+      "url": "https://www.wipo.int/en/web/global-design-database",
+      "path": "browse/resources/wipo-global-design-database-19dq3ed/"
+    },
+    {
+      "name": "WIPO Global Innovation Index",
+      "url": "https://www.wipo.int/en/web/global-innovation-index",
+      "path": "browse/resources/wipo-global-innovation-index-1sgwlyh/"
+    },
+    {
+      "name": "Women in Healthcare",
+      "url": "https://www.womeninhealthcare.org/",
+      "path": "browse/resources/women-in-healthcare-6xtlde/"
+    },
+    {
+      "name": "Women in Innovation (WIN)",
+      "url": "https://womenininnovation.co/",
+      "path": "browse/resources/women-in-innovation-win-12ede01/"
+    },
+    {
+      "name": "World Architecture Day",
+      "url": "https://www.uia-architectes.org/en/architecture-events/world-architecture-days/",
+      "path": "browse/resources/world-architecture-day-4jwzia/"
+    },
+    {
+      "name": "World Art Day",
+      "url": "https://www.unesco.org/en/days/world-art",
+      "path": "browse/resources/world-art-day-bpawv7/"
+    },
+    {
+      "name": "World Bank DataBank",
+      "url": "https://databank.worldbank.org/",
+      "path": "browse/resources/world-bank-databank-as9ndx/"
+    },
+    {
+      "name": "World Creativity and Innovation Day",
+      "url": "https://www.un.org/en/observances/world-creativity-and-innovation-day",
+      "path": "browse/resources/world-creativity-and-innovation-day-14017ev/"
+    },
+    {
+      "name": "World Design Organization",
+      "url": "https://wdo.org/",
+      "path": "browse/resources/world-design-organization-1kilsjf/"
+    },
+    {
+      "name": "World Engineering Day for Sustainable Development",
+      "url": "https://www.unesco.org/en/days/engineering-sustainable-development",
+      "path": "browse/resources/world-engineering-day-for-sustainable-development-n025i4/"
+    },
+    {
+      "name": "World Environment Day",
+      "url": "https://www.un.org/en/observances/environment-day/",
+      "path": "browse/resources/world-environment-day-v6rr1i/"
+    },
+    {
+      "name": "World Futures Studies Federation",
+      "url": "https://wfsf.org/",
+      "path": "browse/resources/world-futures-studies-federation-ozvazn/"
+    },
+    {
+      "name": "World Habitat Day",
+      "url": "https://www.un.org/en/observances/habitat-day",
+      "path": "browse/resources/world-habitat-day-tz96pv/"
+    },
+    {
+      "name": "World Industrial Design Day",
+      "url": "https://wdo.org/programmes/widd/",
+      "path": "browse/resources/world-industrial-design-day-c09zve/"
+    },
+    {
+      "name": "World Information Architecture Day",
+      "url": "https://www.information-architecture.world/worldiaday",
+      "path": "browse/resources/world-information-architecture-day-1mzhz6i/"
+    },
+    {
+      "name": "World Intellectual Property Day",
+      "url": "https://www.wipo.int/en/web/ipday",
+      "path": "browse/resources/world-intellectual-property-day-2sov0w/"
+    },
+    {
+      "name": "World Mental Health Day",
+      "url": "https://www.who.int/campaigns/world-mental-health-day",
+      "path": "browse/resources/world-mental-health-day-115l083/"
+    },
+    {
+      "name": "World Science Day for Peace and Development",
+      "url": "https://www.unesco.org/en/days/science-peace-development",
+      "path": "browse/resources/world-science-day-for-peace-and-development-1gu2gdq/"
+    },
+    {
+      "name": "World Thinking Day",
+      "url": "https://www.wagggs.org/en/what-we-do/world-thinking-day/",
+      "path": "browse/resources/world-thinking-day-qcwyu5/"
+    },
+    {
+      "name": "World Tourism Day",
+      "url": "https://www.unwto.org/world-tourism-day",
+      "path": "browse/resources/world-tourism-day-y6i1ou/"
+    },
+    {
+      "name": "World Urbanism Day / World Town Planning Day",
+      "url": "https://www.rtpi.org.uk/find-my-rtpi/rtpi-nations/international/world-town-planning-day/",
+      "path": "browse/resources/world-urbanism-day-world-town-planning-day-1t4asdb/"
+    },
+    {
+      "name": "World Usability Day",
+      "url": "https://worldusabilityday.org/",
+      "path": "browse/resources/world-usability-day-27mh8f/"
+    },
+    {
+      "name": "Yale University Art Gallery Collection",
+      "url": "https://artgallery.yale.edu/",
+      "path": "browse/resources/yale-university-art-gallery-collection-176bin9/"
+    },
+    {
+      "name": "Zagreb Design Week",
+      "url": "https://www.zagrebdesignweek.com/en/",
+      "path": "browse/weeks/zagreb-design-week-10ajs48/"
+    },
+    {
+      "name": "Zenodo",
+      "url": "https://zenodo.org/",
+      "path": "browse/resources/zenodo-p46woy/"
+    },
+    {
+      "name": "Zotero",
+      "url": "https://www.zotero.org/",
+      "path": "browse/resources/zotero-3zjg93/"
+    },
+    {
+      "name": "ZⓈONAMACO DISEÑO",
+      "url": "https://zsonamaco.com/zsonamaco-diseno/",
+      "path": "browse/resources/zsonamaco-diseno-lcb9c2/"
+    },
+    {
+      "name": "Zurich Design Weeks",
+      "url": "https://designweeks.ch/",
+      "path": "browse/weeks/zurich-design-weeks-1i93naf/"
+    }
+  ]
+}

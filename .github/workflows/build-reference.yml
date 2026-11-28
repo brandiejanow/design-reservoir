@@ -1,0 +1,71 @@
+name: Refresh static reference pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - data/resources.csv
+      - data/design-weeks.csv
+      - data/events.csv
+      - scripts/build_reference.mjs
+  workflow_dispatch:
+  schedule:
+    - cron: '45 14 * * *'
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: reference-generation
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate and validate reference pages
+        run: |
+          node --check app.js
+          node --check events/app.js
+          node --check assets/saved.js
+          node scripts/build_reference.mjs
+          python - <<'PY'
+          import json, pathlib, xml.etree.ElementTree as ET
+          m=json.loads(pathlib.Path('data/browse-manifest.json').read_text())
+          assert len({r['path'] for r in m['paths']})==m['records']
+          assert all(pathlib.Path(r['path'],'index.html').is_file() for r in m['paths'])
+          root=ET.parse('sitemap.xml').getroot()
+          assert len(root)==m['sitemapUrls']
+          base='https://brandiejanow.github.io/design-reservoir/'
+          for child in root:
+              url=next(iter(child)).text
+              assert url.startswith(base)
+              p=url[len(base):]
+              assert pathlib.Path(p+'index.html' if not p or p.endswith('/') else p).is_file(), url
+          assert pathlib.Path('events/calendar.ics').read_text().count('BEGIN:VEVENT')==m['events']
+          print(m['records'], 'records;', len(root), 'sitemap URLs;', m['events'], 'calendar entries')
+          PY
+      - name: Commit regenerated pages
+        id: commit
+        run: |
+          git add -A browse saved events/calendar.ics data/browse-manifest.json sitemap.xml index.html
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh static reference pages and calendar'
+            git push
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Request Pages rebuild
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"; then
+            echo "::warning::Static files were committed, but Pages did not accept a rebuild request. Check the repository publishing source and permissions."
+          fi
