@@ -8,7 +8,7 @@ The repository is the source of truth. The human-readable master table lives in 
 
 ## Reading the resource counts
 
-The homepage combines two datasets into a single searchable interface: **598 core resource records** in `data/resources.csv` and **83 recurring design weeks** in `data/design-weeks.csv`. That produces **681 searchable entries**. The counts refer to different collections and are displayed separately in the interface.
+The homepage combines the master resource and recurring design-week datasets. Counts are calculated from the current CSV files; the generated browse manifest records the totals for the static reference pages. Counts refer to separate collections and are not evidence of readership or institutional use.
 
 ## Suggest a research resource
 
@@ -16,8 +16,8 @@ Use the [Resource suggestion form](https://github.com/brandiejanow/design-reserv
 
 ## Current status
 
-- **598 active research and reference resource records**, including **38 research tools** classified by research workflow
-- **366 Design Atlas classification records** across ten families, representing **364 distinct discipline names**; Furniture design and Service design each appear in two families in the searchable [Design Atlas](atlas/)
+- Active reference records, including research tools classified by research workflow, are maintained in the master CSV.
+- Design Atlas classification records across ten families; Furniture design and Service design each appear in two families in the searchable [Design Atlas](atlas/)
 - *The Design Almanac 2026* has been reconciled section by section; changed, retired, generic, or unverified items are documented in [`data/almanac-review.csv`](data/almanac-review.csv)
 - **83 active or recurring global design weeks and citywide design festivals** are maintained in the [Design Weeks Index](design-weeks/) and also appear in the main directory under **Resource type → Design Week** and in the Events Calendar as recurring platforms
 - **258 current or forthcoming dated global events** across design, futures and foresight in the [Events Calendar](events/); the calendar also includes a searchable directory of recurring Design Weeks
@@ -25,7 +25,7 @@ Use the [Resource suggestion form](https://github.com/brandiejanow/design-reserv
 - [Knowledge of Design](https://brandiejanow.github.io/Knowledge-of-Design/index.html) is a resource in the main directory, linked to its official public website
 - Academic and cultural research sources from the Middle East and Gulf are included when relevant. Current events outside Saudi Arabia are assessed individually, while Saudi event listings remain restricted to eligible 2027-and-later programs. Earlier editorial decisions remain accessible through Git history.
 - automated URL auditing checks resource entries, design weeks, dated events and internal page links weekly and on manual request
-- a daily workflow removes dated events from the active calendar after their end date; previous records remain accessible through Git history
+- a daily workflow removes dated events from the active calendar after their end date; previous records are transferred to the public historical archive and retained in Git history
 - completed festival editions are excluded from the Events Calendar; their permanent listings stay in the Design Weeks Index even when next-edition dates are unannounced
 
 ## United States scan, November 24, 2026
