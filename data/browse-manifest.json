@@ -1,10 +1,10 @@
 {
-  "records": 681,
-  "resources": 598,
+  "records": 682,
+  "resources": 599,
   "weeks": 83,
   "groups": 261,
-  "events": 258,
-  "sitemapUrls": 964,
+  "events": 260,
+  "sitemapUrls": 965,
   "paths": [
     {
       "name": "21_21 DESIGN SIGHT",
@@ -1230,6 +1230,11 @@
       "name": "Elicit",
       "url": "https://elicit.com/",
       "path": "browse/resources/elicit-ejcr32/"
+    },
+    {
+      "name": "Ethnography and Qualitative Research International Conference (ERQ)",
+      "url": "https://erq-conference.soc.unitn.it/",
+      "path": "browse/resources/ethnography-and-qualitative-research-international-conference-erq-a0dcpe/"
     },
     {
       "name": "European Commission Collection of Foresight Engagement Tools",

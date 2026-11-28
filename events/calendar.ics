@@ -3947,4 +3947,40 @@ DESCRIPTION:Announced dates\; confirm with organizer. UN-Habitat and Mexi
 URL:https://wuf.unhabitat.org/news/un-habitat-and-mexico-city-unveil-date
  s-world-urban-forum-14
 END:VEVENT
+BEGIN:VEVENT
+UID:ivf903@design-reservoir
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:ERQ 2027\, panel 39: Ethnography meets participatory design in «
+ reworlding» (abstract deadline)
+LOCATION:Milan (conference)\, Italy
+DESCRIPTION:Announced dates\; confirm with organizer. Conference deadline
+  for English abstracts of up to 1\,000 words\, including panel 39. ERQ 2
+ 027 takes place June 3-5 in Milan. Convened by Liesbeth Huybrechts\, Cri
+ stiano Storni and Chiara Bassetti\, the panel examines ethnography\, par
+ ticipatory design and social and environmental questions. Include the co
+ ntribution title\, authors and chosen panel using the organizer's templa
+ te. Submission instructions are forthcoming\; no cutoff hour or time zon
+ e is stated.
+URL:https://erq-conference.soc.unitn.it/2026/11/07/39-ethnography-meets-p
+ articipatory-design-in-reworlding/
+END:VEVENT
+BEGIN:VEVENT
+UID:y0by9e@design-reservoir
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270606
+SUMMARY:11th Ethnography and Qualitative Research International Conferenc
+ e (ERQ 2027)
+LOCATION:Milan\, Italy
+DESCRIPTION:Announced dates\; confirm with organizer. Eleventh ERQ confer
+ ence at the University of Milano-Bicocca on ethnographic and qualitative
+  methods. Panel 39\, Ethnography meets participatory design in «reworld
+ ing»\, examines relationships between people and nonhuman environments\
+ , participatory research and sharing findings through design. The panel'
+ s day and time\, fees and online access are not stated in the reviewed p
+ ages. Registration is scheduled to open March 25\, 2027.
+URL:https://erq-conference.soc.unitn.it/
+END:VEVENT
 END:VCALENDAR
