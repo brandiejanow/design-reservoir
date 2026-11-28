@@ -6,6 +6,7 @@ on:
       - data/resources.csv
       - data/design-weeks.csv
       - data/events.csv
+      - data/events-archive.csv
       - scripts/build_reference.mjs
   workflow_dispatch:
   schedule:
@@ -51,7 +52,7 @@ jobs:
       - name: Commit regenerated pages
         id: commit
         run: |
-          git add -A browse saved events/calendar.ics data/browse-manifest.json sitemap.xml index.html
+          git add -A browse saved events/calendar.ics data/browse-manifest.json sitemap.xml index.html README.md
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
