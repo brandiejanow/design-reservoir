@@ -56,7 +56,7 @@ function render(){if(!ready)return;
  els.weekSection.hidden=visibleWeeks.length===0;
  els.count.textContent=total?`Showing ${begin+1}–${Math.min(begin+PAGE_SIZE,total)} of ${total} results · ${found.length} dated events + ${matchingWeeks.length} design weeks and festivals`:"No matching events";
  pager.nav.hidden=total<=PAGE_SIZE;pager.prev.disabled=currentPage<=1;pager.next.disabled=currentPage>=totalPages;pager.info.textContent=`Page ${currentPage} of ${totalPages}`;
- els.empty.hidden=found.length+matchingWeeks.length!==0;
+ els.empty.hidden=total!==0;els.empty.textContent=total?"":"No events match these filters.";
 }
 Promise.all([
  fetch("../data/events.csv?v=20261030expired",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Could not load events");return r.text()}),
@@ -69,8 +69,8 @@ Promise.all([
  populate();
  for(const k of ["year","category","region","period"]){const v=params.get(k);if(v&&[...els[k].options].some(o=>o.value===v))els[k].value=v}
  const query=params.get("q");if(query)els.search.value=query;
- ready=true;render();
-}).catch(e=>{els.count.textContent=e.message});
+ ready=true;[els.search,els.period,els.year,els.category,els.region,els.clear].forEach(el=>el.disabled=false);render();
+}).catch(e=>{els.empty.hidden=true;els.count.textContent="Interactive calendar unavailable. The listings below remain available. Browse all events using the calendar index.";});
 [els.search,els.year,els.category,els.region,els.period].forEach(el=>el.addEventListener("input",()=>{currentPage=1;render()}));
 els.clear.addEventListener("click",()=>{els.search.value="";els.year.value="";els.category.value="";els.region.value="";els.period.value="";currentPage=1;render();els.search.focus()});
 function changePage(delta){if(!ready)return;const next=currentPage+delta;if(next<1||next>totalPages)return;currentPage=next;render();document.querySelector(".directory-head").scrollIntoView({block:"start"});}

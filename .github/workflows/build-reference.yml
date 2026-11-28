@@ -39,20 +39,25 @@ jobs:
           assert len({r['path'] for r in m['paths']})==m['records']
           assert all(pathlib.Path(r['path'],'index.html').is_file() for r in m['paths'])
           root=ET.parse('sitemap.xml').getroot()
-          assert len(root)==m['sitemapUrls']
           base='https://brandiejanow.github.io/design-reservoir/'
+          urls=[]
           for child in root:
-              url=next(iter(child)).text
-              assert url.startswith(base)
-              p=url[len(base):]
-              assert pathlib.Path(p+'index.html' if not p or p.endswith('/') else p).is_file(), url
+              loc=next(iter(child)).text
+              assert loc.startswith(base)
+              for entry in ET.parse(loc[len(base):]).getroot():
+                  url=next(iter(entry)).text
+                  assert url.startswith(base)
+                  p=url[len(base):]
+                  assert pathlib.Path(p+'index.html' if not p or p.endswith('/') else p).is_file(), url
+                  urls.append(url)
+          assert len(urls)==len(set(urls))==m['sitemapUrls']
           assert pathlib.Path('events/calendar.ics').read_text().count('BEGIN:VEVENT')==m['events']
           print(m['records'], 'records;', len(root), 'sitemap URLs;', m['events'], 'calendar entries')
           PY
       - name: Commit regenerated pages
         id: commit
         run: |
-          git add -A browse saved events/calendar.ics data/browse-manifest.json sitemap.xml index.html README.md
+          git add -A browse saved events/calendar.ics data/browse-manifest.json sitemap*.xml index.html events/index.html README.md
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
