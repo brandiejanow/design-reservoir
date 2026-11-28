@@ -21,18 +21,3 @@ body:
       placeholder: https://
     validations:
       required: true
-  - type: textarea
-    id: relevance
-    attributes:
-      label: Relevance to research
-      description: Explain how the source supports design, STEAM, GLAM, futures, scholarship or professional inquiry.
-      placeholder: What can a researcher learn or do using this source?
-    validations:
-      required: true
-  - type: textarea
-    id: notes
-    attributes:
-      label: Context or supporting evidence
-      description: Publisher, research output, access requirements, dates, or other useful context.
-    validations:
-      required: false
