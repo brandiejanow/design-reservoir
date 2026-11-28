@@ -113,7 +113,7 @@ You do not need to edit the code files yourself to maintain the Reservoir.
 
 Public site:
 
-**https://brandiejanow.github.io/design-reservoir/**
+**https://designreservoir.design/**
 
 ## Licensing
 

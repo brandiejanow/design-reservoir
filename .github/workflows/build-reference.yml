@@ -39,7 +39,7 @@ jobs:
           assert len({r['path'] for r in m['paths']})==m['records']
           assert all(pathlib.Path(r['path'],'index.html').is_file() for r in m['paths'])
           root=ET.parse('sitemap.xml').getroot()
-          base='https://brandiejanow.github.io/design-reservoir/'
+          base='https://designreservoir.design/'
           urls=[]
           for child in root:
               loc=next(iter(child)).text

@@ -24,7 +24,7 @@ DATA_FILES = [
 ]
 REPORT = ROOT / "data/link-audit-latest.json"
 UA = "Mozilla/5.0 (compatible; DesignReservoir/2026 editorial-link-audit)"
-PAGE_BASE = "https://brandiejanow.github.io/design-reservoir/"
+PAGE_BASE = "https://designreservoir.design/"
 TIMEOUT = 9
 
 

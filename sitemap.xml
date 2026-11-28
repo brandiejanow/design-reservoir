@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap><loc>https://brandiejanow.github.io/design-reservoir/sitemap-resources.xml</loc></sitemap>
-  <sitemap><loc>https://brandiejanow.github.io/design-reservoir/sitemap-weeks.xml</loc></sitemap>
-  <sitemap><loc>https://brandiejanow.github.io/design-reservoir/sitemap-events.xml</loc></sitemap>
-  <sitemap><loc>https://brandiejanow.github.io/design-reservoir/sitemap-topics.xml</loc></sitemap>
-  <sitemap><loc>https://brandiejanow.github.io/design-reservoir/sitemap-pages.xml</loc></sitemap>
+  <sitemap><loc>https://designreservoir.design/sitemap-resources.xml</loc></sitemap>
+  <sitemap><loc>https://designreservoir.design/sitemap-weeks.xml</loc></sitemap>
+  <sitemap><loc>https://designreservoir.design/sitemap-events.xml</loc></sitemap>
+  <sitemap><loc>https://designreservoir.design/sitemap-topics.xml</loc></sitemap>
+  <sitemap><loc>https://designreservoir.design/sitemap-pages.xml</loc></sitemap>
 </sitemapindex>
