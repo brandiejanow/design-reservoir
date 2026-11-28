@@ -151,3 +151,6 @@ body.embed .site-nav,body.embed footer{display:none}body.embed .hero{padding-top
 
 /* Quiet emphasis for the resource suggestion link. */
 .suggest-resource-link{display:inline-block;background:#eeeeee;color:inherit;padding:6px 10px;text-decoration:none!important;border-radius:2px;white-space:nowrap}.suggest-resource-link:hover{background:#e4e4e4}.suggest-resource-link:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+/* Linked resource titles replace standalone external-link icons. */
+.resource{grid-template-columns:minmax(190px,1fr) minmax(0,1.8fr) minmax(0,.9fr)}.resource h2 a,.resource h3 a,.record-title a{color:inherit;text-decoration:underline;text-underline-offset:4px}.reference-title{overflow-wrap:anywhere}@media(max-width:1050px){.resource{grid-template-columns:minmax(0,1fr) minmax(0,1.8fr)}.taxonomy{grid-column:1/3}}@media(max-width:700px){.resource{grid-template-columns:minmax(0,1fr)}.resource h2,.description,.taxonomy{grid-column:1}}

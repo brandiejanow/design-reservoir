@@ -123,3 +123,5 @@
 #archivePager #archiveNext:disabled{background:#e7e7e7;border-color:#d8d8d8;color:#6f6f6f;opacity:1}
 #archivePageInfo{font-size:13px;color:#555;font-variant-numeric:tabular-nums}
 @media(max-width:480px){#archivePager{gap:10px}#archivePager button{font-size:12px;padding:10px 12px}}
+
+.records-section .record-title a{color:inherit;text-decoration:underline;text-underline-offset:4px}.segment-label{letter-spacing:0}.archive-hero.compact-hero h1{font-size:clamp(49px,6.3vw,98px)}

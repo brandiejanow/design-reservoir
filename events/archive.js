@@ -31,12 +31,12 @@
     ['search','place','discipline','year'].forEach(id=>$(id).value='');
     region='';month='';ringHistory=[];currentPage=1;render();
   };
-  function safeLink(value,label) {try {const u=new URL(value);if(!['http:','https:'].includes(u.protocol))return null;const a=el('a',label+' ↗');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';return a;}catch{return null;}}
+  function safeLink(value,label) {try {const u=new URL(value);if(!['http:','https:'].includes(u.protocol))return null;const a=el('a',label);a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';return a;}catch{return null;}}
   function recordNode(r) {
     const article=el('article',null,'record');
     const header=el('div',null,'record-header');
     const category=el('p',r.category||'Design event','record-category');
-    const title=el('h3',r.name,'record-title');
+    const title=el('h3',null,'record-title');const titleLink=safeLink(r.url,r.name);if(titleLink)title.append(titleLink);else title.textContent=r.name;
     const place=el('p',[r.city,r.country].filter(Boolean).join(', '),'record-place');
     header.append(category,title,place);
     const body=el('div',null,'record-primary');
@@ -50,7 +50,7 @@
     if(r.archive_note)sources.append(el('p',r.archive_note,'record-meta'));
     const history=safeLink(r.archive_url,'Listing history');if(history)sources.append(history);
     if(r.source){const source=safeLink(r.source,'Recorded source');sources.append(source||el('p','Source note: '+r.source,'record-meta'));}
-    const eventLink=safeLink(r.url,'Event website');if(eventLink)sources.append(eventLink);
+    
     details.append(summary,sources);
     article.append(header,body,details);
     return article;
@@ -61,7 +61,7 @@
   const point=(r,a)=>[400+r*Math.cos((a-90)*Math.PI/180),400+r*Math.sin((a-90)*Math.PI/180)];
   const arc=(r,a,b)=>{const p=point(r,a),q=point(r,b);return `M ${p} A ${r} ${r} 0 ${b-a>180?1:0} 1 ${q}`;};
   const wedge=(r,w,a,b)=>{const p=point(r+w/2,a),q=point(r+w/2,b),u=point(r-w/2,b),v=point(r-w/2,a);return `M ${p} A ${r+w/2} ${r+w/2} 0 ${b-a>180?1:0} 1 ${q} L ${u} A ${r-w/2} ${r-w/2} 0 ${b-a>180?1:0} 0 ${v} Z`;};
-  const shortNames={'Design Festival':'Festivals','Design Week':'Design weeks','Architecture & Built Environment':'Architecture','Futures & Foresight':'Foresight','Digital / UX / Product':'Digital / UX','Cross-disciplinary Design':'Across fields','Design Education':'Education','Graphic & Communication Design':'Graphic','Research, History & Education':'Research','Social, Systems & Strategic':'Systems','Arts & Cultural Heritage':'Arts / heritage','Product, Industrial & Material':'Materials','Design Management & Business':'Business','Spatial, Interior & Experiential':'Interiors','Speculative, Critical & Futures':'Speculative','Ecological, Bio & Regenerative':'Ecology','Typography & Communication':'Typography'};
+  const shortNames={'Design Festival':'Festivals','Design Week':'Design weeks','Architecture & Built Environment':'Architecture','Futures & Foresight':'Foresight','Digital / UX / Product':'Digital / UX','Cross-disciplinary Design':'Across fields','Design Education':'Education','Graphic & Communication Design':'Graphic','Research, History & Education':'Research','Academic Research; Research, History & Education':'Academic','Fashion, Textile & Craft':'Textiles & craft','Exhibition / Museum / Cultural Design':'Museums','Social, Systems & Strategic':'Systems','Arts & Cultural Heritage':'Arts / heritage','Product, Industrial & Material':'Materials','Design Management & Business':'Business','Spatial, Interior & Experiential':'Interiors','Speculative, Critical & Futures':'Speculative','Ecological, Bio & Regenerative':'Ecology','Typography & Communication':'Typography'};
   function renderWheel(selectedRows){
     const svg=$('archiveWheel');svg.replaceChildren();const defs=svgEl('defs');svg.append(defs);
     [124,208,280,359].forEach(r=>svg.append(svgEl('circle',{cx:400,cy:400,r,fill:'none',stroke:'#d5d4dc','stroke-width':.8})));
@@ -82,7 +82,7 @@
         const pathId=`ring-label-${ring}-${i}`,bottom=mid>90&&mid<270;let path=arc(cfg.radius+10,start+1,end-1);
         if(bottom){const a=point(cfg.radius-7,end-1),b=point(cfg.radius-7,start+1);path=`M ${a} A ${cfg.radius-7} ${cfg.radius-7} 0 ${end-start>180?1:0} 0 ${b}`;}
         defs.append(svgEl('path',{id:pathId,d:path}));
-        const text=svgEl('text',{'text-anchor':'middle',class:'segment-label'}),tp=svgEl('textPath',{href:'#'+pathId,startOffset:'50%'},cfg.label(name));text.append(tp);g.append(text);
+        const label=cfg.label(name),available=Math.max(8,(cfg.radius+(bottom?-7:10))*(end-start-2)*Math.PI/180-6);const baseSize=ring===0?13:12;const text=svgEl('text',{'text-anchor':'middle',class:'segment-label'}),tp=svgEl('textPath',{href:'#'+pathId,startOffset:'50%'},label);text.style.fontSize=baseSize+'px';text.append(tp);g.append(text);svg.append(g);try{const width=tp.getComputedTextLength();if(width>available){text.style.fontSize=Math.max(7,baseSize*available/width)+'px';if(tp.getComputedTextLength()>available){tp.setAttribute('textLength',available);tp.setAttribute('lengthAdjust','spacingAndGlyphs');}}}catch(e){text.style.fontSize=Math.min(baseSize,available/Math.max(1,label.length*.58))+'px';}
         // Segment counts appear in the selected center summary, not alongside ring labels.
         g.onclick=action;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();action();$('archiveWheel').querySelector(`[data-ring-key="${ring}-${i}"]`).focus();}};svg.append(g);
         const b=button(`${cfg.label(name)} · ${total}`,active,action);b.title=name;$(cfg.container).append(b);

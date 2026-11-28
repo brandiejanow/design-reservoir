@@ -23,8 +23,8 @@ function render(){
  els.groups.innerHTML=families.map(fam=>{
   const items=filtered.filter(r=>r.family===fam),resourceLink="../?industry="+encodeURIComponent(familyIndustry(fam));
   const linkedEvents=eventRows.some(r=>r.category===fam);
-  const eventLink=linkedEvents?'<a href="../events/?category='+encodeURIComponent(fam)+'">Upcoming events ↗</a>':"";
-  return '<section class="atlas-family"><div class="atlas-family-heading"><h2>'+esc(fam)+'</h2><div class="atlas-family-links"><a href="'+resourceLink+'">Explore resources ↗</a>'+eventLink+'</div></div><div class="discipline-grid">'+items.map(disciplineCard).join("")+'</div></section>';
+  const eventLink=linkedEvents?'<a href="../events/?category='+encodeURIComponent(fam)+'">Upcoming events</a>':"";
+  return '<section class="atlas-family"><div class="atlas-family-heading"><h2>'+esc(fam)+'</h2><div class="atlas-family-links"><a href="'+resourceLink+'">Explore resources</a>'+eventLink+'</div></div><div class="discipline-grid">'+items.map(disciplineCard).join("")+'</div></section>';
  }).join("");
  els.count.textContent=filtered.length+" of "+rows.length+" classified entries";
  els.empty.hidden=filtered.length!==0;
