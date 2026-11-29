@@ -1,10 +1,10 @@
 {
-  "records": 685,
-  "resources": 602,
+  "records": 687,
+  "resources": 604,
   "weeks": 83,
-  "groups": 261,
+  "groups": 262,
   "events": 258,
-  "sitemapUrls": 1415,
+  "sitemapUrls": 1418,
   "paths": [
     {
       "name": "21_21 DESIGN SIGHT",
@@ -2982,6 +2982,11 @@
       "path": "browse/resources/the-future-laboratory-11q8aoq/"
     },
     {
+      "name": "The Futures Forest (Build with Bits project record)",
+      "url": "https://www.dataspace-culturalheritage.eu/en/news/build-with-bits-five-years-of-exploring-digital-cultural-heritage-through-immersive-technologies",
+      "path": "browse/resources/the-futures-forest-build-with-bits-project-record-1wq4h0a/"
+    },
+    {
       "name": "The Gardens of New Netherland: Cultivating a Sense of Belonging",
       "url": "https://niche-canada.org/2026/11/26/the-gardens-of-new-netherland-cultivating-a-sense-of-belonging/",
       "path": "browse/resources/the-gardens-of-new-netherland-cultivating-a-sense-of-belonging-1membsu/"
@@ -3030,6 +3035,11 @@
       "name": "The Public Domain Review",
       "url": "https://publicdomainreview.org/",
       "path": "browse/resources/the-public-domain-review-1b2lqvw/"
+    },
+    {
+      "name": "The right to game AI-systems: a speculative right for contestation",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1620310/full",
+      "path": "browse/resources/the-right-to-game-ai-systems-a-speculative-right-for-contestation-5i3wic/"
     },
     {
       "name": "The Swiss Innovation Academy",
