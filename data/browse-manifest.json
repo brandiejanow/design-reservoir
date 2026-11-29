@@ -1,10 +1,10 @@
 {
-  "records": 682,
-  "resources": 599,
+  "records": 685,
+  "resources": 602,
   "weeks": 83,
   "groups": 261,
-  "events": 260,
-  "sitemapUrls": 1405,
+  "events": 258,
+  "sitemapUrls": 1415,
   "paths": [
     {
       "name": "21_21 DESIGN SIGHT",
@@ -1317,6 +1317,11 @@
       "path": "browse/resources/filmmemory-erasmus-mundus-joint-master-in-european-film-heritage-rw4ywp/"
     },
     {
+      "name": "Finding an Image You Can Almost Remember (Linger development case study)",
+      "url": "https://withlinger.com/resources/how-linger-recall-evolved/",
+      "path": "browse/resources/finding-an-image-you-can-almost-remember-linger-development-case-study-1vhegx2/"
+    },
+    {
       "name": "Finland Futures Research Centre (University of Turku)",
       "url": "https://www.utu.fi/en/university/turku-school-of-economics/finland-futures-research-centre",
       "path": "browse/resources/finland-futures-research-centre-university-of-turku-1s66z3d/"
@@ -1480,6 +1485,11 @@
       "name": "GitHub",
       "url": "https://github.com/",
       "path": "browse/resources/github-1hcoq7z/"
+    },
+    {
+      "name": "GlyphIndex Unicode Inspector",
+      "url": "https://glyphindex.site/tools/unicode-inspector/",
+      "path": "browse/resources/glyphindex-unicode-inspector-1i05c86/"
     },
     {
       "name": "Goldstein Museum of Design Collection",
@@ -2380,6 +2390,11 @@
       "name": "ORCID",
       "url": "https://orcid.org/",
       "path": "browse/resources/orcid-1rsveim/"
+    },
+    {
+      "name": "Orkas: DeepResearcher",
+      "url": "https://orkas.ai/agents/deep-researcher/",
+      "path": "browse/resources/orkas-deepresearcher-1q9mt2o/"
     },
     {
       "name": "Oslo Architecture Triennale",
