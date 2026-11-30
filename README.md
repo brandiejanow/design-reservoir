@@ -9,7 +9,7 @@ The repository is the source of truth. The human-readable master table lives in 
 ## Reading the resource counts
 
 <!-- counts:start -->
-**687 searchable records**: 604 resources and 83 recurring design weeks. 258 current or forthcoming dated events.
+**687 searchable records**: 604 resources and 83 recurring design weeks. 260 current or forthcoming dated events.
 <!-- counts:end -->
 
 The homepage combines the master resource and recurring design-week datasets. Counts are calculated from the current CSV files; the generated browse manifest records the totals for the static reference pages. Counts refer to separate collections and are not evidence of readership or institutional use.
@@ -24,7 +24,7 @@ Use the [Resource suggestion form](https://github.com/brandiejanow/design-reserv
 - Design Atlas classification records across ten families; Furniture design and Service design each appear in two families in the searchable [Design Atlas](atlas/)
 - *The Design Almanac 2026* has been reconciled section by section; changed, retired, generic, or unverified items are documented in [`data/almanac-review.csv`](data/almanac-review.csv)
 - **83 active or recurring global design weeks and citywide design festivals** are maintained in the [Design Weeks Index](design-weeks/) and also appear in the main directory under **Resource type → Design Week** and in the Events Calendar as recurring platforms
-- **258 current or forthcoming dated global events** across design, futures and foresight in the [Events Calendar](events/); the calendar also includes a searchable directory of recurring Design Weeks
+- **260 current or forthcoming dated global events** across design, futures and foresight in the [Events Calendar](events/); the calendar also includes a searchable directory of recurring Design Weeks
 - ANTICIPATE's individual original research publications are indexed as separate reference resources, while its event calendar is treated as a discovery source. Dated events require confirmation from their original organizers.
 - [Knowledge of Design](https://brandiejanow.github.io/Knowledge-of-Design/index.html) is a resource in the main directory, linked to its official public website
 - Academic and cultural research sources from the Middle East and Gulf are included when relevant. Current events outside Saudi Arabia are assessed individually, while Saudi event listings remain restricted to eligible 2027-and-later programs. Earlier editorial decisions remain accessible through Git history.
