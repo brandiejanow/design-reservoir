@@ -1642,6 +1642,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Montana State Unive
 URL:https://coe.montana.edu/capstone/designfair.html
 END:VEVENT
 BEGIN:VEVENT
+UID:s7026u@design-reservoir
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:NSF STEM K-12 Funding for Informal STEM Education
+LOCATION:Online\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. REVISE webinar with
+  NSF program officers on connecting learning goals\, research questions\
+ , activities and evidence in proposals for informal STEM education. Sche
+ duled December 10\, 2–3 p.m. Central time\; registration required. Not
+  a grant deadline or funding award.
+URL:https://informalscience.org/event/nsf-stem-k-12-funding-for-informal-
+ stem-education/
+END:VEVENT
+BEGIN:VEVENT
 UID:14fekv3@design-reservoir
 DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261210
@@ -1943,6 +1958,38 @@ DESCRIPTION:Announced dates\; confirm with organizer. Eleventh Internatio
 URL:https://www.descin.in/icord27
 END:VEVENT
 BEGIN:VEVENT
+UID:1do74ii@design-reservoir
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:RCH 2027: Climate-Resilient Cultural Heritage Pre-Proposal Deadli
+ ne
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. First joint call of
+  the European Partnership for Resilient Cultural Heritage. International
+  teams propose studies on climate risks to heritage\, damage and loss\, 
+ local and Indigenous knowledge\, or heritage governance. Submit by 14:00
+  CET through EPSS. At least three eligible teams from three participatin
+ g countries are required\; national funder rules apply.
+URL:https://www.heritageresearch-hub.eu/call/rch-2027-call/
+END:VEVENT
+BEGIN:VEVENT
+UID:88ovco@design-reservoir
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270116
+SUMMARY:3er Congreso Internacional en Investigación de las Artes (CINIA 
+ 2027)
+LOCATION:Concepción\, Chile
+DESCRIPTION:Announced dates\; confirm with organizer. University of Conce
+ pción arts research congress\, with 21 thematic sessions and formats in
+ cluding papers\, video works\, posters and performance lectures. Include
+ s curatorial and museum scholarship alongside artistic inquiry. Attendan
+ ce at talks is free\; presenters pay. Selected contributions have been a
+ nnounced. Exact room schedule and remote access remain unconfirmed.
+URL:https://artesplasticasyvisuales.udec.cl/cinia
+END:VEVENT
+BEGIN:VEVENT
 UID:ygbtmy@design-reservoir
 DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -2113,6 +2160,19 @@ URL:https://www.aalto.fi/en/department-of-design/wearing-a-symposium-on-t
  he-experiential-dimension-of-clothing
 END:VEVENT
 BEGIN:VEVENT
+UID:19vri7t@design-reservoir
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270201
+SUMMARY:DesignTO Festival 2027
+LOCATION:Toronto\, Canada
+DESCRIPTION:Announced dates\; confirm with organizer. Annual citywide pro
+ gram of exhibitions\, public talks\, material studies\, architecture and
+  craft. The published 2027 schedule includes free and separately tickete
+ d activities. Some exhibitions extend beyond festival dates.
+URL:https://designto.org/2027-festival-schedule/
+END:VEVENT
+BEGIN:VEVENT
 UID:jw5ost@design-reservoir
 DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270122
@@ -2201,6 +2261,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Messe Frankfurt int
  , interiors\, textiles\, lighting\, office and consumer goods design.
 URL:https://ambiente.messefrankfurt.com/frankfurt/en/planning-preparation
  /visitors.html
+END:VEVENT
+BEGIN:VEVENT
+UID:v3laqq@design-reservoir
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:ECLAS 2027: Abstract Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. European Council of
+  Landscape Architecture Schools invites talk and PechaKucha proposals fo
+ r the Budapest conference on ecological\, functional and aesthetic conce
+ rns in landscape architecture. Submit through the organizer's Oxford Abs
+ tracts link. The cutoff hour is not stated on the reviewed page.
+URL:https://conference.eclas.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ytt1wl@design-reservoir
@@ -2936,6 +3010,23 @@ DESCRIPTION:Announced dates\; confirm with organizer. 65th edition of the
 URL:https://www.salonemilano.it/en/exhibitions
 END:VEVENT
 BEGIN:VEVENT
+UID:1ruio1g@design-reservoir
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:5th International Artefacta Conference: Sustainability and Herita
+ ge
+LOCATION:Tartu and Viljandi\, Estonia
+DESCRIPTION:Announced dates\; confirm with organizer. Estonian National M
+ useum and University of Tartu conference on the study of objects\, mater
+ ial culture\, craft\, conservation and sustainability. Fully in person a
+ t the museum and Viljandi Culture Academy. Abstract submissions closed N
+ ovember 15. Registration January 18 to March 26\, 2027\; early full fee 
+ EUR 200 through February 28\, then EUR 250. Discounts and separate closi
+ ng reception ticket apply.
+URL:https://artefacta2027.ee/en/artefacta/
+END:VEVENT
+BEGIN:VEVENT
 UID:zdu8ag@design-reservoir
 DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270421
@@ -3485,6 +3576,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Finland Futures Res
 URL:https://futuresconference2027.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:g3demu@design-reservoir
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:RCH 2027: Climate-Resilient Cultural Heritage Full-Proposal Deadl
+ ine
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Second stage of the
+  RCH joint funding call\, limited to applicants invited after the pre-pr
+ oposal review. Full proposals due at 14:00 CEST. National funding and el
+ igibility requirements apply. The deadline is not a new open call.
+URL:https://www.heritageresearch-hub.eu/call/rch-2027-call/
+END:VEVENT
+BEGIN:VEVENT
 UID:1ipxyly@design-reservoir
 DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270625
@@ -3709,6 +3814,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Norwegian biennial
 URL:https://www.designerssaturday.no/en
 END:VEVENT
 BEGIN:VEVENT
+UID:p8ihej@design-reservoir
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270919
+SUMMARY:ECLAS Conference 2027: Design the Beauty
+LOCATION:Budapest / Online\, Hungary
+DESCRIPTION:Announced dates\; confirm with organizer. Annual European Cou
+ ncil of Landscape Architecture Schools conference at the Buda Campus of 
+ the Hungarian University of Agriculture and Life Sciences. Four tracks c
+ over theory\, practice\, education and aesthetics. In-person and virtual
+  participation announced\; includes a doctoral colloquium and excursion 
+ day. Registration opens April 19\; fees are not yet published.
+URL:https://conference.eclas.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:1kvk3kq@design-reservoir
 DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270925
@@ -3902,97 +4022,5 @@ DESCRIPTION:Announced dates\; confirm with organizer. UN-Habitat and Mexi
  ing.
 URL:https://wuf.unhabitat.org/news/un-habitat-and-mexico-city-unveil-date
  s-world-urban-forum-14
-END:VEVENT
-BEGIN:VEVENT
-UID:1do74ii@design-reservoir
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-SUMMARY:RCH 2027: Climate-Resilient Cultural Heritage Pre-Proposal Deadli
- ne
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. First joint call of
-  the European Partnership for Resilient Cultural Heritage. International
-  teams propose studies on climate risks to heritage\, damage and loss\, 
- local and Indigenous knowledge\, or heritage governance. Submit by 14:00
-  CET through EPSS. At least three eligible teams from three participatin
- g countries are required\; national funder rules apply.
-URL:https://www.heritageresearch-hub.eu/call/rch-2027-call/
-END:VEVENT
-BEGIN:VEVENT
-UID:g3demu@design-reservoir
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270617
-SUMMARY:RCH 2027: Climate-Resilient Cultural Heritage Full-Proposal Deadl
- ine
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. Second stage of the
-  RCH joint funding call\, limited to applicants invited after the pre-pr
- oposal review. Full proposals due at 14:00 CEST. National funding and el
- igibility requirements apply. The deadline is not a new open call.
-URL:https://www.heritageresearch-hub.eu/call/rch-2027-call/
-END:VEVENT
-BEGIN:VEVENT
-UID:v3laqq@design-reservoir
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:ECLAS 2027: Abstract Deadline
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. European Council of
-  Landscape Architecture Schools invites talk and PechaKucha proposals fo
- r the Budapest conference on ecological\, functional and aesthetic conce
- rns in landscape architecture. Submit through the organizer's Oxford Abs
- tracts link. The cutoff hour is not stated on the reviewed page.
-URL:https://conference.eclas.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:p8ihej@design-reservoir
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20270915
-DTEND;VALUE=DATE:20270919
-SUMMARY:ECLAS Conference 2027: Design the Beauty
-LOCATION:Budapest / Online\, Hungary
-DESCRIPTION:Announced dates\; confirm with organizer. Annual European Cou
- ncil of Landscape Architecture Schools conference at the Buda Campus of 
- the Hungarian University of Agriculture and Life Sciences. Four tracks c
- over theory\, practice\, education and aesthetics. In-person and virtual
-  participation announced\; includes a doctoral colloquium and excursion 
- day. Registration opens April 19\; fees are not yet published.
-URL:https://conference.eclas.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:1ruio1g@design-reservoir
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20270414
-DTEND;VALUE=DATE:20270417
-SUMMARY:5th International Artefacta Conference: Sustainability and Herita
- ge
-LOCATION:Tartu and Viljandi\, Estonia
-DESCRIPTION:Announced dates\; confirm with organizer. Estonian National M
- useum and University of Tartu conference on the study of objects\, mater
- ial culture\, craft\, conservation and sustainability. Fully in person a
- t the museum and Viljandi Culture Academy. Abstract submissions closed N
- ovember 15. Registration January 18 to March 26\, 2027\; early full fee 
- EUR 200 through February 28\, then EUR 250. Discounts and separate closi
- ng reception ticket apply.
-URL:https://artefacta2027.ee/en/artefacta/
-END:VEVENT
-BEGIN:VEVENT
-UID:88ovco@design-reservoir
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270116
-SUMMARY:3er Congreso Internacional en Investigación de las Artes (CINIA 
- 2027)
-LOCATION:Concepción\, Chile
-DESCRIPTION:Announced dates\; confirm with organizer. University of Conce
- pción arts research congress\, with 21 thematic sessions and formats in
- cluding papers\, video works\, posters and performance lectures. Include
- s curatorial and museum scholarship alongside artistic inquiry. Attendan
- ce at talks is free\; presenters pay. Selected contributions have been a
- nnounced. Exact room schedule and remote access remain unconfirmed.
-URL:https://artesplasticasyvisuales.udec.cl/cinia
 END:VEVENT
 END:VCALENDAR

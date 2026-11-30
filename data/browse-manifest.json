@@ -1,10 +1,10 @@
 {
-  "records": 687,
-  "resources": 604,
+  "records": 692,
+  "resources": 609,
   "weeks": 83,
-  "groups": 262,
-  "events": 260,
-  "sitemapUrls": 1429,
+  "groups": 265,
+  "events": 262,
+  "sitemapUrls": 1439,
   "paths": [
     {
       "name": "21_21 DESIGN SIGHT",
@@ -785,6 +785,11 @@
       "name": "Cubic Journal",
       "url": "https://cubicjournal.org/",
       "path": "browse/resources/cubic-journal-we9wak/"
+    },
+    {
+      "name": "Cultural and Creative Cities Monitor (European Commission JRC)",
+      "url": "https://composite-indicators.jrc.ec.europa.eu/cultural-creative-cities-monitor/",
+      "path": "browse/resources/cultural-and-creative-cities-monitor-european-commission-jrc-6d7nui/"
     },
     {
       "name": "Culturalyst Dallas",
@@ -1607,6 +1612,11 @@
       "path": "browse/resources/if-you-could-1j8qqju/"
     },
     {
+      "name": "IIASA: IPCC AR6 Scenario Explorer and Database",
+      "url": "https://iiasa.ac.at/models-tools-data/ar6-scenario-explorer-and-database",
+      "path": "browse/resources/iiasa-ipcc-ar6-scenario-explorer-and-database-1jlxdht/"
+    },
+    {
       "name": "IIIF: Standards and Cookbook",
       "url": "https://iiif.io/get-started/cookbook/",
       "path": "browse/resources/iiif-standards-and-cookbook-1gb7vpl/"
@@ -1740,6 +1750,11 @@
       "name": "intoux design",
       "url": "https://www.intoux.design/",
       "path": "browse/resources/intoux-design-1bcqxsb/"
+    },
+    {
+      "name": "IPBES Scenarios and Models Assessment",
+      "url": "https://www.ipbes.net/assessment-reports/scenarios",
+      "path": "browse/resources/ipbes-scenarios-and-models-assessment-hkuh04/"
     },
     {
       "name": "Ipsos: What the Future",
@@ -2387,6 +2402,11 @@
       "path": "browse/resources/openrefine-isgguk/"
     },
     {
+      "name": "Openverse: Open Media Search",
+      "url": "https://openverse.org/about",
+      "path": "browse/resources/openverse-open-media-search-1tdecn5/"
+    },
+    {
       "name": "ORCID",
       "url": "https://orcid.org/",
       "path": "browse/resources/orcid-1rsveim/"
@@ -2577,6 +2597,11 @@
       "path": "browse/resources/reuters-institute-for-the-study-of-journalism-research-qfndk1/"
     },
     {
+      "name": "REVISE: Informal STEM Community Resource Library",
+      "url": "https://informalscience.org/repository/",
+      "path": "browse/resources/revise-informal-stem-community-resource-library-aqzloq/"
+    },
+    {
       "name": "Revolution Crossroads",
       "url": "https://huggingface.co/RevolutionCrossroads",
       "path": "browse/resources/revolution-crossroads-1tuehth/"
@@ -2703,8 +2728,8 @@
     },
     {
       "name": "Seoul Design Festival",
-      "url": "https://seoul.designfestival.co.kr/en/main/",
-      "path": "browse/weeks/seoul-design-festival-c3liv4/"
+      "url": "https://seoul.designfestival.co.kr/",
+      "path": "browse/weeks/seoul-design-festival-1wbbdzi/"
     },
     {
       "name": "Serpentine Pavilion",
