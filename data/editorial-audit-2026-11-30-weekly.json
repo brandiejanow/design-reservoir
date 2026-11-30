@@ -1,0 +1,76 @@
+{
+  "review_date": "2026-11-30",
+  "starting_head": "0590b22fb8b9c83fd97062e86c71306cb434c320",
+  "scope": {
+    "resource_names_and_urls": 604,
+    "design_week_editions": 83,
+    "active_event_dates": 260,
+    "open_resource_suggestions": 0,
+    "live_site_verified": false,
+    "full_source_revalidation": false
+  },
+  "added_resources": [
+    {
+      "name": "IPBES Scenarios and Models Assessment",
+      "url": "https://www.ipbes.net/assessment-reports/scenarios",
+      "evidence": "Official assessment and continuing program reviewed. Plenary accepted chapters and approved summary in February 2016. Expert assessment, not a single prediction. Free reading access; report-specific reuse license not established. https://www.ipbes.net/scenarios-models ; https://www.ipbes.net/scenarios-models/what/model-methodologies"
+    },
+    {
+      "name": "IIASA: IPCC AR6 Scenario Explorer and Database",
+      "url": "https://iiasa.ac.at/models-tools-data/ar6-scenario-explorer-and-database",
+      "evidence": "Official IIASA description and scenario portal About and Landing pages reviewed. Data copyrights remain with modelling institutions. Portal-specific license and release version/citation requirements apply; separate license tab could not be retrieved. No unrestricted reuse inferred. https://data.ene.iiasa.ac.at/ar6/static/About.html ; https://data.ene.iiasa.ac.at/ar6/static/Landing/Landing.html"
+    },
+    {
+      "name": "Cultural and Creative Cities Monitor (European Commission JRC)",
+      "url": "https://composite-indicators.jrc.ec.europa.eu/cultural-creative-cities-monitor/",
+      "evidence": "Official JRC city pages and 2023 report DOI 10.2760/975348 reviewed. App updated in 2026 does not establish new measurement years; selected cities are not a representative census. Platform text conflicts on number of indicators, so no count asserted. Commission reuse defaults CC BY 4.0 for EU-owned content and CC0 for raw data subject to exceptions and dataset terms. https://publications.jrc.ec.europa.eu/repository/handle/JRC134516 ; https://composite-indicators.jrc.ec.europa.eu/cultural-creative-cities-monitor/cities/nicosia ; https://digital-strategy.ec.europa.eu/fr/node/10320"
+    },
+    {
+      "name": "REVISE: Informal STEM Community Resource Library",
+      "url": "https://informalscience.org/repository/",
+      "evidence": "Official repository, search, submission process, current December 2026 webinar and terms reviewed. Editorial screening is not peer review, and funding history may introduce selection bias. Public reading access; terms reserve rights to individual owners. https://informalscience.org/repository/search/ ; https://informalscience.org/repository/submit/ ; https://informalscience.org/terms/ ; https://informalscience.org/explore-revise/"
+    },
+    {
+      "name": "Openverse: Open Media Search",
+      "url": "https://openverse.org/about",
+      "evidence": "Official About and API documentation checked. Successor to Creative Commons Search; aggregates rather than owns media. API software license is MIT; media licenses are item-specific. Provider explicitly disclaims accuracy of license information. No media copied. https://api.openverse.org/v1/ ; https://docs.openverse.org/api/reference/made_with_ov.html"
+    }
+  ],
+  "updated_weeks": [
+    "Cairo Design Week",
+    "DesignTO Festival",
+    "Madrid Design Festival",
+    "Melbourne Design Week",
+    "Seoul Design Festival",
+    "Taiwan Design Week"
+  ],
+  "new_events": [
+    {
+      "name": "DesignTO Festival 2027",
+      "start": "2027-01-22",
+      "end": "2027-01-31",
+      "url": "https://designto.org/2027-festival-schedule/"
+    },
+    {
+      "name": "NSF STEM K-12 Funding for Informal STEM Education",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "url": "https://informalscience.org/event/nsf-stem-k-12-funding-for-informal-stem-education/"
+    }
+  ],
+  "removed_events": [],
+  "removed_resources": [],
+  "confirmed_cancellations": [],
+  "limitations": [
+    "Targeted primary-source checks, not exhaustive revalidation of every record.",
+    "Live retrieval and current link-check artifact unavailable; repository HTML and manifest inspected. Committed URL audit dated October 19 is historical.",
+    "No blanket reuse license asserted; no underlying data or media copied."
+  ],
+  "counts": {
+    "resources": 609,
+    "weeks": 83,
+    "searchable": 692,
+    "active_events": 262,
+    "archive": 199
+  }
+}
