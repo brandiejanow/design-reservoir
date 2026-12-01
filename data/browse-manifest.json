@@ -1,10 +1,10 @@
 {
-  "records": 692,
-  "resources": 609,
+  "records": 693,
+  "resources": 610,
   "weeks": 83,
-  "groups": 265,
-  "events": 258,
-  "sitemapUrls": 1439,
+  "groups": 266,
+  "events": 263,
+  "sitemapUrls": 1452,
   "paths": [
     {
       "name": "21_21 DESIGN SIGHT",
@@ -375,6 +375,11 @@
       "name": "Barcelona Design Week",
       "url": "https://barcelonadesignweek.com/en/",
       "path": "browse/weeks/barcelona-design-week-12qv4bd/"
+    },
+    {
+      "name": "Base Diseño e Innovación",
+      "url": "https://revistas.udd.cl/index.php/BDI/en/",
+      "path": "browse/resources/base-diseno-e-innovacion-jgzmcp/"
     },
     {
       "name": "Bauhaus Dessau Foundation Collection",

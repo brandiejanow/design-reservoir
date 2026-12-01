@@ -3927,13 +3927,13 @@ DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271127
 SUMMARY:ICGrA 2027: 5th International Conference on Green Architecture
 LOCATION:Dhaka\, Bangladesh
-DESCRIPTION:Announced dates\; confirm with organizer. Bangladesh Universi
- ty of Engineering and Technology and Military Institute of Science and T
- echnology academic conference at MIST Dhaka on circular construction\, b
- uilding energy\, life-cycle assessment\, climate resilience\, computatio
- nal architecture\, BIM and design education. Full paper and poster deadl
- ine April 30\, 2027\; workshop and exhibition planned. Registration fees
-  vary and should be checked with the organizers.
+DESCRIPTION:Announced dates\; confirm with organizer. BUET and MIST acade
+ mic conference at MIST Dhaka on circular construction\, building energy\
+ , life-cycle assessment\, climate resilience\, computational architectur
+ e and design education. Full paper/poster deadline April 30\, 2027. Paid
+  registration: foreign delegates USD 200 early or 250 regular\; other ra
+ tes apply. Authors unable to attend physically may present online at a d
+ iscounted rate. General remote access unconfirmed.
 URL:https://icgra.buet.ac.bd/2027
 END:VEVENT
 BEGIN:VEVENT
@@ -3951,5 +3951,81 @@ DESCRIPTION:Announced dates\; confirm with organizer. UN-Habitat and Mexi
  ing.
 URL:https://wuf.unhabitat.org/news/un-habitat-and-mexico-city-unveil-date
  s-world-urban-forum-14
+END:VEVENT
+BEGIN:VEVENT
+UID:1uvsfz4@design-reservoir
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270116
+SUMMARY:4th Conference on Caribbean Research Methodologies (CRM 2027)
+LOCATION:Mona\, Kingston\, Jamaica
+DESCRIPTION:Announced dates\; confirm with organizer. Hosted by the Unive
+ rsity of the West Indies at Mona. The program call covers oral history\,
+  archives\, Indigenous and Caribbean methodologies\, collective inquiry\
+ , film\, performance and exhibition-based presentations. Abstract submis
+ sions are closed\; the organizer states registration closes December 13\
+ , 2026. Fees and remote attendance were not established.
+URL:https://www.caribbeanmethodology.org/crm-conference-4
+END:VEVENT
+BEGIN:VEVENT
+UID:1foir3p@design-reservoir
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270130
+SUMMARY:1st International Conference on Integrated Urban and Regional Pla
+ nning (ICIURP 2027)
+LOCATION:Chattogram / Online\, Bangladesh
+DESCRIPTION:Announced dates\; confirm with organizer. Chittagong Universi
+ ty of Engineering and Technology hosts a hybrid conference on sustainabl
+ e urban and regional planning\, climate resilience and inclusion\, with 
+ technical sessions and workshops. Detailed registration fees and submiss
+ ion deadlines were not visible in the retrieved pages.
+URL:https://iciurp.cuet.ac.bd/
+END:VEVENT
+BEGIN:VEVENT
+UID:f0y8b1@design-reservoir
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Matter in Transit: Toward the Industrial Adoption of Bio-Based Ma
+ terials in Ibero-America (manuscript deadline)
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Special issue of Ba
+ se Diseño e Innovación at Universidad del Desarrollo\, Chile. Invites 
+ original studies and reviews on material testing\, production scale-up\,
+  technology transfer and regional supply chains. Manuscripts up to 5\,00
+ 0 words in Spanish or English through OJS. The journal charges no author
+  or reader fees. Publication is planned for July 2027\, subject to edito
+ rial review.
+URL:https://revistas.udd.cl/index.php/BDI/en/announcement/view/180
+END:VEVENT
+BEGIN:VEVENT
+UID:1xcvg3u@design-reservoir
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:ICGrA 2027: Full Paper and Poster Submission Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. The BUET and MIST c
+ onference invites full papers and posters on circular construction\, ene
+ rgy performance and sustainable buildings. Submit through the organizer-
+ linked Microsoft CMT portal. The conference is November 25-26 in Dhaka. 
+ Publication consideration does not guarantee journal acceptance.
+URL:https://icgra.buet.ac.bd/2027/deadlines
+END:VEVENT
+BEGIN:VEVENT
+UID:ayw3uh@design-reservoir
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20271122
+SUMMARY:Bukhara Biennial 2027
+LOCATION:Bukhara\, Uzbekistan
+DESCRIPTION:Announced dates\; confirm with organizer. Second edition of t
+ he Uzbekistan Art and Culture Development Foundation biennial\, curated 
+ by Kulapat Yantrasast. Contemporary commissions are planned in historic 
+ buildings and public settings\, connecting art\, craft and the reuse of 
+ architectural heritage. Detailed admission and program information shoul
+ d be confirmed with the organizer.
+URL:https://bukharabiennial.uz/en
 END:VEVENT
 END:VCALENDAR
