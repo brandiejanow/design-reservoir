@@ -9,7 +9,7 @@ The repository is the source of truth. The human-readable master table lives in 
 ## Reading the resource counts
 
 <!-- counts:start -->
-**692 searchable records**: 609 resources and 83 recurring design weeks. 262 current or forthcoming dated events.
+**692 searchable records**: 609 resources and 83 recurring design weeks. 258 current or forthcoming dated events.
 <!-- counts:end -->
 
 The homepage combines the master resource and recurring design-week datasets. Counts are calculated from the current CSV files; the generated browse manifest records the totals for the static reference pages. Counts refer to separate collections and are not evidence of readership or institutional use.
