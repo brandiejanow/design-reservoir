@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Design Reservoir
 BEGIN:VEVENT
 UID:1v5x1vw@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20251115
 DTEND;VALUE=DATE:20270104
 SUMMARY:Into the Time Horizon
@@ -20,7 +20,7 @@ URL:https://www.nevadaart.org/art/exhibitions/into-the-time-horizon/
 END:VEVENT
 BEGIN:VEVENT
 UID:tucmew@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20251120
 DTEND;VALUE=DATE:20270104
 SUMMARY:Forming Nature\, Nature Formed
@@ -35,7 +35,7 @@ URL:https://portlandartmuseum.org/event/forming-nature-nature-formed/
 END:VEVENT
 BEGIN:VEVENT
 UID:1nc2ogm@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260213
 DTEND;VALUE=DATE:20270126
 SUMMARY:PLATFORM: Simone Brewster
@@ -48,7 +48,7 @@ URL:https://beta.designmuseum.org/exhibitions/platform-simone-brewster
 END:VEVENT
 BEGIN:VEVENT
 UID:7bi6o6@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260228
 DTEND;VALUE=DATE:20270104
 SUMMARY:Sèvres Magnifique: French Porcelain from the Collection of Thoma
@@ -63,7 +63,7 @@ URL:https://noma.org/exhibitions/sevres-magnifique/
 END:VEVENT
 BEGIN:VEVENT
 UID:156c1a1@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260314
 DTEND;VALUE=DATE:20270104
 SUMMARY:Overexposed: Art\, Technology\, and the Body
@@ -78,7 +78,7 @@ URL:https://movingimage.org/event/overexposed/
 END:VEVENT
 BEGIN:VEVENT
 UID:1kcousa@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20270125
 SUMMARY:Aino & Alvar Aalto
@@ -91,7 +91,7 @@ URL:https://www.vandalorum.se/en/utstallningar/aino-alvar-aalto
 END:VEVENT
 BEGIN:VEVENT
 UID:x530fa@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20270510
 SUMMARY:Verner Panton: Form\, Colour\, Space
@@ -106,7 +106,7 @@ URL:https://www.design-museum.de/en/exhibitions/detailpages/verner-panton
 END:VEVENT
 BEGIN:VEVENT
 UID:143kh6l@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260611
 DTEND;VALUE=DATE:20270104
 SUMMARY:Flyway City: Architecture for a Flourishing Ecosystem
@@ -123,7 +123,7 @@ URL:https://www.architecture.org/visit-the-center/exhibitions/flyway-city
 END:VEVENT
 BEGIN:VEVENT
 UID:frd6sb@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20270119
 SUMMARY:Voices Embodied: Prognostication
@@ -138,7 +138,7 @@ URL:https://www.designchicago.org/voices-embodied-2
 END:VEVENT
 BEGIN:VEVENT
 UID:1bja47w@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20270301
 SUMMARY:Foot Notes: Shoes\, Symbolism\, and Society
@@ -153,7 +153,7 @@ URL:https://wolfsonian.org/whats-on/exhibitions%2Binstallations/2026/07/f
 END:VEVENT
 BEGIN:VEVENT
 UID:a9zftf@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20270103
 SUMMARY:Architects of Liberation: Modernism in Western Africa
@@ -166,7 +166,7 @@ URL:https://www.moma.org/calendar/exhibitions/5906
 END:VEVENT
 BEGIN:VEVENT
 UID:1tm4xor@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20270111
 SUMMARY:Fiji 1838: Face to Face
@@ -184,7 +184,7 @@ URL:https://explorefijionline.com/fiji-1838-a-historic-exhibition-connect
 END:VEVENT
 BEGIN:VEVENT
 UID:15lxshl@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260730
 DTEND;VALUE=DATE:20270214
 SUMMARY:Cuidados extensivos: bienestar a través del diseño
@@ -200,7 +200,7 @@ URL:https://madc.cr/index.php/es/node/2101
 END:VEVENT
 BEGIN:VEVENT
 UID:rpyh1j@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260730
 DTEND;VALUE=DATE:20270214
 SUMMARY:Pulsos elementales: rituales y archivos contemporáneos
@@ -217,7 +217,7 @@ URL:https://madc.cr/index.php/es/expo/pulsos-elementales-rituales-y-archi
 END:VEVENT
 BEGIN:VEVENT
 UID:1j1eupu@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20261220
 SUMMARY:Jennifer Angus: Like a Moth to the Flame
@@ -233,7 +233,7 @@ URL:https://plains.unl.edu/great-plains-art-museum/exhibitions/
 END:VEVENT
 BEGIN:VEVENT
 UID:3ku40v@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260818
 DTEND;VALUE=DATE:20270725
 SUMMARY:Home/Land: Wahzhazhe Artists Speak
@@ -250,7 +250,7 @@ URL:https://beach.k-state.edu/explore/exhibitions/home-land-wahzhazhe-art
 END:VEVENT
 BEGIN:VEVENT
 UID:17cd49o@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260820
 DTEND;VALUE=DATE:20270118
 SUMMARY:3rd Poem: Es Devlin\, Come Home Again
@@ -263,7 +263,7 @@ URL:https://en.futuraseoul.org/73
 END:VEVENT
 BEGIN:VEVENT
 UID:w5ruvs@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20261211
 SUMMARY:Address: Earth - ArtistBooks in a Suitcase
@@ -278,7 +278,7 @@ URL:https://hawaii.edu/art/address-earth-artistbooks-suitcase/
 END:VEVENT
 BEGIN:VEVENT
 UID:1jrmctt@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20261221
 SUMMARY:Infrastructure in a Time of Flux: Methods\, Conditions\, and Situ
@@ -293,7 +293,7 @@ URL:https://www.gsd.harvard.edu/exhibition/infrastructure-in-a-time-of-fl
 END:VEVENT
 BEGIN:VEVENT
 UID:1pafh6l@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20280101
 SUMMARY:Built to Inspire: The Quadracci Pavilion at 25
@@ -308,7 +308,7 @@ URL:https://mam.org/exhibitions/built-to-inspire/
 END:VEVENT
 BEGIN:VEVENT
 UID:1htckcc@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20270222
 SUMMARY:Material Matters: How Synthetics Shaped a New Era
@@ -323,7 +323,7 @@ URL:https://wolfsonian.org/whats-on/exhibitions%2Binstallations/2026/08/m
 END:VEVENT
 BEGIN:VEVENT
 UID:11bpidr@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20261220
 SUMMARY:Radiant Geometries: Vectors of Knowledge from the Indigenous Amer
@@ -338,7 +338,7 @@ URL:https://moody.rice.edu/exhibitions/radiant-geometries
 END:VEVENT
 BEGIN:VEVENT
 UID:gh8j2s@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20261205
 SUMMARY:Sequins: Flash and Substance
@@ -355,7 +355,7 @@ URL:https://design.umn.edu/research/goldstein-museum-design/exhibitions/s
 END:VEVENT
 BEGIN:VEVENT
 UID:1h1cuay@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20270105
 SUMMARY:Buenos Aires Modern\, 1935–1950
@@ -372,7 +372,7 @@ URL:https://www.kemperartmuseum.wustl.edu/on-view/on-view/buenos-aires-mo
 END:VEVENT
 BEGIN:VEVENT
 UID:nl4980@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20270105
 SUMMARY:Carolina Caycedo: Growing Deep Roots
@@ -389,7 +389,7 @@ URL:https://www.kemperartmuseum.wustl.edu/on-view/on-view/carolina-cayced
 END:VEVENT
 BEGIN:VEVENT
 UID:1dnyhkg@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20270227
 SUMMARY:Design Matters: In Favor of Urban Public Space
@@ -403,7 +403,7 @@ URL:https://ssa.ccny.cuny.edu/events/design-matters-in-favor-of-urban-pub
 END:VEVENT
 BEGIN:VEVENT
 UID:1ej9teu@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20270111
 SUMMARY:Herzog & de Meuron: In Focus
@@ -415,7 +415,7 @@ URL:https://www.herzogdemeuron.com/exhibitions/hdm-in-focus/
 END:VEVENT
 BEGIN:VEVENT
 UID:ntjn7c@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20261214
 SUMMARY:Biennale dello Stretto 2026: Mutazioni
@@ -429,7 +429,7 @@ URL:https://www.comune.campocalabro.rc.it/index.php/it/eventi/la-biennale
 END:VEVENT
 BEGIN:VEVENT
 UID:pkptqz@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20270215
 SUMMARY:Temitayo Ogunbiyi: You will have revelations along felled branche
@@ -447,7 +447,7 @@ URL:https://wexarts.org/exhibitions/temitayo-ogunbiyi-you-will-have-revel
 END:VEVENT
 BEGIN:VEVENT
 UID:25skp@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20261221
 SUMMARY:Design Engineering for New Systems of Being
@@ -463,7 +463,7 @@ URL:https://www.gsd.harvard.edu/exhibition/design-engineering-for-new-sys
 END:VEVENT
 BEGIN:VEVENT
 UID:i5mw83@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20270104
 SUMMARY:Robin Vuchnich: In Search of Thoreau’s Flowers—The Memory of 
@@ -479,7 +479,7 @@ URL:https://fristartmuseum.org/exhibition/robin-vuchnich-in-search-of-tho
 END:VEVENT
 BEGIN:VEVENT
 UID:m23oxa@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20270104
 SUMMARY:Shimmer: Dreaming the Posthuman
@@ -493,7 +493,7 @@ URL:https://fristartmuseum.org/exhibition/shimmer-dreaming-the-posthuman/
 END:VEVENT
 BEGIN:VEVENT
 UID:ehv8nt@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20270201
 SUMMARY:The Shakers: A World in the Making
@@ -509,7 +509,7 @@ URL:https://mam.org/exhibitions/the-shakers/
 END:VEVENT
 BEGIN:VEVENT
 UID:2hsnk9@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20270503
 SUMMARY:Challenging Masterpieces: Art and Identity in American Furniture
@@ -524,7 +524,7 @@ URL:https://www.winterthur.org/challenging-masterpieces-art-and-identity-
 END:VEVENT
 BEGIN:VEVENT
 UID:d25uio@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20270301
 SUMMARY:Geoffrey Bawa: Architecture for the Senses
@@ -539,7 +539,7 @@ URL:https://www.design-museum.de/en/exhibitions/detailpages/geoffrey-bawa
 END:VEVENT
 BEGIN:VEVENT
 UID:dnjtx9@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20270907
 SUMMARY:Anthony James: 80″ Truncated Triangular Trapezohedron
@@ -554,7 +554,7 @@ URL:https://oklahomacontemporary.org/exhibition/anthony-james-truncated-t
 END:VEVENT
 BEGIN:VEVENT
 UID:1g5z6rq@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20261214
 SUMMARY:Dear Data\,
@@ -569,7 +569,7 @@ URL:https://meca.edu/ica/dear-data/
 END:VEVENT
 BEGIN:VEVENT
 UID:1sfv1sr@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20270913
 SUMMARY:Faux Flora
@@ -584,7 +584,7 @@ URL:https://www.anchoragemuseum.org/exhibits/faux-flora/
 END:VEVENT
 BEGIN:VEVENT
 UID:1pxofx@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20270412
 SUMMARY:INNER CHILD: Playing with Design
@@ -597,7 +597,7 @@ URL:https://artipelag.se/en/whats-on/exhibition/inner-child-playing-with-
 END:VEVENT
 BEGIN:VEVENT
 UID:tpwywq@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20270322
 SUMMARY:Seeing the Cinema: Photographic Visions of Movie Theaters
@@ -611,7 +611,7 @@ URL:https://movingimage.org/event/seeing-the-cinema/
 END:VEVENT
 BEGIN:VEVENT
 UID:1ufytar@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20270118
 SUMMARY:CYFEST 17 Yerevan: Natura Naturans
@@ -627,7 +627,7 @@ URL:https://www.cyfest.art/cyfest-17-yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:awsxd1@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20270205
 SUMMARY:Global UNESCO Chair Lecture Series IV: The World in 2050
@@ -643,7 +643,7 @@ URL:https://www.eurac.edu/en/unesco-chair/unesco-lehrstuhl/the-world-in-2
 END:VEVENT
 BEGIN:VEVENT
 UID:1no8y69@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20270112
 SUMMARY:Larry Bell: Improvisations
@@ -658,7 +658,7 @@ URL:https://www.sitesantafe.org/en/exhibitions/larry-bell-improvisations/
 END:VEVENT
 BEGIN:VEVENT
 UID:c82l93@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20270315
 SUMMARY:Light Is a Plastic Medium: The Photography of Carlotta Corpron
@@ -674,7 +674,7 @@ URL:https://hirshhorn.si.edu/exhibitions/carlotta-corpron-light-is-a-plas
 END:VEVENT
 BEGIN:VEVENT
 UID:1wr9w4p@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20270118
 SUMMARY:SHAPES - Beyond Geometry
@@ -688,7 +688,7 @@ URL:https://cerclecite.lu/en/event/shapes-beyond-geometry
 END:VEVENT
 BEGIN:VEVENT
 UID:1g3w2ix@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20270215
 SUMMARY:Walker Design Triennial: Beyond Materialism
@@ -705,7 +705,7 @@ URL:https://www.walkerart.org/whats-on/walker-design-triennial-beyond-mat
 END:VEVENT
 BEGIN:VEVENT
 UID:1jyques@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20270301
 SUMMARY:The World of Anna Sui
@@ -720,7 +720,7 @@ URL:https://cranbrookartmuseum.org/exhibition/the-world-of-anna-sui/
 END:VEVENT
 BEGIN:VEVENT
 UID:1adcvug@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20271108
 SUMMARY:New Work: Raven Chacon
@@ -735,7 +735,7 @@ URL:https://www.sfmoma.org/exhibition/new-work-raven-chacon/
 END:VEVENT
 BEGIN:VEVENT
 UID:18js9mj@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20270125
 SUMMARY:Savitsky’s Diaries: Old and New
@@ -750,7 +750,7 @@ URL:https://www.acdf.uz/index.php/en/news/savitskys-diaries-old-and-new-e
 END:VEVENT
 BEGIN:VEVENT
 UID:50ell4@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261209
 SUMMARY:Globe Posters for the People
@@ -766,7 +766,7 @@ URL:https://www.mica.edu/events-exhibitions/current-upcoming-exhibitions/
 END:VEVENT
 BEGIN:VEVENT
 UID:1iwfxw5@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20270201
 SUMMARY:Design Doha Biennial 2026
@@ -779,7 +779,7 @@ URL:https://designdoha.org.qa/en/biennial/
 END:VEVENT
 BEGIN:VEVENT
 UID:1uitvin@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270517
 SUMMARY:Broad Stripes Bright Stars: Celebrating 250 Years of America's Ic
@@ -796,7 +796,7 @@ URL:https://www.nevadaart.org/art/exhibitions/broad-stripes-bright-stars-
 END:VEVENT
 BEGIN:VEVENT
 UID:13xs5p8@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20270222
 SUMMARY:Brandon Ndife—Drop Pin
@@ -810,7 +810,7 @@ URL:https://www.speedmuseum.org/exhibitions/brandon-ndife-drop-pin/
 END:VEVENT
 BEGIN:VEVENT
 UID:1w666cu@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261206
 SUMMARY:Earthly Estrangement
@@ -825,7 +825,7 @@ URL:https://stamps.umich.edu/events/earthly-estrangement
 END:VEVENT
 BEGIN:VEVENT
 UID:2f0uss@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261207
 SUMMARY:New Everyday Life\, By Design 2026
@@ -844,7 +844,7 @@ URL:https://designsingapore.org/nelbd/
 END:VEVENT
 BEGIN:VEVENT
 UID:fa5i1d@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261217
 SUMMARY:Dieter Rams: A Look Back and Ahead / Less\, but Better
@@ -865,7 +865,7 @@ URL:https://www.tamabi.ac.jp/news/128700/
 END:VEVENT
 BEGIN:VEVENT
 UID:da0hnn@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261220
 SUMMARY:16th Dakar Biennale 2026: (Anti)fragilité
@@ -883,7 +883,7 @@ URL:https://biennaledakar.org/visiter/
 END:VEVENT
 BEGIN:VEVENT
 UID:n3bwe9@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20270130
 SUMMARY:Developed Vocabularies: ADP Artists 2026 Group Exhibition
@@ -900,7 +900,7 @@ URL:https://www.naa.na/event-details/developed-vocabularies-adp-artists-2
 END:VEVENT
 BEGIN:VEVENT
 UID:1t6yi37@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20270125
 SUMMARY:Glow at the Exploratorium
@@ -914,7 +914,7 @@ URL:https://www.exploratorium.edu/visit/calendar/glow
 END:VEVENT
 BEGIN:VEVENT
 UID:s8wr4u@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261220
 SUMMARY:Building Material Cultures: Reengaging Senegalese Craft-Based Bui
@@ -932,7 +932,7 @@ URL:https://www.cca.qc.ca/en/events/106420/in-dakar-building-material-cul
 END:VEVENT
 BEGIN:VEVENT
 UID:1ggqh7a@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261207
 SUMMARY:Good Design Week 2026: Profitable Creativity and Creative Economy
@@ -946,7 +946,7 @@ URL:https://www.swinburne.edu.my/events/good-design-week-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:10zjv94@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261205
 SUMMARY:Making History: Fifth Triennial Ceramics Exhibition
@@ -963,7 +963,7 @@ URL:https://arts.unl.edu/art/news/2-exhibits-display-week-nov-30-eisentra
 END:VEVENT
 BEGIN:VEVENT
 UID:1oa1ivw@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261207
 SUMMARY:Miami Art Week 2026
@@ -978,7 +978,7 @@ URL:https://www.miamiartweek.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:1dmz743@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261204
 SUMMARY:Time Travel: 26th Annual Postcard Print Exchange Exhibition & Sil
@@ -996,7 +996,7 @@ URL:https://www.design.iastate.edu/events/time-travel-postcard-print-exhi
 END:VEVENT
 BEGIN:VEVENT
 UID:z3wol6@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261204
 SUMMARY:VIII Congreso Internacional IDEA 2026: Investigación\, Diseño\,
@@ -1011,83 +1011,8 @@ URL:https://www.ucuenca.edu.ec/congresos/viii-congreso-internacional-idea
  /
 END:VEVENT
 BEGIN:VEVENT
-UID:15u6tam@design-reservoir
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:AI and Cities Symposium 2027: Abstract Submission Deadline
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. Deadline for 300-wo
- rd research or case-study abstracts for the University of Florida's AI a
- nd Cities Symposium in Jacksonville\, March 5–6\, 2027. Topics include
-  AI in urban planning\, design\, construction\, governance\, ethics and 
- education. Abstract submission email is provided on the official univers
- ity page\; deadline time zone not stated.
-URL:https://dcp.ufl.edu/iadapt/ai-and-cities-symposium-2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:reozkm@design-reservoir
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:ATLAS Colloquium: Manjushree Aithal on Local AI and UX Research
-LOCATION:Boulder\, United States
-DESCRIPTION:Announced dates\; confirm with organizer. University of Color
- ado Boulder research talk covering on-device language models and LadderT
- eam\, an experimental system for structured UX feedback interviews using
-  laddering\, 5 Whys and Jobs-to-Be-Done. December 1\, 11:30 a.m.-12:30 p
- .m. Mountain\, ATLS 208. Free and public\; the separate clinical-acronym
-  project is part of the same talk.
-URL:https://www.colorado.edu/atlas/atlas-colloquium
-END:VEVENT
-BEGIN:VEVENT
-UID:15h4exd@design-reservoir
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Cameron King: Cornish Visiting Designer Lecture and Q&A
-LOCATION:Seattle\, United States
-DESCRIPTION:Announced dates\; confirm with organizer. Cornish College of 
- the Arts at Seattle University hosts a free visiting-designer lecture an
- d Q&A with Cameron King on creative practice and branding. The community
- -invited lecture runs 3-4 p.m. Pacific in Notions 1 at 1000 Lenora Stree
- t. Earlier workshops and portfolio conversations are directed toward stu
- dents and faculty.
-URL:https://events.seattleu.edu/event/cameron-king-visiting-designer-prog
- ram
-END:VEVENT
-BEGIN:VEVENT
-UID:1fe3iql@design-reservoir
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Current Work | Forms of Intelligence: Labor
-LOCATION:New York\, United States
-DESCRIPTION:Announced dates\; confirm with organizer. Architectural Leagu
- e discussion of AI and architectural labor with G. Beck and Bilge Köse\
- , moderated by Peggy Deamer. December 1 at 6:30 p.m. Eastern\, Frederick
-  P. Rose Auditorium\, Cooper Union. General admission USD 20\; free for 
- League members.
-URL:https://archleague.org/event/current-work-forms-of-intelligence-labor
- /
-END:VEVENT
-BEGIN:VEVENT
-UID:gg6b5o@design-reservoir
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Design-Based Research Lecture 2026: Co-Creating in Research
-LOCATION:Online\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. University of Hambu
- rg DBR network online lecture with Saskia Tenberg on co-creation across 
- academic and professional demands. Covers partnerships\, authority\, bou
- ndary objects and research writing in transdisciplinary education. Decem
- ber 1\, 17:00–18:30 CET\; separate registration required.
-URL:https://dbr.blogs.uni-hamburg.de/invitation-delect-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:1pcvi50@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261203
 SUMMARY:UNESCO World Futures Day 2026: Futures of Inequalities
@@ -1104,23 +1029,8 @@ URL:https://www.unesco.org/en/articles/world-futures-day-2026-futures-ine
  qualities
 END:VEVENT
 BEGIN:VEVENT
-UID:1hjvmnj@design-reservoir
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:UVM Data Design Lab: Flourish to Canva
-LOCATION:Burlington\, United States
-DESCRIPTION:Announced dates\; confirm with organizer. University of Vermo
- nt Libraries workshop with Kristin Florian on presenting data through Fl
- ourish and Canva. The December session of Data Design Lab runs from 10 t
- o 11 a.m. at Howe Library\, Center for Multimedia Development. Free\; re
- gistration is required through the university library calendar. Check th
- e registration form for participant eligibility.
-URL:https://events.uvm.edu/event/data-design-lab
-END:VEVENT
-BEGIN:VEVENT
 UID:13gpdk6@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261205
 SUMMARY:CoMuseum Futures 2026
@@ -1134,7 +1044,7 @@ URL:https://thecomuseum.org/conference/comuseum-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:1tqp53h@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261204
 SUMMARY:Cruise Ship Interiors Design Expo Europe 2026
@@ -1147,7 +1057,7 @@ URL:https://cruiseshipinteriors-europe.com/show-information/
 END:VEVENT
 BEGIN:VEVENT
 UID:crmlpg@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261205
 SUMMARY:ISVS-15: Living Vernaculars: Heritage\, Resilience and Innovation
@@ -1163,7 +1073,7 @@ URL:https://icihs.ku.edu.np/conferencedec26/
 END:VEVENT
 BEGIN:VEVENT
 UID:11behu5@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:MIXibition Fall 2026
@@ -1179,7 +1089,7 @@ URL:https://asuevents.asu.edu/event/mixibition-fall-2026?eventDate=2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:1mvj9n6@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261218
 SUMMARY:On Architecture OA2026: Crosscutting\, Exploring New Horizons
@@ -1195,7 +1105,7 @@ URL:https://www.strand.rs/
 END:VEVENT
 BEGIN:VEVENT
 UID:1g09n2f@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Unstable Design Lab: Experimental Weaving Residency Information S
@@ -1213,7 +1123,7 @@ URL:https://unstable.design/work/ewresidency/
 END:VEVENT
 BEGIN:VEVENT
 UID:ykvcyz@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:An Iranian Visual Encyclopedia
@@ -1229,7 +1139,7 @@ URL:https://www.eventbrite.ca/e/an-iranian-visual-encyclopedia-tickets-20
 END:VEVENT
 BEGIN:VEVENT
 UID:robete@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Design-Based Research Lecture 2026: Music and Aesthetic Learning
@@ -1242,7 +1152,7 @@ URL:https://dbr.blogs.uni-hamburg.de/invitation-delect-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:7io2ro@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20270122
 SUMMARY:Fall 2026 Architecture Student Work Exhibition
@@ -1258,7 +1168,7 @@ URL:https://www.caad.msstate.edu/events/2026/09/fall-2026-architecture-st
 END:VEVENT
 BEGIN:VEVENT
 UID:dc5c5u@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:MIT Architecture Lecture: New South — Meriem Chabani
@@ -1272,7 +1182,7 @@ URL:https://architecture.mit.edu/events/new-south-meriem-chabani
 END:VEVENT
 BEGIN:VEVENT
 UID:1jmikqb@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Not Here\, Not Now: Rethinking Speculative Design
@@ -1290,7 +1200,7 @@ URL:https://peatix.com/us/event/5247693
 END:VEVENT
 BEGIN:VEVENT
 UID:vuyk9d@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Practicing Pluralism: Closing Conversation
@@ -1306,7 +1216,7 @@ URL:https://www.architecture.yale.edu/calendar/2648-closing-conversation-
 END:VEVENT
 BEGIN:VEVENT
 UID:1s8wdu8@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261205
 SUMMARY:SHARE Architecture Festival & Awards 2026
@@ -1322,7 +1232,7 @@ URL:https://share-architects.com/events-2026/share-london-forum/
 END:VEVENT
 BEGIN:VEVENT
 UID:1a73r1q@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:ICAT Playdate: Building Capacity for Integrating Innovative Techn
@@ -1338,7 +1248,7 @@ URL:https://icat.vt.edu/events/2026/12/icat-playdate---building-capacity-
 END:VEVENT
 BEGIN:VEVENT
 UID:1pzcibp@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:RIXARCH 2027: Abstract Deadline
@@ -1352,7 +1262,7 @@ URL:https://rixarch.riseba.eu/
 END:VEVENT
 BEGIN:VEVENT
 UID:1ao375e@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261207
 SUMMARY:UNSW Built Environment Graduate Exhibition 2026 (BE GradEx)
@@ -1373,7 +1283,7 @@ URL:https://www.unsw.edu.au/arts-design-architecture/our-schools/built-en
 END:VEVENT
 BEGIN:VEVENT
 UID:1svsz7g@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Designing the 21st Century Campus: 2026 Donald K. Turner UTZON Ad
@@ -1395,7 +1305,7 @@ URL:https://www.eventbrite.com.au/e/designing-the-21st-century-campus-tic
 END:VEVENT
 BEGIN:VEVENT
 UID:1af7xxo@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:NC State Design Lab: Typography and Architecture Weekend Workshop
@@ -1412,7 +1322,7 @@ URL:https://design.ncsu.edu/designlab/workshops/
 END:VEVENT
 BEGIN:VEVENT
 UID:1p6p63q@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:ICED27: Full Research Paper Submission Deadline
@@ -1427,7 +1337,7 @@ URL:https://iced.designsociety.org/participate
 END:VEVENT
 BEGIN:VEVENT
 UID:1h4yw3b@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:CMU Design Week: Communication Design Theory & Practice
@@ -1442,7 +1352,7 @@ URL:https://www.design.cmu.edu/news/design-week-schedule-fall-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:1bbvliq@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Stanford d.school Book Talk: David Kelley\, Creative Essentials
@@ -1456,7 +1366,7 @@ URL:https://dschool.stanford.edu/events/2026-book-talk-creative-essential
 END:VEVENT
 BEGIN:VEVENT
 UID:cc3pum@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:University of Utah Fall Design Day 2026
@@ -1471,7 +1381,7 @@ URL:https://www.mech.utah.edu/design-day-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:5vesp7@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Biomimicry Institute: Ray of Hope Accelerator Demo Day 2026
@@ -1484,7 +1394,7 @@ URL:https://biomimicry.org/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:1qs3o1f@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261212
 SUMMARY:HWWE 2026: Humanizing Work and Work Environment
@@ -1511,7 +1421,7 @@ URL:https://www.upes.ac.in/humanizing-work-and-work-environment
 END:VEVENT
 BEGIN:VEVENT
 UID:40chyt@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Offsite Construction Summit: Houston 2026
@@ -1524,7 +1434,7 @@ URL:https://offsiteconstructionnetwork.com/houston-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:2z3wxk@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Performance Excellence Digital Forum 2026
@@ -1541,7 +1451,7 @@ URL:https://gpaunit.org/performance-excellence-digital-forum
 END:VEVENT
 BEGIN:VEVENT
 UID:1d0u56f@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20270111
 SUMMARY:Biennale Internationale de Casablanca 2026: Fabriquer l'Impossibl
@@ -1557,7 +1467,7 @@ URL:https://www.biennalecasablanca.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:wgzmej@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Montana State University Fall Design Fair 2026
@@ -1572,7 +1482,7 @@ URL:https://coe.montana.edu/capstone/designfair.html
 END:VEVENT
 BEGIN:VEVENT
 UID:s7026u@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:NSF STEM K-12 Funding for Informal STEM Education
@@ -1587,7 +1497,7 @@ URL:https://informalscience.org/event/nsf-stem-k-12-funding-for-informal-
 END:VEVENT
 BEGIN:VEVENT
 UID:14fekv3@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261212
 SUMMARY:TARIC 2026: Regenerative Futures in Architecture
@@ -1602,7 +1512,7 @@ URL:https://taric.thearchitectsresourcery.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:bwbcq3@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:NJIT eSTEM Challenge 2027: School-Team Registration Deadline
@@ -1617,7 +1527,7 @@ URL:https://www.njit.edu/precollege/estem-challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:173s04m@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:EKSIG 2027: Full Paper and Practice-Based Contribution Deadline
@@ -1631,7 +1541,7 @@ URL:https://eksig2027.thedrs.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:suytpi@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:CA²RE Ghent 2027: Abstract Submission Deadline
@@ -1646,7 +1556,7 @@ URL:https://materialnarratives.eu/CA2RE-Ghent/submission.html
 END:VEVENT
 BEGIN:VEVENT
 UID:dxnvzp@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Cyprus Pavilion 2027: Curator Proposal Deadline
@@ -1663,7 +1573,7 @@ URL:https://architecture.org.cy/en/cyprus-participation-in-the-20th-inter
 END:VEVENT
 BEGIN:VEVENT
 UID:1v1j98w@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:DigitalFUTURES CDRF 2027: Abstract Deadline
@@ -1678,7 +1588,7 @@ URL:https://www.ucl.ac.uk/bartlett/architecture/digitalfutures-cdrf-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:52w740@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261217
 SUMMARY:ICCAD 2026: International Conference on Creative Arts and Design
@@ -1693,7 +1603,7 @@ URL:https://apps.ucsiuniversity.edu.my/iccad2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:fl96wr@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261218
 SUMMARY:MUSANABANDI Film Festival 2026: Stories Without Barriers
@@ -1709,7 +1619,7 @@ URL:https://musanabandi.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:185ntol@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:ZEMCH 2027: Abstract Submission Deadline
@@ -1724,7 +1634,7 @@ URL:https://zemch2027.jea.org.jo/en/program
 END:VEVENT
 BEGIN:VEVENT
 UID:1bzlnee@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Coalescence: Bringing Fashion Archives into the Digital Space
@@ -1741,7 +1651,7 @@ URL:https://pretix.eu/EFHA/coalescence/
 END:VEVENT
 BEGIN:VEVENT
 UID:z8g3b9@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261220
 SUMMARY:NYU ITP/IMA Winter Show 2026
@@ -1756,7 +1666,7 @@ URL:https://itp.nyu.edu/itp/event-itp-ima-winter-show-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:jt0atd@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:BCCCE 2027: Abstract Submission Deadline
@@ -1770,7 +1680,7 @@ URL:https://bccce.epoka.edu.al/2027/category-topics-5320.html
 END:VEVENT
 BEGIN:VEVENT
 UID:1owhuag@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261224
 SUMMARY:Design Impact: Pinkcity Design Confluence 2026
@@ -1787,7 +1697,7 @@ URL:https://www.archedu.org/research-confluence-design-impact/
 END:VEVENT
 BEGIN:VEVENT
 UID:19vvyos@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:EMERGE 2027: Product Design Research Paper Deadline
@@ -1801,7 +1711,7 @@ URL:https://emergeconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:1uwzqca@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:COLCA 2027: Research Contribution Submission Deadline
@@ -1815,7 +1725,7 @@ URL:https://colcavipanama.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:jxtz48@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Goldsmiths' Fair 2027 Intervention: Expression of Interest Deadli
@@ -1836,7 +1746,7 @@ URL:https://www.goldsmithsfair.co.uk/goldsmiths-fair-2027-intervention-op
 END:VEVENT
 BEGIN:VEVENT
 UID:t936qs@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270108
 SUMMARY:URISE International Symposium 2027: Texts\, Tunes\, and Textures
@@ -1853,7 +1763,7 @@ URL:https://sla.umt.edu.pk/News/Call-for-Submissions-%7C-2nd-Internationa
 END:VEVENT
 BEGIN:VEVENT
 UID:1iv51qu@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Clemson DIA-LOGUE 2027: Interactive Design Abstract Deadline
@@ -1870,7 +1780,7 @@ URL:https://www.clemson.edu/caac/academics/architecture/programs/phd-dbe/
 END:VEVENT
 BEGIN:VEVENT
 UID:yofaht@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
 SUMMARY:ICoRD 2027: Design of AI\, Design by AI\, Design with AI
@@ -1888,7 +1798,7 @@ URL:https://www.descin.in/icord27
 END:VEVENT
 BEGIN:VEVENT
 UID:1do74ii@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:RCH 2027: Climate-Resilient Cultural Heritage Pre-Proposal Deadli
@@ -1904,7 +1814,7 @@ URL:https://www.heritageresearch-hub.eu/call/rch-2027-call/
 END:VEVENT
 BEGIN:VEVENT
 UID:88ovco@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270116
 SUMMARY:3er Congreso Internacional en Investigación de las Artes (CINIA 
@@ -1920,7 +1830,7 @@ URL:https://artesplasticasyvisuales.udec.cl/cinia
 END:VEVENT
 BEGIN:VEVENT
 UID:ygbtmy@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270316
 SUMMARY:Dutch L'Oréal-UNESCO For Women in Science Fellowships 2027: Appl
@@ -1944,7 +1854,7 @@ URL:https://unesco.nl/publicatie/het-loreal-unesco-women-in-science-progr
 END:VEVENT
 BEGIN:VEVENT
 UID:ivf903@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:ERQ 2027\, panel 39: Ethnography meets participatory design in «
@@ -1963,7 +1873,7 @@ URL:https://erq-conference.soc.unitn.it/2026/11/07/39-ethnography-meets-p
 END:VEVENT
 BEGIN:VEVENT
 UID:pqimbu@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:ICASEMA 2027: Abstract Submission Deadline
@@ -1980,7 +1890,7 @@ URL:https://ibu.edu.mk/events/icasema-2027-the-6th-international-conferen
 END:VEVENT
 BEGIN:VEVENT
 UID:1rs48jr@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270117
 SUMMARY:Mathematics as a Medium: Art\, Practice\, and Inquiry
@@ -1999,7 +1909,7 @@ URL:https://eskenazi.indiana.edu/events/special-events/upcoming/2027-01-1
 END:VEVENT
 BEGIN:VEVENT
 UID:1rj21c2@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270307
 SUMMARY:Mathematics as a Medium: Exhibition
@@ -2016,7 +1926,7 @@ URL:https://eskenazi.indiana.edu/exhibitions/grunwald-gallery/upcoming/20
 END:VEVENT
 BEGIN:VEVENT
 UID:1clfh4n@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Transitions Conference 2027: Typographic Arts and Chicago Design 
@@ -2032,7 +1942,7 @@ URL:https://typographicarts.org/events/2027transitionsconference
 END:VEVENT
 BEGIN:VEVENT
 UID:134kaz3@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270808
 SUMMARY:With & Against: Archival Material in Contemporary Art
@@ -2046,7 +1956,7 @@ URL:https://hoodmuseum.dartmouth.edu/explore/exhibitions/against
 END:VEVENT
 BEGIN:VEVENT
 UID:10ct878@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Inclusive Museum Practice: Designing for Children in Museums
@@ -2059,7 +1969,7 @@ URL:https://museum-id.com/designing-for-children-in-museums-19-january/
 END:VEVENT
 BEGIN:VEVENT
 UID:z8w4lu@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270125
 SUMMARY:IDS Toronto 2027
@@ -2072,7 +1982,7 @@ URL:https://interiordesignshow.com/toronto/
 END:VEVENT
 BEGIN:VEVENT
 UID:ilrff@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270123
 SUMMARY:Wearing: A Symposium on the Experiential Dimension of Clothing
@@ -2090,7 +2000,7 @@ URL:https://www.aalto.fi/en/department-of-design/wearing-a-symposium-on-t
 END:VEVENT
 BEGIN:VEVENT
 UID:19vri7t@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270201
 SUMMARY:DesignTO Festival 2027
@@ -2103,7 +2013,7 @@ URL:https://designto.org/2027-festival-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:jw5ost@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270516
 SUMMARY:Diana Thater: True Life Adventures
@@ -2117,7 +2027,7 @@ URL:https://moody.rice.edu/exhibitions/diana-thater
 END:VEVENT
 BEGIN:VEVENT
 UID:1istbg2@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270128
 SUMMARY:ACM TEI 2027: The Body in Space
@@ -2131,7 +2041,7 @@ URL:https://tei.acm.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:17uyrfg@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Futures Conference 2027: Paper and Workshop Abstract Deadline
@@ -2146,7 +2056,7 @@ URL:https://futuresconference2027.com/call-for-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:ctl360@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270503
 SUMMARY:Mock-Up
@@ -2161,7 +2071,7 @@ URL:https://www.gsd.harvard.edu/exhibition/mock-up/
 END:VEVENT
 BEGIN:VEVENT
 UID:mee0h1@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270128
 SUMMARY:MuseumNext Museums\, Health & Well-Being Summit 2027
@@ -2180,7 +2090,7 @@ URL:https://www.museumnext.com/events/museums-health-wellbeing-summit/
 END:VEVENT
 BEGIN:VEVENT
 UID:1spxg76@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270203
 SUMMARY:Ambiente 2027
@@ -2193,7 +2103,7 @@ URL:https://ambiente.messefrankfurt.com/frankfurt/en/planning-preparation
 END:VEVENT
 BEGIN:VEVENT
 UID:v3laqq@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:ECLAS 2027: Abstract Deadline
@@ -2207,7 +2117,7 @@ URL:https://conference.eclas.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ytt1wl@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Unstable Design Lab Alongside Residencies 2027-2028: Application 
@@ -2228,7 +2138,7 @@ URL:https://unstable.design/work/ewresidency/
 END:VEVENT
 BEGIN:VEVENT
 UID:1jc6ekp@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270204
 SUMMARY:Design Society SIG Tutorial on Design Theory 2027
@@ -2242,7 +2152,7 @@ URL:https://www.designsociety.org/2065/join_the_11th_sig_tutorial_on_desi
 END:VEVENT
 BEGIN:VEVENT
 UID:veq86e@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:RTD Roams 2027: Extended Abstract Submission Deadline
@@ -2260,7 +2170,7 @@ URL:https://researchthroughdesign.org/call-for-contributions/
 END:VEVENT
 BEGIN:VEVENT
 UID:1w3vba3@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Sustainable Construction in Africa 2027: Abstract Deadline
@@ -2276,7 +2186,7 @@ URL:https://sca27.org/deadlines/
 END:VEVENT
 BEGIN:VEVENT
 UID:pcxesq@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270319
 SUMMARY:Sara Codarin: NDSU Memorial Union Gallery Exhibition
@@ -2292,7 +2202,7 @@ URL:https://www.ndsu.edu/mu/gallery/current_exhibitions
 END:VEVENT
 BEGIN:VEVENT
 UID:h6xgmv@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270207
 SUMMARY:CAA 115th Annual Conference 2027
@@ -2306,7 +2216,7 @@ URL:https://www.collegeart.org/programs/conference/
 END:VEVENT
 BEGIN:VEVENT
 UID:qjnka8@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270206
 SUMMARY:Design Society 20th Design Theory Paris Workshop 2027
@@ -2321,7 +2231,7 @@ URL:https://www.designsociety.org/2066/join_the_20th_design_theory_paris_
 END:VEVENT
 BEGIN:VEVENT
 UID:pnoc8h@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Human-Centered Design for Health: Humanly Research Seminar
@@ -2334,7 +2244,7 @@ URL:https://healthtechquitylab.org/hcd-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:374qo6@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:National High School Design Competition 2027: Entry Deadline
@@ -2349,7 +2259,7 @@ URL:https://www.cooperhewitt.org/design-competition-faq/
 END:VEVENT
 BEGIN:VEVENT
 UID:uflnpw@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270215
 SUMMARY:Stockholm Design Week 2027
@@ -2361,7 +2271,7 @@ URL:https://stockholmdesignweek.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:dma1mb@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Reimagining Participation in Museums: Building Power With Not For
@@ -2378,7 +2288,7 @@ URL:https://museum-id.com/reimagining-participation-in-museums-9-february
 END:VEVENT
 BEGIN:VEVENT
 UID:6d7as1@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:History by Design 2027: Paper Abstract Deadline
@@ -2394,7 +2304,7 @@ URL:https://www.helsinki.fi/en/conferences/history-design-2027/call-paper
 END:VEVENT
 BEGIN:VEVENT
 UID:mrvrxj@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270221
 SUMMARY:Cape Town Furniture Week 2027
@@ -2408,7 +2318,7 @@ URL:https://www.capetownfurnitureweek.co.za/
 END:VEVENT
 BEGIN:VEVENT
 UID:35wugj@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270301
 SUMMARY:Bangkok Design Week 2027: Design to Last
@@ -2420,7 +2330,7 @@ URL:https://www.bangkokdesignweek.com/bkkdw2027
 END:VEVENT
 BEGIN:VEVENT
 UID:kkpdjm@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270301
 SUMMARY:DW! São Paulo Design Week 2027
@@ -2433,7 +2343,7 @@ URL:https://dwsemanadedesign.com.br/
 END:VEVENT
 BEGIN:VEVENT
 UID:iy5bsz@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270301
 SUMMARY:Anchorage Design Week 2027
@@ -2449,7 +2359,7 @@ URL:https://www.anchoragemuseum.org/programs/special-events/anchorage-des
 END:VEVENT
 BEGIN:VEVENT
 UID:v9br99@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Africa Design & Innovation Symposium 2027: Full Paper Deadline
@@ -2465,7 +2375,7 @@ URL:https://www.designsociety.org/2095/call_for_papers_1st_international_
 END:VEVENT
 BEGIN:VEVENT
 UID:102c7hg@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270304
 SUMMARY:EMERGE 2027: Emerging Design Inquiry
@@ -2480,7 +2390,7 @@ URL:https://emergeconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:g48olr@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270310
 SUMMARY:New Zealand Design Week 2027: Restore + Reimagine
@@ -2493,7 +2403,7 @@ URL:https://nzdesignweek.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:stiql@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:World Futures Day: Young Voices 2027
@@ -2505,7 +2415,7 @@ URL:https://www.teachthefuture.org/event-details/world-futures-day-young-
 END:VEVENT
 BEGIN:VEVENT
 UID:h6q7ms@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270308
 SUMMARY:Design Shanghai 2027
@@ -2518,7 +2428,7 @@ URL:https://www.designshanghai.com/shanghai-homepage
 END:VEVENT
 BEGIN:VEVENT
 UID:johxzj@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270307
 SUMMARY:AI and Cities Symposium 2027
@@ -2532,7 +2442,7 @@ URL:https://dcp.ufl.edu/iadapt/ai-and-cities-symposium-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:1wj2qfz@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270307
 SUMMARY:Foresight Practitioner Conference 2027
@@ -2544,7 +2454,7 @@ URL:https://forecasters.org/events/foresight-practitioner-conference-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:uv1ac5@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270308
 SUMMARY:Brakhage Center Symposium 2027
@@ -2558,7 +2468,7 @@ URL:https://www.colorado.edu/brakhagecenter/
 END:VEVENT
 BEGIN:VEVENT
 UID:7tnbdl@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270328
 SUMMARY:BFA Design Thesis Exhibition 2027: Rutgers
@@ -2573,7 +2483,7 @@ URL:https://www.masongross.rutgers.edu/calendar-event/bfa-design-thesis-e
 END:VEVENT
 BEGIN:VEVENT
 UID:uudn2y@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270315
 SUMMARY:Munich Design Days 2027
@@ -2585,7 +2495,7 @@ URL:https://www.munichdesigndays.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:1fzojs8@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270319
 SUMMARY:Perth Design Week 2027
@@ -2598,7 +2508,7 @@ URL:https://www.perthdesignweek.com/pdw-2027-save-the-dates/
 END:VEVENT
 BEGIN:VEVENT
 UID:165wzxj@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270322
 SUMMARY:PHS Philadelphia Flower Show 2027: ICONIC
@@ -2615,7 +2525,7 @@ URL:https://phsonline.org/the-flower-show/
 END:VEVENT
 BEGIN:VEVENT
 UID:oahih3@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270322
 SUMMARY:SXSW 2027
@@ -2626,7 +2536,7 @@ URL:https://sxsw.com/2026/south-by-southwest-2027-dates-announced/
 END:VEVENT
 BEGIN:VEVENT
 UID:1x3zszg@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270320
 SUMMARY:International Mass Timber Conference 2027
@@ -2638,7 +2548,7 @@ URL:https://masstimberconference.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:18k3ush@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270321
 SUMMARY:A-IDEES 2027: Governing Uncertainty in the Global South
@@ -2655,7 +2565,7 @@ URL:https://www.a-idees.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:1hu4z0k@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270320
 SUMMARY:TICCIH Americas Congress and Latin American Industrial Heritage C
@@ -2670,7 +2580,7 @@ URL:https://ticcih.org/medellin2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:1lznzr4@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270321
 SUMMARY:ACSA 115th Annual Meeting: Inside and Outside
@@ -2685,7 +2595,7 @@ URL:https://www.acsa-arch.org/conference/115th-annual-meeting/
 END:VEVENT
 BEGIN:VEVENT
 UID:4vktn8@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270320
 SUMMARY:Oceania Futures and Foresight Symposium 2027
@@ -2696,7 +2606,7 @@ URL:https://sites.google.com/view/oceania-futurists-symposium/home
 END:VEVENT
 BEGIN:VEVENT
 UID:1inm3wu@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270320
 SUMMARY:RIXARCH 2027: Re:Design\, A Work IN Process
@@ -2712,7 +2622,7 @@ URL:https://rixarch.riseba.eu/
 END:VEVENT
 BEGIN:VEVENT
 UID:ahn1yb@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:The Summit 2027: Futures of Emerging Technologies
@@ -2728,7 +2638,7 @@ URL:https://www.thesummit.dk/
 END:VEVENT
 BEGIN:VEVENT
 UID:1t3bfjz@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270327
 SUMMARY:Glitch: Refusal\, Ghosts\, Remediation\, Error
@@ -2744,7 +2654,7 @@ URL:https://www.design.upenn.edu/events/glitch-refusal-ghosts-remediation
 END:VEVENT
 BEGIN:VEVENT
 UID:1b4hmjn@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270328
 SUMMARY:AI Ecologies and the Future of Art and Design: Penn State Symposi
@@ -2760,7 +2670,7 @@ URL:https://arts.psu.edu/academics/stuckeman-school/symposium-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:1kbt0uy@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270331
 SUMMARY:ZEMCH 2027: Sustainability\, Artificial Intelligence\, and Modern
@@ -2777,7 +2687,7 @@ URL:https://zemch2027.jea.org.jo/en/
 END:VEVENT
 BEGIN:VEVENT
 UID:1mu354s@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Footprint 42: Mnemotechnics: Architecture\, Archive and the Makin
@@ -2794,7 +2704,7 @@ URL:https://journals.open.tudelft.nl/footprint/announcement/view/468
 END:VEVENT
 BEGIN:VEVENT
 UID:2vwx86@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270410
 SUMMARY:CA²RE Ghent 2027: MATTERS
@@ -2809,7 +2719,7 @@ URL:https://materialnarratives.eu/CA2RE-Ghent/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:f4sv4a@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270410
 SUMMARY:Urban Future Istanbul 2027
@@ -2827,7 +2737,7 @@ URL:https://urban-future.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:1nb0lyg@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270410
 SUMMARY:ICASEMA 2027: International Conference of Applied Sciences\, Engi
@@ -2845,7 +2755,7 @@ URL:https://ibu.edu.mk/events/icasema-2027-the-6th-international-conferen
 END:VEVENT
 BEGIN:VEVENT
 UID:dnr6xy@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270410
 SUMMARY:UWI Global Campus Climate Conference 2027: Towards a Climate Smar
@@ -2864,7 +2774,7 @@ URL:https://global.uwi.edu/climate-conference-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:dnc42e@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270411
 SUMMARY:SITED 2027: Science\, Technology\, Engineering and Development
@@ -2880,7 +2790,7 @@ URL:https://sited.ptut.edu.pk/
 END:VEVENT
 BEGIN:VEVENT
 UID:ep5kvj@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270412
 SUMMARY:Housing of the Present\, Housing of the Future: Architecture\, So
@@ -2899,7 +2809,7 @@ URL:https://kharkiv.school/en/digest/housing-of-the-present-housing-of-th
 END:VEVENT
 BEGIN:VEVENT
 UID:1k2tt95@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270419
 SUMMARY:Milan Design Week / Fuorisalone 2027
@@ -2912,7 +2822,7 @@ URL:https://www.fuorisalone.it/en
 END:VEVENT
 BEGIN:VEVENT
 UID:brbhx2@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270417
 SUMMARY:VI Congreso Latinoamericano sobre Conflictos Ambientales (COLCA 2
@@ -2928,7 +2838,7 @@ URL:https://colcavipanama.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:en2xxg@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270419
 SUMMARY:Salone del Mobile.Milano 2027
@@ -2940,7 +2850,7 @@ URL:https://www.salonemilano.it/en/exhibitions
 END:VEVENT
 BEGIN:VEVENT
 UID:1ruio1g@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270417
 SUMMARY:5th International Artefacta Conference: Sustainability and Herita
@@ -2957,7 +2867,7 @@ URL:https://artefacta2027.ee/en/artefacta/
 END:VEVENT
 BEGIN:VEVENT
 UID:zdu8ag@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:AiX Conference 2027
@@ -2968,7 +2878,7 @@ URL:https://aixconf.co.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:1imbgyb@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270428
 SUMMARY:Berlin Design Week 2027: What's Your Code?
@@ -2982,7 +2892,7 @@ URL:https://berlindesignweek.com/en/
 END:VEVENT
 BEGIN:VEVENT
 UID:hsz5qc@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270426
 SUMMARY:Design(ed) Visions of Tomorrow 2027: The Future of the Human Cond
@@ -2999,7 +2909,7 @@ URL:https://www.cud.ac.ae/events/designed-visions-of-tomorrow-the-future-
 END:VEVENT
 BEGIN:VEVENT
 UID:1kzlr96@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270425
 SUMMARY:Winterthur Furniture Forum: Early American Furniture and the Idea
@@ -3016,7 +2926,7 @@ URL:https://www.winterthur.org/the-sewell-c-biggs-winterthur-furniture-fo
 END:VEVENT
 BEGIN:VEVENT
 UID:1er2oj2@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20280221
 SUMMARY:Mind and Matter
@@ -3030,7 +2940,7 @@ URL:https://crystalbridges.org/events/mind-and-matter
 END:VEVENT
 BEGIN:VEVENT
 UID:15nysy8@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270501
 SUMMARY:CIID Pop-up School 2027: Longevity and Regenerative Services
@@ -3046,7 +2956,7 @@ URL:https://www.ciid.dk/pop-up-schools/costa-rica-pop-up-school
 END:VEVENT
 BEGIN:VEVENT
 UID:8yxbu6@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270501
 SUMMARY:Living Future 2027
@@ -3059,7 +2969,7 @@ URL:https://living-future.org/upcoming-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:1dzerqs@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270503
 SUMMARY:Pictoplasma Berlin 2027: Character Creativity Conference
@@ -3073,7 +2983,7 @@ URL:https://conference.pictoplasma.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:142wwp8@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270501
 SUMMARY:University of Idaho Engineering Design EXPO 2027
@@ -3088,7 +2998,7 @@ URL:https://www.uidaho.edu/engineering/news-events/engineering-expo
 END:VEVENT
 BEGIN:VEVENT
 UID:7uoiyc@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270601
 SUMMARY:Birmingham Jewellery Biennial 2027
@@ -3102,7 +3012,7 @@ URL:https://birminghamjewellerybiennial.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:18wi7w8@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270506
 SUMMARY:DesignThinkers Vancouver 2027
@@ -3117,7 +3027,7 @@ URL:https://rgd.ca/connecting-learning/events-training/conferences/design
 END:VEVENT
 BEGIN:VEVENT
 UID:fix9fz@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270509
 SUMMARY:OFFF Barcelona 2027
@@ -3131,7 +3041,7 @@ URL:https://www.offf.barcelona/
 END:VEVENT
 BEGIN:VEVENT
 UID:1lvifmi@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20271122
 SUMMARY:Venice Architecture Biennale 2027: Do Architecture
@@ -3144,7 +3054,7 @@ URL:https://www.labiennale.org/en/architecture/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:11rmlbm@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270515
 SUMMARY:ACM CHI 2027: Human Factors in Computing Systems
@@ -3158,7 +3068,7 @@ URL:https://chi2027.acm.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:19r0d61@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270515
 SUMMARY:UXLx 2027
@@ -3169,7 +3079,7 @@ URL:https://www.ux-lx.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:6piwxy@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270524
 SUMMARY:Romanian Creative Week 2027
@@ -3183,7 +3093,7 @@ URL:https://romaniancreativeweek.ro/
 END:VEVENT
 BEGIN:VEVENT
 UID:1bry3se@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270516
 SUMMARY:BCCCE 2027: 5th International Balkans Conference on Challenges of
@@ -3200,7 +3110,7 @@ URL:https://bccce.epoka.edu.al/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:1ca5q3p@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270521
 SUMMARY:NYCxDESIGN Festival 2027
@@ -3214,7 +3124,7 @@ URL:https://nycxdesign.org/festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:jp9gae@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270516
 SUMMARY:FABRICATE 2027
@@ -3227,7 +3137,7 @@ URL:https://www.fabricate.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:c8543c@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270529
 SUMMARY:CIID Pop-up School Bergamo 2027: Technology\, People\, Health and
@@ -3245,7 +3155,7 @@ URL:https://www.ciid.dk/pop-up-schools/bergamo-pop-up-school
 END:VEVENT
 BEGIN:VEVENT
 UID:a3dh1o@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270522
 SUMMARY:International Symposium on Aerospace Psychology 2027
@@ -3260,7 +3170,7 @@ URL:https://ecm.eng.auburn.edu/wp/aviation-psychology/
 END:VEVENT
 BEGIN:VEVENT
 UID:141gpa0@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270523
 SUMMARY:AIA Conference on Architecture & Design 2027
@@ -3274,7 +3184,7 @@ URL:https://www.aia.org/community/events/aia-conference-architecture-desi
 END:VEVENT
 BEGIN:VEVENT
 UID:1kru0qu@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270531
 SUMMARY:Melbourne Design Week 2027
@@ -3287,7 +3197,7 @@ URL:https://designweek.melbourne/
 END:VEVENT
 BEGIN:VEVENT
 UID:m88mk6@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270527
 SUMMARY:IASP 2027 Global Conference
@@ -3301,7 +3211,7 @@ URL:https://iaspglobalconference.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:r4r44t@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270528
 SUMMARY:Clerkenwell Design Week 2027
@@ -3313,7 +3223,7 @@ URL:https://www.clerkenwelldesignweek.com/visiting-information
 END:VEVENT
 BEGIN:VEVENT
 UID:18vec92@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270529
 SUMMARY:First International Africa Design & Innovation Symposium
@@ -3330,7 +3240,7 @@ URL:https://www.designsociety.org/2095/call_for_papers_1st_international_
 END:VEVENT
 BEGIN:VEVENT
 UID:g8crth@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270531
 SUMMARY:We Design Beirut Edition 03: Love on the Mediterranean
@@ -3346,7 +3256,7 @@ URL:https://www.wedesignbeirut.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:1ti7wfg@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270605
 SUMMARY:Montréal Design Week 2027
@@ -3359,7 +3269,7 @@ URL:https://www.semainedesigndemontreal.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:j4wr0w@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270920
 SUMMARY:8th Riga International Textile and Fibre Art Triennial: Liminal S
@@ -3376,7 +3286,7 @@ URL:https://lnmm.gov.lv/en/museum-of-decorative-arts-and-design/news/appl
 END:VEVENT
 BEGIN:VEVENT
 UID:y0by9e@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270606
 SUMMARY:11th Ethnography and Qualitative Research International Conferenc
@@ -3393,7 +3303,7 @@ URL:https://erq-conference.soc.unitn.it/
 END:VEVENT
 BEGIN:VEVENT
 UID:au3bn7@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270612
 SUMMARY:CreativePro Week 2027
@@ -3406,7 +3316,7 @@ URL:https://creativeproweek.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:12izqas@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270612
 SUMMARY:Cumulus Glasgow 2027: Life After Limits
@@ -3419,7 +3329,7 @@ URL:https://cumulusassociation.org/events/cumulus-conferences/cumulus-gla
 END:VEVENT
 BEGIN:VEVENT
 UID:1jeduba@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270610
 SUMMARY:Information+ 2027
@@ -3435,7 +3345,7 @@ URL:https://informationplusconference.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:o07sts@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270611
 SUMMARY:DRS EKSIG 2027: Designing with Hybrid Intelligence
@@ -3451,7 +3361,7 @@ URL:https://eksig2027.thedrs.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:9j5bjc@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270612
 SUMMARY:3daysofdesign 2027
@@ -3464,7 +3374,7 @@ URL:https://www.3daysofdesign.dk/
 END:VEVENT
 BEGIN:VEVENT
 UID:geg0q3@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270612
 SUMMARY:Birmingham Design Festival Conference 2027
@@ -3478,7 +3388,7 @@ URL:https://birminghamdesignfestival.org.uk/conference/your-visit/
 END:VEVENT
 BEGIN:VEVENT
 UID:opgs1x@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270614
 SUMMARY:Rulebreaker Future Congress 2027
@@ -3489,7 +3399,7 @@ URL:https://zukunftskongress.2bahead.com/rulebreaker
 END:VEVENT
 BEGIN:VEVENT
 UID:ztu2kk@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270618
 SUMMARY:Futures Conference 2027: Varieties of Futures Knowledge – Theor
@@ -3506,7 +3416,7 @@ URL:https://futuresconference2027.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:g3demu@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:RCH 2027: Climate-Resilient Cultural Heritage Full-Proposal Deadl
@@ -3520,7 +3430,7 @@ URL:https://www.heritageresearch-hub.eu/call/rch-2027-call/
 END:VEVENT
 BEGIN:VEVENT
 UID:1ipxyly@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20280111
 SUMMARY:There Are Other Worlds: 13th SITE SANTA FE International Biennial
@@ -3535,7 +3445,7 @@ URL:https://www.sitesantafe.org/en/there-are-other-worlds/
 END:VEVENT
 BEGIN:VEVENT
 UID:wra3p0@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270703
 SUMMARY:ACM DIS 2027: Sensuous Knowing\, Sensuous Designing
@@ -3549,7 +3459,7 @@ URL:https://dis.acm.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:13stck0@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270709
 SUMMARY:RTD Roams 2027: Naarm / Melbourne
@@ -3566,7 +3476,7 @@ URL:https://researchthroughdesign.org/call-for-contributions/
 END:VEVENT
 BEGIN:VEVENT
 UID:1tsqlks@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270709
 SUMMARY:Curious2027 Future Insight Conference
@@ -3577,7 +3487,7 @@ URL:https://www.curiousfutureinsight.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:8v1utd@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270710
 SUMMARY:DigitalFUTURES CDRF 2027: Matter Intelligence
@@ -3591,7 +3501,7 @@ URL:https://www.ucl.ac.uk/bartlett/architecture/digitalfutures-cdrf-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:xqv8w6@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270731
 SUMMARY:XI Coloquio Internacional de Investigadores en Diseño 2027
@@ -3606,7 +3516,7 @@ URL:https://www.palermo.edu/dyc/coloquio_investigacion_y_desarrollo/
 END:VEVENT
 BEGIN:VEVENT
 UID:1bmf7t1@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270801
 SUMMARY:ATINER 13th Annual International Symposium on Foresight
@@ -3617,7 +3527,7 @@ URL:https://www.atiner.gr/foresight
 END:VEVENT
 BEGIN:VEVENT
 UID:14un2f5@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270729
 SUMMARY:RTD Roams 2027: Tokyo
@@ -3634,7 +3544,7 @@ URL:https://researchthroughdesign.org/call-for-contributions/
 END:VEVENT
 BEGIN:VEVENT
 UID:wa84iw@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270731
 SUMMARY:ICONSULT 2027: International Conference and Summit on Digital Tec
@@ -3652,7 +3562,7 @@ URL:https://www.biust.ac.bw/iconsult-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:1hq60zz@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270731
 SUMMARY:ICGD 5 2027: Inclusive and Resilient Futures through Transformati
@@ -3671,7 +3581,7 @@ URL:https://www.upcebu.edu.ph/2026/09/23/up-cebu-css-uplb-cpaf-launch-icg
 END:VEVENT
 BEGIN:VEVENT
 UID:z1fmca@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270801
 SUMMARY:ICIDA 2027: Smart\, Resilient\, and Sustainable Infrastructure fo
@@ -3687,7 +3597,7 @@ URL:https://icida.knust.edu.gh/
 END:VEVENT
 BEGIN:VEVENT
 UID:1hlt13e@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270816
 DTEND;VALUE=DATE:20270821
 SUMMARY:ICED27: International Conference on Engineering Design
@@ -3702,7 +3612,7 @@ URL:https://iced.designsociety.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:6p8py1@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270905
 SUMMARY:Design History Society Conference 2027: Veiling/Unveiling
@@ -3716,7 +3626,7 @@ URL:https://www.designhistorysociety.org/news/view/announcing-the-design-
 END:VEVENT
 BEGIN:VEVENT
 UID:1jzeomt@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20271016
 SUMMARY:Copenhagen Architecture Biennial 2027
@@ -3729,7 +3639,7 @@ URL:https://www.cafx.dk/biennial/biennial-home
 END:VEVENT
 BEGIN:VEVENT
 UID:shixn5@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270913
 SUMMARY:Designers' Saturday Oslo 2027: Past Forward
@@ -3744,7 +3654,7 @@ URL:https://www.designerssaturday.no/en
 END:VEVENT
 BEGIN:VEVENT
 UID:p8ihej@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270919
 SUMMARY:ECLAS Conference 2027: Design the Beauty
@@ -3759,7 +3669,7 @@ URL:https://conference.eclas.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:1kvk3kq@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20271004
 SUMMARY:Atlanta Design Festival 2027
@@ -3773,7 +3683,7 @@ URL:https://atlantadesignfestival.net/
 END:VEVENT
 BEGIN:VEVENT
 UID:vf1k7r@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20271004
 SUMMARY:LA Design Week/end 2027
@@ -3786,7 +3696,7 @@ URL:https://www.ladesignweekend.com/register-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:2376z3@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271014
 SUMMARY:WUICACE 2027: Local Wisdom\, Global Resilience
@@ -3802,7 +3712,7 @@ URL:https://icep.warmadewa.ac.id/
 END:VEVENT
 BEGIN:VEVENT
 UID:t554dn@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271017
 SUMMARY:iJADE Conference 2027: Synergies
@@ -3819,7 +3729,7 @@ URL:https://www.nsead.org/courses-advice/events-conferences/27-ijade-syne
 END:VEVENT
 BEGIN:VEVENT
 UID:1vqhpo3@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271023
 SUMMARY:DesignThinkers Toronto 2027
@@ -3833,7 +3743,7 @@ URL:https://rgd.ca/articles/caserne-signs-on-as-design-partner-for-design
 END:VEVENT
 BEGIN:VEVENT
 UID:1cjfwtn@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271028
 SUMMARY:History by Design 2027: Architecture and Design Exhibitions
@@ -3847,7 +3757,7 @@ URL:https://www.helsinki.fi/en/conferences/history-design-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:12aec4m@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271113
 SUMMARY:Cumulus Rio 2027: The Shifting Patterns of Design Diversity
@@ -3860,7 +3770,7 @@ URL:https://cumulusassociation.org/events/cumulus-conferences/cumulus-rio
 END:VEVENT
 BEGIN:VEVENT
 UID:uovx4a@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271114
 SUMMARY:Constructionism 2027: Learning Across Cultures in a Changing Worl
@@ -3877,7 +3787,7 @@ URL:https://cyprusconferences.org/constructionism2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:2dhnlz@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20271114
 DTEND;VALUE=DATE:20271117
 SUMMARY:ICFF 2027: International Contemporary Furniture Fair
@@ -3889,7 +3799,7 @@ URL:https://icff.com/fair/dates/
 END:VEVENT
 BEGIN:VEVENT
 UID:79jyse@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20271115
 DTEND;VALUE=DATE:20271120
 SUMMARY:31st ICDE World Conference 2027: Reimagining Education for a Sust
@@ -3906,7 +3816,7 @@ URL:https://up.edu.ph/31st-icde-world-conference-calls-for-submissions/
 END:VEVENT
 BEGIN:VEVENT
 UID:10gut4@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20271122
 DTEND;VALUE=DATE:20271127
 SUMMARY:Sustainable Construction in Africa 2027
@@ -3922,7 +3832,7 @@ URL:https://sca27.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:jfnl2v@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271127
 SUMMARY:ICGrA 2027: 5th International Conference on Green Architecture
@@ -3938,7 +3848,7 @@ URL:https://icgra.buet.ac.bd/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:1sjdag1@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20280731
 DTEND;VALUE=DATE:20280805
 SUMMARY:World Urban Forum 14
@@ -3954,7 +3864,7 @@ URL:https://wuf.unhabitat.org/news/un-habitat-and-mexico-city-unveil-date
 END:VEVENT
 BEGIN:VEVENT
 UID:1uvsfz4@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270116
 SUMMARY:4th Conference on Caribbean Research Methodologies (CRM 2027)
@@ -3969,7 +3879,7 @@ URL:https://www.caribbeanmethodology.org/crm-conference-4
 END:VEVENT
 BEGIN:VEVENT
 UID:1foir3p@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270130
 SUMMARY:1st International Conference on Integrated Urban and Regional Pla
@@ -3984,7 +3894,7 @@ URL:https://iciurp.cuet.ac.bd/
 END:VEVENT
 BEGIN:VEVENT
 UID:f0y8b1@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Matter in Transit: Toward the Industrial Adoption of Bio-Based Ma
@@ -4001,7 +3911,7 @@ URL:https://revistas.udd.cl/index.php/BDI/en/announcement/view/180
 END:VEVENT
 BEGIN:VEVENT
 UID:1xcvg3u@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:ICGrA 2027: Full Paper and Poster Submission Deadline
@@ -4015,7 +3925,7 @@ URL:https://icgra.buet.ac.bd/2027/deadlines
 END:VEVENT
 BEGIN:VEVENT
 UID:ayw3uh@design-reservoir
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20271122
 SUMMARY:Bukhara Biennial 2027
