@@ -429,6 +429,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. M+ exhibition of He
 URL:https://www.herzogdemeuron.com/exhibitions/hdm-in-focus/
 END:VEVENT
 BEGIN:VEVENT
+UID:cjhyw@design-reservoir
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20270321
+SUMMARY:Janet Echelman: Radical Softness
+LOCATION:Reston\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Tephra Institute of
+  Contemporary Art retrospective presenting drawings\, textile experiment
+ s\, models and net sculptures across four decades of work. Connects craf
+ t\, computational modeling\, engineering and public art. Free gallery ad
+ mission.
+URL:https://www.tephraica.org/exhibitions/janet-echelman-radical-softness
+END:VEVENT
+BEGIN:VEVENT
 UID:ntjn7c@design-reservoir
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260918
@@ -1244,6 +1258,19 @@ DESCRIPTION:Announced dates\; confirm with organizer. Two-day internation
   studio visits and the SHARE Architecture Awards ceremony at the Royal A
  cademy of Arts\; ceremony admission is separate.
 URL:https://share-architects.com/events-2026/share-london-forum/
+END:VEVENT
+BEGIN:VEVENT
+UID:1jrhd8@design-reservoir
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:The Future Laboratory: Future Forecast 2027 Webinar
+LOCATION:Online\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Free online briefin
+ g on 50 anticipated consumer trends across 10 sectors\, 14:00 to 14:30 G
+ MT. Commercial foresight presentation\; full report access and methods n
+ ot independently assessed. Registration required.
+URL:https://www.thefuturelaboratory.com/webinar/future-forecast-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:1a73r1q@design-reservoir
