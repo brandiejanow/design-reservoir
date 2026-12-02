@@ -77,6 +77,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Museum of the Movin
 URL:https://movingimage.org/event/overexposed/
 END:VEVENT
 BEGIN:VEVENT
+UID:78gpb8@design-reservoir
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20280101
+SUMMARY:Graveurs sur nacre
+LOCATION:Nouméa\, New Caledonia
+DESCRIPTION:Announced dates\; confirm with organizer. Free exhibition at 
+ Maison Higginson on engraved mother-of-pearl objects made by prisoners i
+ n New Caledonia's colonial penal system. City and university collaborato
+ rs used historical attribution\, microscopy and experimental reconstruct
+ ion to study craft techniques. More than 300 objects are displayed.
+URL:https://www.noumea.nc/noumea-dynamique/actu-agenda/exposition-graveur
+ s-nacre-maison-higginson
+END:VEVENT
+BEGIN:VEVENT
 UID:1kcousa@design-reservoir
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260523
@@ -1540,6 +1555,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Submission deadline
 URL:https://eksig2027.thedrs.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:14xl574@design-reservoir
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Accessory Design Futures 2027: Proposal Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Estonian Academy of
+  Arts invites abstracts of up to 400 words for presentations\, panels\, 
+ practical demonstrations and workshops. English-language proposals are d
+ ue at 23:59 EET (UTC+2). The March symposium covers craft traditions\, m
+ aterial experimentation and teaching methods.
+URL:https://www.artun.ee/en/calendar/accessory-design-futures-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:suytpi@design-reservoir
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261215
@@ -1553,6 +1582,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Call for design-dri
  s and submissions according to organizer. Deadline hour not stated\; dat
  es subject to organizer updates.
 URL:https://materialnarratives.eu/CA2RE-Ghent/submission.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4we9l7@design-reservoir
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:CIEB 2027: Abstract Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. University of Puert
+ o Rico at Mayagüez invites proposals of up to 500 words in English or S
+ panish. Relevant tracks address public policy design\, circular and rege
+ nerative economies\, territorial development and cultural and ecological
+  transitions. At least one author must attend in person if selected.
+URL:https://www.uprm.edu/cieb2027/convocatoria/
 END:VEVENT
 BEGIN:VEVENT
 UID:dxnvzp@design-reservoir
@@ -1724,6 +1767,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Deadline for resear
 URL:https://colcavipanama.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:9oihxr@design-reservoir
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:EKSIG 2027: Workshop Proposal Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Separate call for w
+ orkshops for the Design Research Society EKSIG conference at Tongji Univ
+ ersity. Proposals address experiential knowledge\, AI\, craft\, making a
+ nd design methods. Use the organizer's submission instructions\; full re
+ search papers have a separate December 12 deadline.
+URL:https://eksig2027.thedrs.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:jxtz48@design-reservoir
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270104
@@ -1827,6 +1884,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of Conce
  ce at talks is free\; presenters pay. Selected contributions have been a
  nnounced. Exact room schedule and remote access remain unconfirmed.
 URL:https://artesplasticasyvisuales.udec.cl/cinia
+END:VEVENT
+BEGIN:VEVENT
+UID:1uvsfz4@design-reservoir
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270116
+SUMMARY:4th Conference on Caribbean Research Methodologies (CRM 2027)
+LOCATION:Mona\, Kingston\, Jamaica
+DESCRIPTION:Announced dates\; confirm with organizer. Hosted by the Unive
+ rsity of the West Indies at Mona. The program call covers oral history\,
+  archives\, Indigenous and Caribbean methodologies\, collective inquiry\
+ , film\, performance and exhibition-based presentations. Abstract submis
+ sions are closed\; the organizer states registration closes December 13\
+ , 2026. Fees and remote attendance were not established.
+URL:https://www.caribbeanmethodology.org/crm-conference-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ygbtmy@design-reservoir
@@ -2089,6 +2161,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Two-day online prof
 URL:https://www.museumnext.com/events/museums-health-wellbeing-summit/
 END:VEVENT
 BEGIN:VEVENT
+UID:1foir3p@design-reservoir
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270130
+SUMMARY:1st International Conference on Integrated Urban and Regional Pla
+ nning (ICIURP 2027)
+LOCATION:Chattogram / Online\, Bangladesh
+DESCRIPTION:Announced dates\; confirm with organizer. Chittagong Universi
+ ty of Engineering and Technology hosts a hybrid conference on sustainabl
+ e urban and regional planning\, climate resilience and inclusion\, with 
+ technical sessions and workshops. Detailed registration fees and submiss
+ ion deadlines were not visible in the retrieved pages.
+URL:https://iciurp.cuet.ac.bd/
+END:VEVENT
+BEGIN:VEVENT
 UID:1spxg76@design-reservoir
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270129
@@ -2114,6 +2201,23 @@ DESCRIPTION:Announced dates\; confirm with organizer. European Council of
  rns in landscape architecture. Submit through the organizer's Oxford Abs
  tracts link. The cutoff hour is not stated on the reviewed page.
 URL:https://conference.eclas.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:f0y8b1@design-reservoir
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Matter in Transit: Toward the Industrial Adoption of Bio-Based Ma
+ terials in Ibero-America (manuscript deadline)
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Special issue of Ba
+ se Diseño e Innovación at Universidad del Desarrollo\, Chile. Invites 
+ original studies and reviews on material testing\, production scale-up\,
+  technology transfer and regional supply chains. Manuscripts up to 5\,00
+ 0 words in Spanish or English through OJS. The journal charges no author
+  or reader fees. Publication is planned for July 2027\, subject to edito
+ rial review.
+URL:https://revistas.udd.cl/index.php/BDI/en/announcement/view/180
 END:VEVENT
 BEGIN:VEVENT
 UID:ytt1wl@design-reservoir
@@ -2414,6 +2518,21 @@ URL:https://www.teachthefuture.org/event-details/world-futures-day-young-
  voices-2027?lang=pt
 END:VEVENT
 BEGIN:VEVENT
+UID:1e6hq71@design-reservoir
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:Accessory Design Futures 2027
+LOCATION:Tallinn\, Estonia
+DESCRIPTION:Announced dates\; confirm with organizer. International sympo
+ sium at Estonian Academy of Arts\, Põhja pst 7. Main sessions March 5-6
+  examine material knowledge\, accessory design pedagogy\, craft and emer
+ ging technologies\; March 4 opening and March 7 roundtables and cultural
+  program. On-site in English. Free attendance with advance registration 
+ and limited capacity\; optional activities may cost extra.
+URL:https://www.artun.ee/en/calendar/accessory-design-futures-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:h6q7ms@design-reservoir
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270304
@@ -2522,6 +2641,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Ticketed horticultu
  ticket categories differ. A public exhibition and fundraiser\, not a sch
  olarly conference\; no livestream confirmed.
 URL:https://phsonline.org/the-flower-show/
+END:VEVENT
+BEGIN:VEVENT
+UID:1al8yek@design-reservoir
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:EKSIG 2027: PhD Consortium Application Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Doctoral researcher
+ s may submit a short research statement for the June 8 PhD consortium at
+  Tongji University. The mentoring format addresses embodied knowledge\, 
+ research through design and human-machine collaboration. This applicatio
+ n does not require a full proceedings paper.
+URL:https://eksig2027.thedrs.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:oahih3@design-reservoir
@@ -2995,6 +3128,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of Idaho
  cow campus\; detailed times\, rooms and admission conditions remain pend
  ing. Visitor registration opens in January.
 URL:https://www.uidaho.edu/engineering/news-events/engineering-expo
+END:VEVENT
+BEGIN:VEVENT
+UID:1xcvg3u@design-reservoir
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:ICGrA 2027: Full Paper and Poster Submission Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. The BUET and MIST c
+ onference invites full papers and posters on circular construction\, ene
+ rgy performance and sustainable buildings. Submit through the organizer-
+ linked Microsoft CMT portal. The conference is November 25-26 in Dhaka. 
+ Publication consideration does not guarantee journal acceptance.
+URL:https://icgra.buet.ac.bd/2027/deadlines
 END:VEVENT
 BEGIN:VEVENT
 UID:7uoiyc@design-reservoir
@@ -3625,6 +3772,21 @@ URL:https://www.designhistorysociety.org/news/view/announcing-the-design-
  history-society-conference-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:ayw3uh@design-reservoir
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20271122
+SUMMARY:Bukhara Biennial 2027
+LOCATION:Bukhara\, Uzbekistan
+DESCRIPTION:Announced dates\; confirm with organizer. Second edition of t
+ he Uzbekistan Art and Culture Development Foundation biennial\, curated 
+ by Kulapat Yantrasast. Contemporary commissions are planned in historic 
+ buildings and public settings\, connecting art\, craft and the reuse of 
+ architectural heritage. Detailed admission and program information shoul
+ d be confirmed with the organizer.
+URL:https://bukharabiennial.uz/en
+END:VEVENT
+BEGIN:VEVENT
 UID:1jzeomt@design-reservoir
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270909
@@ -3815,6 +3977,22 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of the P
 URL:https://up.edu.ph/31st-icde-world-conference-calls-for-submissions/
 END:VEVENT
 BEGIN:VEVENT
+UID:1rqaf17@design-reservoir
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:Congreso Internacional de Economías para el Bienestar (CIEB 2027
+ )
+LOCATION:Mayagüez\, Puerto Rico
+DESCRIPTION:Announced dates\; confirm with organizer. University of Puert
+ o Rico at Mayagüez hosts an in-person interdisciplinary congress on wel
+ lbeing economies\, ecological limits\, policy design\, territorial devel
+ opment and cultural transitions. Academic sessions November 15-18 preced
+ e a November 19 field visit. Spanish or English presentations\; detailed
+  program and fees remain pending.
+URL:https://www.uprm.edu/cieb2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:10gut4@design-reservoir
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20271122
@@ -3861,81 +4039,5 @@ DESCRIPTION:Announced dates\; confirm with organizer. UN-Habitat and Mexi
  ing.
 URL:https://wuf.unhabitat.org/news/un-habitat-and-mexico-city-unveil-date
  s-world-urban-forum-14
-END:VEVENT
-BEGIN:VEVENT
-UID:1uvsfz4@design-reservoir
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270116
-SUMMARY:4th Conference on Caribbean Research Methodologies (CRM 2027)
-LOCATION:Mona\, Kingston\, Jamaica
-DESCRIPTION:Announced dates\; confirm with organizer. Hosted by the Unive
- rsity of the West Indies at Mona. The program call covers oral history\,
-  archives\, Indigenous and Caribbean methodologies\, collective inquiry\
- , film\, performance and exhibition-based presentations. Abstract submis
- sions are closed\; the organizer states registration closes December 13\
- , 2026. Fees and remote attendance were not established.
-URL:https://www.caribbeanmethodology.org/crm-conference-4
-END:VEVENT
-BEGIN:VEVENT
-UID:1foir3p@design-reservoir
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270130
-SUMMARY:1st International Conference on Integrated Urban and Regional Pla
- nning (ICIURP 2027)
-LOCATION:Chattogram / Online\, Bangladesh
-DESCRIPTION:Announced dates\; confirm with organizer. Chittagong Universi
- ty of Engineering and Technology hosts a hybrid conference on sustainabl
- e urban and regional planning\, climate resilience and inclusion\, with 
- technical sessions and workshops. Detailed registration fees and submiss
- ion deadlines were not visible in the retrieved pages.
-URL:https://iciurp.cuet.ac.bd/
-END:VEVENT
-BEGIN:VEVENT
-UID:f0y8b1@design-reservoir
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:Matter in Transit: Toward the Industrial Adoption of Bio-Based Ma
- terials in Ibero-America (manuscript deadline)
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. Special issue of Ba
- se Diseño e Innovación at Universidad del Desarrollo\, Chile. Invites 
- original studies and reviews on material testing\, production scale-up\,
-  technology transfer and regional supply chains. Manuscripts up to 5\,00
- 0 words in Spanish or English through OJS. The journal charges no author
-  or reader fees. Publication is planned for July 2027\, subject to edito
- rial review.
-URL:https://revistas.udd.cl/index.php/BDI/en/announcement/view/180
-END:VEVENT
-BEGIN:VEVENT
-UID:1xcvg3u@design-reservoir
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
-SUMMARY:ICGrA 2027: Full Paper and Poster Submission Deadline
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. The BUET and MIST c
- onference invites full papers and posters on circular construction\, ene
- rgy performance and sustainable buildings. Submit through the organizer-
- linked Microsoft CMT portal. The conference is November 25-26 in Dhaka. 
- Publication consideration does not guarantee journal acceptance.
-URL:https://icgra.buet.ac.bd/2027/deadlines
-END:VEVENT
-BEGIN:VEVENT
-UID:ayw3uh@design-reservoir
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20270903
-DTEND;VALUE=DATE:20271122
-SUMMARY:Bukhara Biennial 2027
-LOCATION:Bukhara\, Uzbekistan
-DESCRIPTION:Announced dates\; confirm with organizer. Second edition of t
- he Uzbekistan Art and Culture Development Foundation biennial\, curated 
- by Kulapat Yantrasast. Contemporary commissions are planned in historic 
- buildings and public settings\, connecting art\, craft and the reuse of 
- architectural heritage. Detailed admission and program information shoul
- d be confirmed with the organizer.
-URL:https://bukharabiennial.uz/en
 END:VEVENT
 END:VCALENDAR
