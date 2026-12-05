@@ -1,10 +1,10 @@
 {
-  "records": 693,
-  "resources": 610,
+  "records": 694,
+  "resources": 611,
   "weeks": 83,
   "groups": 266,
   "events": 263,
-  "sitemapUrls": 1489,
+  "sitemapUrls": 1490,
   "paths": [
     {
       "name": "21_21 DESIGN SIGHT",
@@ -2430,6 +2430,11 @@
       "name": "Oslo Design Fair",
       "url": "https://oslodesignfair.no/",
       "path": "browse/resources/oslo-design-fair-qovycv/"
+    },
+    {
+      "name": "Out of Architecture",
+      "url": "https://www.outofarchitecture.com/",
+      "path": "browse/resources/out-of-architecture-gzyzwf/"
     },
     {
       "name": "Overleaf",
