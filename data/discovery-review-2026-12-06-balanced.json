@@ -1,0 +1,1398 @@
+{
+  "review_date": "2026-12-06",
+  "review_timezone": "America/Chicago",
+  "repository": "brandiejanow/design-reservoir",
+  "baseline_commit": "3e2c400e981be66f94831ae59f5286a8f0d14571",
+  "scope": "Immediate balanced discovery review requested by curator: renew US and European monitoring while continuing worldwide and missing-country research; data-only changes.",
+  "policy": "AGENTS.md and public resource submissions policy followed. Official organizer, university, museum, association and publisher evidence preferred. Saudi dated-listing restriction retained; no Saudi additions. No commercial studios, aggregators or unsupported social announcements imported.",
+  "coverage": {
+    "before": {
+      "active": 267,
+      "archive": 253,
+      "design_weeks": 83,
+      "resources": 611,
+      "country_labels_excluding_online": 146,
+      "active_countries_excluding_online": 78,
+      "active_regions": {
+        "North America": 95,
+        "Europe": 65,
+        "Oceania": 9,
+        "Asia": 27,
+        "Online": 47,
+        "Middle East": 4,
+        "Africa": 13,
+        "South America": 7
+      },
+      "country_counts": {
+        "active": {
+          "United States": 80,
+          "United Kingdom": 10,
+          "New Caledonia": 1,
+          "Sweden": 4,
+          "Germany": 9,
+          "Fiji": 1,
+          "Costa Rica": 3,
+          "South Korea": 1,
+          "Hong Kong SAR China": 1,
+          "Italy": 8,
+          "Armenia": 1,
+          "Online": 47,
+          "Luxembourg": 1,
+          "Uzbekistan": 2,
+          "Qatar": 1,
+          "Singapore": 2,
+          "Japan": 2,
+          "Senegal": 3,
+          "Namibia": 1,
+          "Malaysia": 2,
+          "Serbia": 1,
+          "Australia": 5,
+          "India": 4,
+          "China": 3,
+          "Morocco": 1,
+          "Nigeria": 2,
+          "Rwanda": 1,
+          "Netherlands": 1,
+          "Pakistan": 2,
+          "Chile": 1,
+          "Jamaica": 1,
+          "Canada": 5,
+          "Finland": 3,
+          "Portugal": 2,
+          "Bangladesh": 2,
+          "France": 2,
+          "Samoa": 1,
+          "South Africa": 1,
+          "Thailand": 1,
+          "Brazil": 2,
+          "Nepal": 1,
+          "New Zealand": 1,
+          "Estonia": 2,
+          "Antigua and Barbuda": 1,
+          "Tunisia": 1,
+          "Colombia": 1,
+          "Latvia": 2,
+          "Denmark": 3,
+          "Bhutan": 1,
+          "Jordan": 1,
+          "Belgium": 1,
+          "Türkiye": 2,
+          "North Macedonia": 1,
+          "Grenada": 1,
+          "Ukraine": 1,
+          "Panama": 1,
+          "Slovenia": 1,
+          "United Arab Emirates": 1,
+          "Georgia": 1,
+          "Spain": 2,
+          "Romania": 1,
+          "Albania": 1,
+          "Lebanon": 1,
+          "Curaçao": 1,
+          "Peru": 1,
+          "Argentina": 1,
+          "Greece": 1,
+          "Botswana": 1,
+          "Philippines": 2,
+          "Ghana": 1,
+          "Uruguay": 1,
+          "Norway": 1,
+          "Hungary": 1,
+          "Indonesia": 1,
+          "Ireland": 1,
+          "Cyprus": 1,
+          "Puerto Rico": 1,
+          "Tanzania": 1,
+          "Mexico": 1
+        },
+        "archive": {
+          "Australia": 3,
+          "United States": 49,
+          "Online": 29,
+          "Greece": 1,
+          "Nepal": 2,
+          "United Kingdom": 8,
+          "Canada": 6,
+          "Germany": 12,
+          "Japan": 2,
+          "Ecuador": 1,
+          "France": 2,
+          "Mongolia": 1,
+          "Jamaica": 1,
+          "Rwanda": 1,
+          "Spain": 6,
+          "Egypt": 2,
+          "Sri Lanka": 2,
+          "Thailand": 3,
+          "Switzerland": 4,
+          "Finland": 2,
+          "New Zealand": 2,
+          "Slovenia": 1,
+          "Taiwan": 1,
+          "Uruguay": 1,
+          "Bosnia and Herzegovina": 1,
+          "Italy": 7,
+          "India": 2,
+          "Singapore": 2,
+          "United Arab Emirates": 2,
+          "Ethiopia": 1,
+          "Malaysia": 1,
+          "Bulgaria": 2,
+          "Ghana": 1,
+          "Costa Rica": 1,
+          "Ireland": 1,
+          "Mauritius": 1,
+          "Uganda": 1,
+          "Cambodia": 2,
+          "Indonesia": 1,
+          "Poland": 2,
+          "Malta": 2,
+          "Portugal": 2,
+          "Belgium": 2,
+          "Namibia": 1,
+          "Morocco": 1,
+          "Honduras": 1,
+          "Uzbekistan": 1,
+          "Hong Kong SAR China": 1,
+          "Palau": 1,
+          "Bolivia": 1,
+          "Nigeria": 1,
+          "South Africa": 3,
+          "Netherlands": 2,
+          "Latvia": 1,
+          "Georgia": 1,
+          "Tonga": 1,
+          "South Korea": 1,
+          "Republic of Moldova": 1,
+          "Mexico": 2,
+          "Czech Republic": 1,
+          "El Salvador": 1,
+          "China": 1,
+          "Estonia": 1,
+          "Austria": 1,
+          "Croatia": 1,
+          "Republic of the Congo": 1,
+          "Kyrgyzstan": 1,
+          "Guatemala": 1,
+          "Paraguay": 1,
+          "Solomon Islands": 1,
+          "Bahamas": 1,
+          "Romania": 1,
+          "Denmark": 1,
+          "Venezuela": 1,
+          "Vietnam": 1,
+          "Lithuania": 1,
+          "Azerbaijan": 1,
+          "Iceland": 1,
+          "Ukraine": 1,
+          "Trinidad and Tobago": 1,
+          "Colombia": 1,
+          "Malawi": 1,
+          "Kenya": 1,
+          "Samoa": 1,
+          "Comoros": 1,
+          "Burundi": 1,
+          "Kazakhstan": 1,
+          "Lebanon": 1,
+          "Cameroon": 1,
+          "Togo": 1,
+          "Belize": 1,
+          "Turkmenistan": 1,
+          "Guyana": 1,
+          "Barbados": 1,
+          "Tajikistan": 1,
+          "French Polynesia": 1,
+          "Nicaragua": 1,
+          "Djibouti": 1,
+          "Eswatini": 1,
+          "Chad": 1,
+          "Kiribati": 1,
+          "Eritrea": 1,
+          "Tuvalu": 1,
+          "Seychelles": 1,
+          "Zambia": 1,
+          "Suriname": 1,
+          "Angola": 1,
+          "Benin": 1,
+          "Timor-Leste": 1,
+          "Papua New Guinea": 1,
+          "Gabon": 1,
+          "Zimbabwe": 1,
+          "Lesotho": 1,
+          "Mozambique": 1,
+          "Madagascar": 1,
+          "Vanuatu": 1
+        },
+        "design_weeks": {
+          "Denmark": 1,
+          "United States": 12,
+          "Finland": 2,
+          "Thailand": 3,
+          "Spain": 3,
+          "China": 5,
+          "Germany": 2,
+          "United Kingdom": 2,
+          "Colombia": 1,
+          "Romania": 1,
+          "Hong Kong SAR China": 1,
+          "Egypt": 1,
+          "Venezuela": 1,
+          "Czech Republic": 2,
+          "Qatar": 1,
+          "Belgium": 1,
+          "India": 1,
+          "Nigeria": 1,
+          "Mexico": 3,
+          "Brazil": 2,
+          "Chile": 1,
+          "South Africa": 2,
+          "Japan": 2,
+          "Norway": 1,
+          "Iceland": 1,
+          "Canada": 2,
+          "United Arab Emirates": 1,
+          "Netherlands": 1,
+          "Poland": 2,
+          "Italy": 4,
+          "Malaysia": 1,
+          "Ireland": 1,
+          "Peru": 1,
+          "Portugal": 1,
+          "Australia": 1,
+          "Kenya": 1,
+          "New Zealand": 1,
+          "France": 1,
+          "South Korea": 1,
+          "Singapore": 1,
+          "Sweden": 1,
+          "Taiwan": 1,
+          "Estonia": 1,
+          "Ukraine": 1,
+          "Austria": 1,
+          "Vietnam": 1,
+          "Croatia": 1,
+          "Switzerland": 1,
+          "Lithuania": 1,
+          "Uzbekistan": 1
+        }
+      }
+    },
+    "after": {
+      "active": 305,
+      "archive": 254,
+      "design_weeks": 83,
+      "resources": 612,
+      "directory_records": 695,
+      "country_labels_excluding_online": 147,
+      "active_countries_excluding_online": 82,
+      "active_regions": {
+        "North America": 105,
+        "Europe": 76,
+        "Oceania": 9,
+        "Asia": 29,
+        "Online": 61,
+        "Middle East": 4,
+        "Africa": 13,
+        "South America": 8
+      },
+      "country_counts": {
+        "active": {
+          "United States": 88,
+          "United Kingdom": 10,
+          "New Caledonia": 1,
+          "Sweden": 4,
+          "Germany": 11,
+          "Fiji": 1,
+          "Costa Rica": 3,
+          "South Korea": 1,
+          "Hong Kong SAR China": 1,
+          "Italy": 9,
+          "Armenia": 1,
+          "Online": 61,
+          "Luxembourg": 1,
+          "Uzbekistan": 2,
+          "Qatar": 1,
+          "Singapore": 2,
+          "Japan": 4,
+          "Senegal": 3,
+          "Namibia": 1,
+          "Spain": 4,
+          "Malaysia": 2,
+          "Serbia": 1,
+          "Australia": 5,
+          "India": 4,
+          "China": 3,
+          "Morocco": 1,
+          "Nigeria": 2,
+          "Rwanda": 1,
+          "Netherlands": 2,
+          "Liechtenstein": 1,
+          "Pakistan": 2,
+          "Chile": 1,
+          "Jamaica": 1,
+          "Canada": 7,
+          "Finland": 3,
+          "Portugal": 2,
+          "Bangladesh": 2,
+          "France": 2,
+          "Samoa": 1,
+          "South Africa": 1,
+          "Thailand": 1,
+          "Brazil": 3,
+          "Nepal": 1,
+          "New Zealand": 1,
+          "Estonia": 2,
+          "Antigua and Barbuda": 1,
+          "Tunisia": 1,
+          "Colombia": 1,
+          "Latvia": 2,
+          "Denmark": 4,
+          "Bhutan": 1,
+          "Jordan": 1,
+          "Belgium": 1,
+          "Türkiye": 2,
+          "Iceland": 1,
+          "North Macedonia": 1,
+          "Grenada": 1,
+          "Ukraine": 1,
+          "Panama": 1,
+          "Slovenia": 1,
+          "United Arab Emirates": 1,
+          "Georgia": 1,
+          "Romania": 1,
+          "Albania": 1,
+          "Switzerland": 1,
+          "Lebanon": 1,
+          "Curaçao": 1,
+          "Poland": 1,
+          "Peru": 1,
+          "Argentina": 1,
+          "Greece": 1,
+          "Botswana": 1,
+          "Philippines": 2,
+          "Ghana": 1,
+          "Uruguay": 1,
+          "Norway": 1,
+          "Hungary": 1,
+          "Indonesia": 1,
+          "Ireland": 1,
+          "Cyprus": 1,
+          "Puerto Rico": 1,
+          "Tanzania": 1,
+          "Mexico": 1
+        },
+        "archive": {
+          "Australia": 3,
+          "Online": 29,
+          "United States": 49,
+          "Canada": 6,
+          "Japan": 2,
+          "United Kingdom": 8,
+          "Greece": 1,
+          "Germany": 12,
+          "Nepal": 2,
+          "France": 2,
+          "Ecuador": 1,
+          "Jamaica": 1,
+          "Sri Lanka": 2,
+          "Thailand": 3,
+          "Slovenia": 1,
+          "Uruguay": 1,
+          "Finland": 2,
+          "New Zealand": 2,
+          "Spain": 6,
+          "Rwanda": 1,
+          "Taiwan": 1,
+          "Egypt": 2,
+          "India": 2,
+          "Switzerland": 4,
+          "United Arab Emirates": 2,
+          "Costa Rica": 1,
+          "Malaysia": 1,
+          "Bulgaria": 2,
+          "Ghana": 1,
+          "Mauritius": 1,
+          "Cambodia": 2,
+          "Mongolia": 1,
+          "Uganda": 1,
+          "Ethiopia": 1,
+          "Poland": 2,
+          "Ireland": 1,
+          "Portugal": 2,
+          "Morocco": 1,
+          "Indonesia": 1,
+          "Honduras": 1,
+          "Malta": 2,
+          "Italy": 8,
+          "Hong Kong SAR China": 1,
+          "Belgium": 2,
+          "Bolivia": 1,
+          "Palau": 1,
+          "Uzbekistan": 1,
+          "Netherlands": 2,
+          "Namibia": 1,
+          "South Africa": 3,
+          "Nigeria": 1,
+          "Tonga": 1,
+          "South Korea": 1,
+          "Republic of Moldova": 1,
+          "Bosnia and Herzegovina": 1,
+          "Georgia": 1,
+          "Czech Republic": 1,
+          "El Salvador": 1,
+          "Mexico": 2,
+          "Estonia": 1,
+          "Austria": 1,
+          "China": 1,
+          "Singapore": 2,
+          "Republic of the Congo": 1,
+          "Croatia": 1,
+          "Kyrgyzstan": 1,
+          "Guatemala": 1,
+          "Latvia": 1,
+          "Solomon Islands": 1,
+          "Paraguay": 1,
+          "Denmark": 1,
+          "Vietnam": 1,
+          "Venezuela": 1,
+          "Lithuania": 1,
+          "Romania": 1,
+          "Azerbaijan": 1,
+          "Iceland": 1,
+          "Trinidad and Tobago": 1,
+          "Ukraine": 1,
+          "Colombia": 1,
+          "Malawi": 1,
+          "Kenya": 1,
+          "Samoa": 1,
+          "Comoros": 1,
+          "Bahamas": 1,
+          "Burundi": 1,
+          "Kazakhstan": 1,
+          "Lebanon": 1,
+          "Cameroon": 1,
+          "Togo": 1,
+          "Belize": 1,
+          "Turkmenistan": 1,
+          "Guyana": 1,
+          "Barbados": 1,
+          "Tajikistan": 1,
+          "French Polynesia": 1,
+          "Nicaragua": 1,
+          "Djibouti": 1,
+          "Eswatini": 1,
+          "Chad": 1,
+          "Kiribati": 1,
+          "Eritrea": 1,
+          "Seychelles": 1,
+          "Tuvalu": 1,
+          "Zambia": 1,
+          "Suriname": 1,
+          "Angola": 1,
+          "Benin": 1,
+          "Timor-Leste": 1,
+          "Papua New Guinea": 1,
+          "Gabon": 1,
+          "Zimbabwe": 1,
+          "Lesotho": 1,
+          "Mozambique": 1,
+          "Madagascar": 1,
+          "Vanuatu": 1
+        },
+        "design_weeks": {
+          "Denmark": 1,
+          "United States": 12,
+          "Finland": 2,
+          "Thailand": 3,
+          "Spain": 3,
+          "China": 5,
+          "Germany": 2,
+          "United Kingdom": 2,
+          "Colombia": 1,
+          "Romania": 1,
+          "Hong Kong SAR China": 1,
+          "Egypt": 1,
+          "Venezuela": 1,
+          "Czech Republic": 2,
+          "Qatar": 1,
+          "Belgium": 1,
+          "India": 1,
+          "Nigeria": 1,
+          "Mexico": 3,
+          "Brazil": 2,
+          "Chile": 1,
+          "South Africa": 2,
+          "Japan": 2,
+          "Norway": 1,
+          "Iceland": 1,
+          "Canada": 2,
+          "United Arab Emirates": 1,
+          "Netherlands": 1,
+          "Poland": 2,
+          "Italy": 4,
+          "Malaysia": 1,
+          "Ireland": 1,
+          "Peru": 1,
+          "Portugal": 1,
+          "Australia": 1,
+          "Kenya": 1,
+          "New Zealand": 1,
+          "France": 1,
+          "South Korea": 1,
+          "Singapore": 1,
+          "Sweden": 1,
+          "Taiwan": 1,
+          "Estonia": 1,
+          "Ukraine": 1,
+          "Austria": 1,
+          "Vietnam": 1,
+          "Croatia": 1,
+          "Switzerland": 1,
+          "Lithuania": 1,
+          "Uzbekistan": 1
+        }
+      }
+    },
+    "new_country_labels": [
+      "Liechtenstein"
+    ],
+    "interpretation": "Coverage counts describe this index, not regional activity or research quality. No country quotas or placeholder records were used. Large US and European totals include ongoing exhibitions, so fresh discovery was checked separately.",
+    "source_coverage": {
+      "United_States": {
+        "primary_programs_reviewed": [
+          "Cooper Hewitt/Smithsonian, NY",
+          "MANY, NY",
+          "EDRA/FIU, FL",
+          "NCECA, MD",
+          "IEEE ISEC/JHU, MD",
+          "DESRIST, IL",
+          "University of Washington, WA",
+          "IDEC, DC/VA",
+          "Clemson, SC",
+          "Penn State/Penn/CMU, PA",
+          "NC State, NC",
+          "Iowa State, IA",
+          "Houston Foresight, TX",
+          "IFTF, CA",
+          "ASU, AZ",
+          "LSU, LA"
+        ],
+        "additional_targeted_searches": [
+          "University of Minnesota, MN",
+          "ArtCenter, CA"
+        ],
+        "limits": "A substantive rotating state and disciplinary pass, not a fresh all-50-state audit. Some sources exposed only older or already indexed entries; absence of qualifying additions is not absence of local activity."
+      },
+      "Europe": "Official sources in the United Kingdom, Netherlands, Iceland, Denmark, Germany, Belgium, Poland, Switzerland, Spain, Italy and Liechtenstein; additional official calendars screened in France and Austria. German, Catalan, Italian, Polish and French materials were examined.",
+      "other_regions": {
+        "Canada": "CAAD Futures original site and university-hosted Canadian Design Workshop opened; newly discovered forthcoming events, not claimed newly announced today.",
+        "Japan": "AAG organizer and ACSF official program opened, with university host roles and venue/date details.",
+        "Latin_America": "Spanish/Portuguese search: Brazil CLADE organizer, UDESC A Luz em Cena journal, CIB research conference; Ecuador official Universidad Andina call surfaced but broad economics scope excluded; existing Palermo/UAEMex checked for overlap.",
+        "Africa": "Design Society Dakar 2027 call and KNUST ICIDA2027 primary site found, already indexed. Focused searches of DEFSA, University of Nairobi, KNUST. KNUST Design Ghana 2025 retrospective confirms delivered activity but exact event dates not located. No claim that absent results mean absent activity.",
+        "Middle_East": "Oman identified as missing from combined countries; searched official IDF Oman and Arabic Sultan Qaboos University records. IDF commercial event lacks verified substantive agenda; SQU result a job ad, not event. No country placeholder.",
+        "Australia": "Research Through Design Roams official call is already indexed. RMIT 'Designing Place in a Changing World' Humanitix lead found, but university corroboration not completed; held."
+      }
+    },
+    "gaps": "This was a rotating institutional review, not a census of all countries or all 50 US states. Official sources were also screened in underrepresented African, Middle Eastern, Latin American and Oceanian settings. Unresolved dates, inaccessible source pages and predominantly commercial programs were held or excluded. No indexed addition does not imply no local activity."
+  },
+  "changes": {
+    "active_added": 38,
+    "programs_and_exhibitions_added": 24,
+    "distinct_submission_deadlines_added": 14,
+    "active_updated": 4,
+    "active_removed_or_transferred": 0,
+    "historical_added": 1,
+    "resource_added": 1,
+    "existing_parents_refreshed": 2,
+    "issue_submissions_accepted": 0,
+    "issues_held_open": [
+      5,
+      6
+    ]
+  },
+  "active_additions": [
+    {
+      "name": "Director’s Talks: Maria Nicanor in Conversation with Laura Kurgan, 2026 National Design Award Winner, Digital Design",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "country": "United States",
+      "category": "Digital / UX / Product",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://www.cooperhewitt.org/event/directors-talks-maria-nicanor-in-conversation-with-laura-kurgan-2026-national-design-award-winner-digital-design-12-17-2026/",
+        "https://www.cooperhewitt.org/adult-programs/"
+      ]
+    },
+    {
+      "name": "EDRA58: CONFLUENCE: Where People, Place, and Innovation Meet",
+      "start_date": "2027-06-02",
+      "end_date": "2027-06-05",
+      "country": "United States",
+      "category": "Social, Systems & Strategic",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://www.edra.org/edra58",
+        "https://assets-002.noviams.com/novi-file-uploads/edra/EDRA58/EDRA58_CFP.pdf"
+      ]
+    },
+    {
+      "name": "EDRA58: Proposal Submission Deadline",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "country": "Online",
+      "category": "Social, Systems & Strategic",
+      "verified": "2026-12-06",
+      "status": "Announced submission deadline; see record for portal or eligibility caveats",
+      "sources": [
+        "https://www.edra.org/edra58",
+        "https://assets-002.noviams.com/novi-file-uploads/edra/EDRA58/EDRA58_CFP.pdf"
+      ]
+    },
+    {
+      "name": "NCECA 2027: Charm",
+      "start_date": "2027-03-10",
+      "end_date": "2027-03-13",
+      "country": "United States",
+      "category": "Fashion, Textile & Craft",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://nceca.net/2027-registration-pricing"
+      ]
+    },
+    {
+      "name": "DESRIST 2027: Pathways for Design Research in the Age of AI",
+      "start_date": "2027-06-15",
+      "end_date": "2027-06-17",
+      "country": "United States",
+      "category": "Digital / UX / Product",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://desrist2027.com/",
+        "https://desrist2027.com/conference-venue/",
+        "https://desrist2027.com/keydates/",
+        "https://desrist2027.com/submissions/",
+        "https://desrist2027.com/registration/"
+      ]
+    },
+    {
+      "name": "DESRIST 2027: Full and Research-in-Progress Paper Deadline",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "country": "Online",
+      "category": "Digital / UX / Product",
+      "verified": "2026-12-06",
+      "status": "Announced submission deadline; see record for portal or eligibility caveats",
+      "sources": [
+        "https://desrist2027.com/keydates/",
+        "https://desrist2027.com/submissions/"
+      ]
+    },
+    {
+      "name": "IEEE Integrated STEM Education Conference 2027",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-13",
+      "country": "United States",
+      "category": "STEAM",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://ewh.ieee.org/conf/stem/",
+        "https://ewh.ieee.org/conf/stem/author.html",
+        "https://ewh.ieee.org/conf/stem/register.html"
+      ]
+    },
+    {
+      "name": "IEEE ISEC 2027: Full and Work-in-Progress Paper Deadline",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "country": "Online",
+      "category": "STEAM",
+      "verified": "2026-12-06",
+      "status": "Announced submission deadline; see record for portal or eligibility caveats",
+      "sources": [
+        "https://ewh.ieee.org/conf/stem/author.html",
+        "https://ewh.ieee.org/conf/stem/register.html"
+      ]
+    },
+    {
+      "name": "Comics As Journalism with Joe Sacco",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "country": "United States",
+      "category": "Graphic & Communication Design",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://www.washington.edu/lectures/events/the-office-of-public-lectures-presents-comics-as-journalism-with-joe-sacco/",
+        "https://www.washington.edu/lectures/"
+      ]
+    },
+    {
+      "name": "Museums Make New York: The State of Culture",
+      "start_date": "2027-03-24",
+      "end_date": "2027-03-26",
+      "country": "United States",
+      "category": "Exhibition / Museum / Cultural Design",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://manyonline.org/annualconference"
+      ]
+    },
+    {
+      "name": "MANY 2027: Session Proposal Deadline",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-14",
+      "country": "Online",
+      "category": "Exhibition / Museum / Cultural Design",
+      "verified": "2026-12-06",
+      "status": "Announced submission deadline; see record for portal or eligibility caveats",
+      "sources": [
+        "https://manyonline.org/annualconference"
+      ]
+    },
+    {
+      "name": "Art digital i intel·ligència artificial: crear, decidir i imaginar el futur",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "country": "Spain",
+      "category": "Digital / UX / Product",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://www.dissenyhub.barcelona/en/node/7776"
+      ]
+    },
+    {
+      "name": "Drawing Narratives Symposium: Abstract and Drawings Deadline",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "country": "Online",
+      "category": "Architecture & Built Environment",
+      "verified": "2026-12-06",
+      "status": "Announced submission deadline; see record for portal or eligibility caveats",
+      "sources": [
+        "https://www.uhasselt.be/nl/faculteiten/facark/nieuws/call-for-abstracts-drawings-drawing-narratives-symposium"
+      ]
+    },
+    {
+      "name": "Design History Society Conference 2027: Proposal Deadline",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "country": "Online",
+      "category": "Research, History & Education",
+      "verified": "2026-12-06",
+      "status": "Announced submission deadline; see record for portal or eligibility caveats",
+      "sources": [
+        "https://www.arts.ac.uk/colleges/chelsea-college-of-arts/research-at-chelsea/veiling-unveiling-design-conference"
+      ]
+    },
+    {
+      "name": "IASDR 2027",
+      "start_date": "2027-10-25",
+      "end_date": "2027-10-29",
+      "country": "Netherlands",
+      "category": "Research, History & Education",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://iasdr.net/"
+      ]
+    },
+    {
+      "name": "DesignMarch 2027: INSIGHT",
+      "start_date": "2027-04-07",
+      "end_date": "2027-04-11",
+      "country": "Iceland",
+      "category": "Design Festival",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://www.honnunarmidstod.is/en/ha-frettir/registration-deadline-extended-for-designmarch-202"
+      ]
+    },
+    {
+      "name": "Sleep: A Parallel Universe",
+      "start_date": "2027-03-20",
+      "end_date": "2027-09-05",
+      "country": "Germany",
+      "category": "STEAM",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://www.design-museum.de/en/exhibitions/preview.html",
+        "https://www.design-museum.de/en/information/your-visit.html"
+      ]
+    },
+    {
+      "name": "ANYBODY HOME: Dreams and Dilemmas of the Home in a Changing Climate",
+      "start_date": "2027-04-09",
+      "end_date": "2027-09-12",
+      "country": "Denmark",
+      "category": "Ecological, Bio & Regenerative",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://designmuseum.dk/en/exhibition/anybody-home/",
+        "https://designmuseum.dk/en/besog-os/opening-hours-admission-2/"
+      ]
+    },
+    {
+      "name": "Urban Plantscapes: Cities, Working Landscape, and Botanical Life",
+      "start_date": "2027-06-30",
+      "end_date": "2027-07-02",
+      "country": "Poland",
+      "category": "Ecological, Bio & Regenerative",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://www.ur.edu.pl/pl/konferencje/urban-plantscapes-cities-working-landscape-and-botanical-life/call-for-papers"
+      ]
+    },
+    {
+      "name": "Urban Plantscapes 2027: Abstract Deadline",
+      "start_date": "2027-04-01",
+      "end_date": "2027-04-01",
+      "country": "Online",
+      "category": "Ecological, Bio & Regenerative",
+      "verified": "2026-12-06",
+      "status": "Announced submission deadline; see record for portal or eligibility caveats",
+      "sources": [
+        "https://www.ur.edu.pl/pl/konferencje/urban-plantscapes-cities-working-landscape-and-botanical-life/call-for-papers"
+      ]
+    },
+    {
+      "name": "Vectors. Digital art to think about the future",
+      "start_date": "2026-11-25",
+      "end_date": "2027-03-14",
+      "country": "Spain",
+      "category": "Speculative, Critical & Futures",
+      "verified": "2026-12-06",
+      "status": "Current dated exhibition announcement; no retrospective claim inferred",
+      "sources": [
+        "https://www.dissenyhub.barcelona/en/exhibition/vectors-digital-art-think-about-future"
+      ]
+    },
+    {
+      "name": "Exhausted Narratives: Transgressing the Pioneers of the Modern Movement",
+      "start_date": "2026-12-05",
+      "end_date": "2027-03-29",
+      "country": "Germany",
+      "category": "Research, History & Education",
+      "verified": "2026-12-06",
+      "status": "Current dated exhibition announcement; no retrospective claim inferred",
+      "sources": [
+        "https://bauhaus-dessau.de/en/exhibitions/exhausted-narratives/"
+      ]
+    },
+    {
+      "name": "BEDA Design Forum 2027",
+      "start_date": "2027-05-21",
+      "end_date": "2027-05-21",
+      "country": "Switzerland",
+      "category": "Social, Systems & Strategic",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://beda.org/event/20270521-beda-design-forum-2027/"
+      ]
+    },
+    {
+      "name": "CAAD Futures 2027: Online Emerging Research Short-Paper Deadline",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "country": "Online",
+      "category": "Architecture & Built Environment",
+      "verified": "2026-12-06",
+      "status": "Announced submission deadline; see record for portal or eligibility caveats",
+      "sources": [
+        "https://2027.caadfutures.org/short-papers.html",
+        "https://2027.caadfutures.org/registration.html"
+      ]
+    },
+    {
+      "name": "CAAD Futures 2027: Workshop Proposal Deadline",
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-15",
+      "country": "Online",
+      "category": "Architecture & Built Environment",
+      "verified": "2026-12-06",
+      "status": "Announced submission deadline; see record for portal or eligibility caveats",
+      "sources": [
+        "https://2027.caadfutures.org/workshops.html"
+      ]
+    },
+    {
+      "name": "CAAD Futures 2027: Design Agency",
+      "start_date": "2027-06-29",
+      "end_date": "2027-07-03",
+      "country": "Canada",
+      "category": "Architecture & Built Environment",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://2027.caadfutures.org/",
+        "https://2027.caadfutures.org/venue.html",
+        "https://2027.caadfutures.org/registration.html"
+      ]
+    },
+    {
+      "name": "Canadian Design Workshop 4: Proposal Deadline",
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-22",
+      "country": "Online",
+      "category": "Design Education",
+      "verified": "2026-12-06",
+      "status": "Announced submission deadline; see record for portal or eligibility caveats",
+      "sources": [
+        "https://uwaterloo.ca/canadian-design-workshop/call-proposals"
+      ]
+    },
+    {
+      "name": "Canadian Design Workshop 4",
+      "start_date": "2027-05-03",
+      "end_date": "2027-05-04",
+      "country": "Canada",
+      "category": "Design Education",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://uwaterloo.ca/canadian-design-workshop/",
+        "https://uwaterloo.ca/canadian-design-workshop/call-proposals"
+      ]
+    },
+    {
+      "name": "ACSF 16 Kyoto: Proposal Deadline",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "country": "Online",
+      "category": "Architecture & Built Environment",
+      "verified": "2026-12-06",
+      "status": "Announced submission deadline; see record for portal or eligibility caveats",
+      "sources": [
+        "https://acsforum.org/symposium/acsf-16-kyoto/"
+      ]
+    },
+    {
+      "name": "ACSF 16 Kyoto: In-Betweenness",
+      "start_date": "2027-06-02",
+      "end_date": "2027-06-06",
+      "country": "Japan",
+      "category": "Architecture & Built Environment",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://acsforum.org/symposium/acsf-16-kyoto/"
+      ]
+    },
+    {
+      "name": "Advances in Architectural Geometry 2027",
+      "start_date": "2027-09-25",
+      "end_date": "2027-09-29",
+      "country": "Japan",
+      "category": "STEAM",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://aag2027.com/"
+      ]
+    },
+    {
+      "name": "Innovation for Resilient Futures 2027: Full-Paper Deadline",
+      "start_date": "2027-02-26",
+      "end_date": "2027-02-26",
+      "country": "Online",
+      "category": "Architecture & Built Environment",
+      "verified": "2026-12-06",
+      "status": "Announced submission deadline; see record for portal or eligibility caveats",
+      "sources": [
+        "https://www.innovationresilientfutures.com/call-for-papers.html",
+        "https://www.innovationresilientfutures.com/index.html"
+      ]
+    },
+    {
+      "name": "Innovation for Resilient Futures 2027",
+      "start_date": "2027-07-26",
+      "end_date": "2027-07-29",
+      "country": "Brazil",
+      "category": "Architecture & Built Environment",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://www.innovationresilientfutures.com/index.html",
+        "https://cibworld.org/innovation-for-resilient-futures-2027/"
+      ]
+    },
+    {
+      "name": "At the Hearth: Think with Your Hands, Learning Through Craft Schools",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "country": "United States",
+      "category": "Design Education",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://www.cooperhewitt.org/event/at-the-hearth-think-with-your-hands-learning-through-craft-schools-12-09-2026/",
+        "https://www.cooperhewitt.org/adult-programs/"
+      ]
+    },
+    {
+      "name": "ICED27: Paper Details Submission Deadline",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "country": "Online",
+      "category": "Product, Industrial & Material",
+      "verified": "2026-12-06",
+      "status": "Announced submission deadline; see record for portal or eligibility caveats",
+      "sources": [
+        "https://iced.designsociety.org/participate",
+        "https://iced.designsociety.org/17/full_paper_submission_deadline_extended"
+      ]
+    },
+    {
+      "name": "Vernissage LSA Winterausstellung | Jahresausklang am Red Pavilion",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "country": "Liechtenstein",
+      "category": "Design Education",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://www.uni.li/de/veranstaltungen/2026/12/vernissage-lsa-winterausstellung-jahresausklang-am-red-pavilion",
+        "https://www.uni.li/de/aktuelles/veranstaltungen"
+      ]
+    },
+    {
+      "name": "SID Annual Conference 2027: Contribution Deadline",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "country": "Online",
+      "category": "Research, History & Education",
+      "verified": "2026-12-06",
+      "status": "Announced submission deadline; see record for portal or eligibility caveats",
+      "sources": [
+        "https://www.societaitalianadesign.it/en/events-communications/call-for-papers-sid-annual-conference-2027-design-intersections/"
+      ]
+    },
+    {
+      "name": "SID Annual Conference 2027: Design Intersections",
+      "start_date": "2027-06-30",
+      "end_date": "2027-07-02",
+      "country": "Italy",
+      "category": "Research, History & Education",
+      "verified": "2026-12-06",
+      "status": "Forthcoming organizer announcement",
+      "sources": [
+        "https://www.societaitalianadesign.it/en/events-communications/call-for-papers-sid-annual-conference-2027-design-intersections/"
+      ]
+    }
+  ],
+  "existing_updates": [
+    {
+      "name": "ICED27: Full Research Paper Submission Deadline",
+      "reason": "Organizer extended full-paper deadline by one week and now specifies CET; preserve the separate December 7 paper-details requirement.",
+      "before": {
+        "start_date": "2026-12-07",
+        "end_date": "2026-12-07",
+        "description": "Deadline for full research papers for the Design Society's 26th International Conference on Engineering Design, Hamburg, August 16–20, 2027. Topics include engineering design, design methods, human factors, AI and agentic design. The organizer gives a submission cutoff of 23:59 GMT+2 on December 7, 2026.",
+        "source": "Official ICED27 Design Society participation instructions checked 2026-11-16; deadline time rechecked 2026-11-23. No paper submitted; publication and participation fees are separate."
+      },
+      "after": {
+        "start_date": "2026-12-14",
+        "end_date": "2026-12-14",
+        "description": "Extended deadline for full research papers for the Design Society's engineering design conference in Hamburg, August 16–20, 2027. Full papers are due December 14, 2026, at 23:59 CET. Paper details, including title, authors, abstract and topic, must be submitted separately by December 7 at 23:59 CET.",
+        "source": "Official ICED27 participation instructions and December 4 extension announcement rechecked 2026-12-06. https://iced.designsociety.org/17/full_paper_submission_deadline_extended ; https://iced.designsociety.org/15/call_for_papers"
+      }
+    },
+    {
+      "name": "ICED27: International Conference on Engineering Design",
+      "reason": "Remove superseded full-paper deadline from the existing conference description.",
+      "before": {
+        "description": "The Design Society's biennial International Conference on Engineering Design hosted with Hamburg University of Technology, August 16–20, 2027. Academic engineering-design conference covering design methods, human factors, systems, manufacturing, and AI in design; full-paper deadline is December 7, 2026.",
+        "source": "Design Society ICED27 official site and participation instructions checked 2026-11-16; exact event dates and city verified. Initial student member registration price listed by organizer, but no prices embedded here; final program not verified."
+      },
+      "after": {
+        "description": "The Design Society's biennial International Conference on Engineering Design, hosted with Hamburg University of Technology, covers design methods, human factors, systems, manufacturing and AI. Paper details are due December 7, 2026; the full-paper deadline is extended to December 14. Paid registration opens February 1, 2027.",
+        "source": "Design Society ICED27 official site, participation instructions and December 4 extension announcement verified 2026-12-06. https://iced.designsociety.org/participate ; https://iced.designsociety.org/17/full_paper_submission_deadline_extended"
+      }
+    },
+    {
+      "name": "PLATFORM: Simone Brewster",
+      "reason": "Correct closing date from January 25 to January 24, 2027 and replace beta URL with canonical museum page.",
+      "before": {
+        "end_date": "2027-01-25",
+        "url": "https://beta.designmuseum.org/exhibitions/platform-simone-brewster",
+        "source": "Official event organizer; cross-checked against Dezeen Events Guide, 2026-10-21"
+      },
+      "after": {
+        "end_date": "2027-01-24",
+        "url": "https://designmuseum.org/exhibitions/platform-simone-brewster",
+        "source": "Design Museum canonical exhibition page confirms February 13, 2026–January 24, 2027, free admission and no booking requirement; verified 2026-12-06."
+      }
+    },
+    {
+      "name": "Design History Society Conference 2027: Veiling/Unveiling",
+      "reason": "Refresh current university-host evidence without duplicating the conference; add its separate proposal deadline.",
+      "before": {
+        "url": "https://www.designhistorysociety.org/news/view/announcing-the-design-history-society-conference-2027",
+        "source": "Official organizer's current 2026–2027 event page, checked 2026-10-22"
+      },
+      "after": {
+        "url": "https://www.arts.ac.uk/colleges/chelsea-college-of-arts/research-at-chelsea/veiling-unveiling-design-conference",
+        "source": "University of the Arts London official host page and current call verified 2026-12-06. September 2–4 conference dates unchanged; proposals due February 14, 2027, midnight UK time. Participation fees not stated."
+      }
+    },
+    {
+      "name": "International Association of Societies of Design Research (IASDR)",
+      "reason": "Replace obsolete audit note about a stale 2025 announcement with the confirmed 2027 meeting.",
+      "before": {
+        "last_checked": "2026-11-09",
+        "audit_note": "Official IASDR homepage, association history and DRS-hosted IASDR 2025 proceedings reviewed. Homepage erroneously calls December 2025 meeting upcoming in November 2026, so no upcoming conference date inferred. Preserve distinction between continuing professional federation and outdated meeting announcement. Publication rights differ by paper.",
+        "source": "https://www.iasdr.net/; https://dl.designresearchsociety.org/"
+      },
+      "after": {
+        "last_checked": "2026-12-06",
+        "audit_note": "Official IASDR homepage now announces its October 25–29, 2027 Eindhoven conference during Dutch Design Week. Submission opening is given as January and the deadline as April 2027, without exact days. Existing association and proceedings record retained; no extra organization or inferred deadline added. Publication rights differ by paper.",
+        "source": "https://iasdr.net/ ; https://dl.designresearchsociety.org/"
+      }
+    },
+    {
+      "name": "DesignMarch",
+      "reason": "Refresh existing recurring parent with current theme and source; retain verified dates.",
+      "before": {
+        "description": "Annual Reykjavík design and architecture festival connecting Icelandic and international designers through exhibitions, talks and more than 100 citywide events.",
+        "last_checked": "2026-10-26",
+        "source": "Iceland Design and Architecture, DesignMarch 2027 program announcement of 5 October 2026, checked 2026-10-26",
+        "program_focus": "Icelandic architecture, culture and public exhibitions"
+      },
+      "after": {
+        "description": "Annual Reykjavík design and architecture festival connecting Icelandic and international participants through exhibitions, talks and citywide events. The 2027 theme, INSIGHT, examines designers' processes, experiments and working methods.",
+        "last_checked": "2026-12-06",
+        "source": "Iceland Design and Architecture official November 23, 2026 announcement confirms April 7–11, 2027 and INSIGHT theme; verified 2026-12-06. https://www.honnunarmidstod.is/en/ha-frettir/registration-deadline-extended-for-designmarch-202",
+        "program_focus": "Architecture, design processes, exhibitions and public conversations"
+      }
+    }
+  ],
+  "new_resource": {
+    "name": "Società Italiana di Design (SID)",
+    "url": "https://www.societaitalianadesign.it/en/association/italian-design-society/",
+    "verified": "2026-12-06",
+    "sources": [
+      "https://www.societaitalianadesign.it/en/association/italian-design-society/",
+      "https://www.societaitalianadesign.it/en/digital-library/",
+      "https://www.societaitalianadesign.it/en/events-communications/call-for-papers-sid-annual-conference-2027-design-intersections/"
+    ],
+    "classification": "Research Society; Professional Organization; Research & Reference",
+    "rights": "Publisher links only. No blanket open license inferred."
+  },
+  "historical_addition": {
+    "name": "Fare Design! Cultura, emancipazione, ricerca / Design Doing! Culture, Emancipation, Research",
+    "start_date": "2026-06-25",
+    "end_date": "2026-06-26",
+    "evidence": "Published proceedings identify June 25–26 scientific conference. July 1 organizer retrospective confirms delivery; May 20 Italian program distinguishes June 24 assemblies.",
+    "sources": [
+      "https://www.societaitalianadesign.it/en/digital-library/fare-design-cultura-emancipazione-ricerca-design-doing-culture-emancipation-research/",
+      "https://www.societaitalianadesign.it/en/events-communications/design-doing-sid-annual-conference-2026-and-new-honorary-members/",
+      "https://www.societaitalianadesign.it/eventi-comunicazioni/eventi-sid/fare-design-design-doing-conferenza-sid-2026/"
+    ],
+    "rights": "Proceedings are linked to the publisher. No PDF rehosting or reuse license asserted."
+  },
+  "submissions": [
+    {
+      "issue": "https://github.com/brandiejanow/design-reservoir/issues/5",
+      "name": "Gee Local CSV / JSON SQL Explorer & Privacy Masking",
+      "decision": "Hold open",
+      "verified": "2026-12-06",
+      "evidence": "Canonical English tool page is now readable through the official homepage. Provider About, privacy and terms pages describe local processing and free use, but these are provider claims. A synthetic query/export and masking test and network behavior remain unverified; named operator provenance is not established. No exact or semantic duplicate found; no software reuse license inferred.",
+      "missing_evidence": "Keep issue open; verify operator provenance, synthetic-data queries and export, masking limitations and network behavior before listing.",
+      "sources": [
+        "https://gee.app/tools/local-csv-sql-explorer/",
+        "https://gee.app/about/",
+        "https://gee.app/privacy/",
+        "https://gee.app/terms/"
+      ],
+      "comment_action": "Reply with this independently verified change in evidence after successful commit. No resource added."
+    },
+    {
+      "issue": "https://github.com/brandiejanow/design-reservoir/issues/6",
+      "name": "Gee Graphviz Online DOT Editor",
+      "decision": "Hold open",
+      "verified": "2026-12-06",
+      "evidence": "Canonical English tool page is now readable through the official homepage. About, privacy and terms pages were checked; local rendering and export remain provider claims, without an independent synthetic DOT/export or network test. Named operator provenance is not established. No exact duplicate found; Gephi serves a different workflow. No software reuse license inferred.",
+      "missing_evidence": "Keep issue open; verify operator provenance, synthetic DOT rendering and SVG/PNG exports, and local-processing behavior before listing.",
+      "sources": [
+        "https://gee.app/tools/graphviz-online/",
+        "https://gee.app/about/",
+        "https://gee.app/privacy/",
+        "https://gee.app/terms/"
+      ],
+      "comment_action": "Reply with this independently verified change in evidence after successful commit. No resource added."
+    }
+  ],
+  "held_or_excluded": [
+    {
+      "name": "IDEC 2027 Annual Conference",
+      "url": "https://idec.org/conference/idec-2027-annual-conference/",
+      "reason": "Header/call show March 8–11 2027 Washington, with Arlington venue, but same page retains March 16–19 2026 Chicago schedule, 2026 keynote and registration status/fees. New registration subdomain yielded no readable content. Hold precise venue/access/program until organizer resolves transition. Dates could be conservatively listed using current call, but do not import obsolete fees.",
+      "scope": "United States"
+    },
+    {
+      "name": "Houston Foresight Spring Gathering 2027",
+      "url": "https://www.houstonforesight.org/community/spring-gathering/",
+      "reason": "2027 UH Sugar Land announced but no exact event dates. Jan 31 award deadline exists for current UH students and their 2026 coursework; not a general public research call.",
+      "scope": "United States"
+    },
+    {
+      "name": "Clemson DIA-LOGUE 2027",
+      "url": "https://www.clemson.edu/caac/academics/architecture/programs/phd-dbe/symposium/",
+      "reason": "Jan 6 abstract deadline already active and curation review already holds unspecified spring meeting dates.",
+      "scope": "United States"
+    },
+    {
+      "name": "IFTF paid training registrations",
+      "url": "https://www.iftf.org/events",
+      "reason": "Upcoming training dates were found, but the registration output mixed generic ended or full messages with future seats. Registration status requires direct verification; no cancellation inferred from those messages.",
+      "scope": "United States"
+    },
+    {
+      "name": "ASU In the Likeness of a Human Mind",
+      "url": "https://cisa.asu.edu/taxonomy/term/6?page=0",
+      "reason": "February 5 2027 at Polytechnic confirmed in university news but exact time/room pending and abstract deadline Nov 16 closed. Secondary priority candidate, not fully reviewed.",
+      "scope": "United States"
+    },
+    {
+      "name": "IFTF Signal Swap: How to Discuss Signals",
+      "url": "https://www.iftf.org/events/iftf-signal-swap-how-to-discuss-signals-jan27-2027/",
+      "scope": "United States / Online",
+      "reason": "Visible page and calendar say January 26, 2027; slug says January 27 and page title retains June 4. Registration shell did not independently establish date. Hold pending consistent dated evidence."
+    },
+    {
+      "name": "Drawing Narratives Symposium: full event dates",
+      "reason": "The organizer gives April 14–(15), 2027 and says workshop and registration details are forthcoming. The December 21 submission deadline is firm; the separate event remains held until its full date range is clear.",
+      "scope": "Europe",
+      "url": "https://www.uhasselt.be/nl/faculteiten/facark/nieuws/call-for-abstracts-drawings-drawing-narratives-symposium"
+    },
+    {
+      "name": "IASDR 2027: exact submission deadline",
+      "reason": "The official announcement gives April 2027 without a day. No exact submission deadline or January opening day was inferred.",
+      "scope": "Europe",
+      "url": "https://iasdr.net/"
+    },
+    {
+      "name": "Nordic House DesignMarch exhibition call",
+      "reason": "The November 20 deadline has elapsed. No active call added; an expired announcement alone does not warrant a new historical record.",
+      "scope": "Europe"
+    },
+    {
+      "name": "FH JOANNEUM International Design Week 2027: workshop proposals",
+      "reason": "A university partner announces March 8–12 workshops, but the November 30 proposal deadline is closed. Primary host verification of the event remains incomplete.",
+      "scope": "Europe"
+    },
+    {
+      "name": "DSMIE 2027 and MIXDES 2027",
+      "reason": "Engineering conference leads were not selected without fuller scope and organizer checks. Search snippets alone were not used as publication evidence.",
+      "scope": "Europe"
+    },
+    {
+      "name": "Cité du design: 2027 program",
+      "reason": "Official French and English calendars were screened, but no additional dated program received complete verification in this pass. No absence of local activity inferred.",
+      "scope": "Europe"
+    },
+    {
+      "name": "MAK Design Lab",
+      "reason": "A planned June 8 reopening following a November 2 closure was not treated as a distinct dated research event without a reviewed program. Retained as a future source lead.",
+      "scope": "Europe"
+    },
+    {
+      "name": "Circular Built Environment Symposium 2027",
+      "scope": "Europe",
+      "url": "https://www.dice-lab.com/event-details/circular-built-environment-symposium-2027",
+      "reason": "DiCE organizer page supplies March 3, Zurich and free registration, but separate ETH institutional provenance was not retrieved in this pass. Retain as a lead; no assertion that the program is invalid."
+    },
+    {
+      "name": "SDPS 2027",
+      "reason": "Fresh official page only says conference to be announced. Search index has stale Brazil text; do not assign city/country/dates.",
+      "url": "https://sdpsnet.org/conferences/2027/",
+      "scope": "Worldwide"
+    },
+    {
+      "name": "3er Congreso Latinoamericano de Diseño Escénico (CLADE 2027)",
+      "reason": "Organizer indexed record says Apr22–24 Florianópolis, ADEA/Grafías da Cena, free attendance with presenter fees; current page returned bot-verification wall and named building venue not verified. Submission deadline Dec4 elapsed. Hold for complete official check.",
+      "url": "https://congresolatdiscenico.com/",
+      "scope": "Worldwide"
+    },
+    {
+      "name": "13ª edição do evento A Luz em Cena",
+      "reason": "An official UDESC journal announcement index gives April 18–21, 2027 at Centro de Artes, Florianópolis, with talks, workshops and scenography. Direct announcement retrieval failed; complete primary-source verification and access conditions remain unresolved.",
+      "url": "https://www.revistas.udesc.br/index.php/aluzemcena/pt_BR/announcement/view/573",
+      "scope": "Worldwide"
+    },
+    {
+      "name": "Design Ghana Conference 2025",
+      "reason": "KNUST retrospective says conference was hosted and lasted two days, but no exact event dates located; do not invent dates from publication date July30 2025.",
+      "url": "https://www.knust.edu.gh/news/news-items/knust-hosts-design-ghana-conference-reimagine-design-education",
+      "scope": "Worldwide"
+    },
+    {
+      "name": "Designing Place in a Changing World",
+      "reason": "RMIT academic-led Humanitix event says Nov3 2027, abstract deadline July9; university corroboration not completed.",
+      "url": "https://events.humanitix.com/designing-place-in-a-changing-world",
+      "scope": "Worldwide"
+    },
+    {
+      "name": "IDF Oman Design Talks",
+      "reason": "Commercial trade-exhibition lead dated Jan12–14 2027; current official page returned no readable body, so research content and fees cannot be verified. Do not add merely to fill Oman gap.",
+      "url": "https://idfoman.com/design-talks-2026",
+      "scope": "Worldwide"
+    }
+  ],
+  "duplicates_or_scope_exclusions": {
+    "United_States": [
+      "Penn State AI Ecologies March 26–27, Penn Glitch March 25–26 and STA Transitions Jan 16 are already indexed; do not add duplicates.",
+      "CMU admissions AMA/program overview is primarily recruitment, so no new resource/event proposed.",
+      "UW credit-bearing Current Issues in Design course has student enrollment limits and no specific public lecture dates.",
+      "Ordinary craft drop-ins and holiday ornament sessions offer less research value than the selected museum talks.",
+      "Small Museum Association and AAM conference calls found but expired; no open-call rows proposed.",
+      "LSU sales symposium is outside scope and 2027 date unannounced.",
+      "Student-wide undergraduate research symposia at Iowa State/LSU were not prioritized over identified design and GLAM conferences."
+    ],
+    "Europe": [
+      "UCL DigitalFUTURES CDRF 2027 conference and December 15 abstract deadline already indexed.",
+      "CA²RE Ghent, Futures Conference and RTD Roams already indexed.",
+      "Design History Society 2027 conference already indexed; existing row refreshed and its distinct proposal deadline added."
+    ],
+    "worldwide": [
+      "African conference-alert generic listings lack verified original academic organizer, so not imported.",
+      "Universidad Andina Simón Bolívar heterodox economics call has no sufficiently specific design/futures link in examined evidence.",
+      "Sultan Qaboos University assistant professor in design vacancy is not a dated public event."
+    ]
+  },
+  "rights": "Descriptions are independently written factual summaries. Source text, photographs, artwork, recordings and publications were not imported. Public access or free attendance does not establish reuse rights; fees and access limitations are stated when material.",
+  "maintenance": "No active end_date was before 2026-12-06; no expiration transfer required in this follow-up run. No verified cancellation found among reviewed leads. Preserve historical claims only where retrospective or publication evidence supports occurrence.",
+  "validation": {
+    "expected_active": 305,
+    "expected_archive": 254,
+    "expected_resources": 612,
+    "expected_design_weeks": 83,
+    "expected_directory_records": 695,
+    "expected_country_labels_excluding_online": 147,
+    "expected_distinct_active_countries_excluding_online": 82,
+    "checks": "CSV schemas, required fields, ISO date order, active expiration, exact duplicates, parent and cross-dataset semantic overlap, normalized categories, source URLs, existing-record diff and official date corrections checked before commit. Static generation and live-site checks follow commit.",
+    "local_generation": {
+      "result": "passed",
+      "active_calendar_entries": 305,
+      "rendered_active_additions": 38,
+      "event_detail_pages": 559,
+      "directory_records": 695,
+      "unique_directory_paths": 695,
+      "generated_files": 1545,
+      "sitemap_urls": 1542,
+      "unchanged_archive_rows_and_order": true
+    },
+    "independent_review": "European and US/worldwide source reviews passed. Drawing Narratives wording was clarified to describe the organizer's uncertain second date without assuming optional attendance."
+  }
+}
