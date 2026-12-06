@@ -1,10 +1,10 @@
 {
-  "records": 694,
-  "resources": 611,
+  "records": 695,
+  "resources": 612,
   "weeks": 83,
-  "groups": 266,
-  "events": 267,
-  "sitemapUrls": 1501,
+  "groups": 267,
+  "events": 305,
+  "sitemapUrls": 1542,
   "paths": [
     {
       "name": "21_21 DESIGN SIGHT",
@@ -2835,6 +2835,11 @@
       "name": "Social Workers Who Design",
       "url": "https://www.socialworkerswho.design/",
       "path": "browse/resources/social-workers-who-design-jdbxjm/"
+    },
+    {
+      "name": "Società Italiana di Design (SID)",
+      "url": "https://www.societaitalianadesign.it/en/association/italian-design-society/",
+      "path": "browse/resources/societa-italiana-di-design-sid-tjpicj/"
     },
     {
       "name": "Society for College and University Planning (SCUP)",
