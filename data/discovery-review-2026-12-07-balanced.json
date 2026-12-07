@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-07",
+  "before": {
+    "events": 305,
+    "archive": 254,
+    "design_weeks": 83,
+    "resources": 612,
+    "country_labels_excluding_online": 147
+  },
+  "after": {
+    "events": 311,
+    "archive": 258,
+    "design_weeks": 83,
+    "resources": 612,
+    "country_labels_excluding_online": 147
+  },
+  "added": [
+    {
+      "name": "Bold Is Better: ’80s and ’90s Design",
+      "start": "2027-01-17",
+      "end": "2027-05-22",
+      "url": "https://www.moma.org/calendar/exhibitions/5944",
+      "evidence": "MoMA exhibition and press announcement https://press.moma.org/exhibition/bold-is-better-80s-and-90s-design/ ; verified 2026-12-07. Original summary only."
+    },
+    {
+      "name": "Full Disclosure: The Edge of Information Design",
+      "start": "2026-09-27",
+      "end": "2027-06-13",
+      "url": "https://press.moma.org/exhibition/fulldisclosure/",
+      "evidence": "MoMA press kit and current exhibitions calendar https://www.moma.org/calendar/exhibitions ; verified 2026-12-07. Original summary only."
+    },
+    {
+      "name": "SUZU: Stories in Clay – Medieval Ceramics of the Noto Peninsula",
+      "start": "2026-12-19",
+      "end": "2027-01-11",
+      "url": "https://www.2121designsight.jp/en/gallery3/suzu/",
+      "evidence": "Official venue exhibition and organizer details; verified 2026-12-07. No blanket reuse license established."
+    },
+    {
+      "name": "Time",
+      "start": "2027-02-05",
+      "end": "2027-05-23",
+      "url": "https://www.2121designsight.jp/en/program/time/",
+      "evidence": "Official venue explicitly identifies revised dates; February 5 replaces January 29 still displayed by the foundation https://miyakeissey.org/en/2121designsight/upcoming/ ; verified 2026-12-07."
+    },
+    {
+      "name": "VI Foro de la Red de Investigadores en Diseño 2027: Presentation Deadline",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "url": "https://www.palermo.edu/dyc/red_investigacion/convocatoria.html",
+      "evidence": "Current Spanish university call lists January 15, replacing November 20 in an earlier indexed version; verified 2026-12-07. Link and original description only."
+    },
+    {
+      "name": "VI Foro de la Red de Investigadores en Diseño 2027",
+      "start": "2027-02-22",
+      "end": "2027-02-26",
+      "url": "https://www.palermo.edu/dyc/red_investigacion/convocatoria.html",
+      "evidence": "Official Spanish university program and current call verified 2026-12-07. No source images or text reproduced."
+    },
+    {
+      "name": "14vo. Foro Internacional del Conocimiento: Abstract Deadline",
+      "start": "2027-01-18",
+      "end": "2027-01-18",
+      "url": "https://arquitectura.uanl.mx/foro-internacional-del-conocimiento/",
+      "evidence": "Official Spanish university call verified 2026-12-07."
+    },
+    {
+      "name": "14vo. Foro Internacional del Conocimiento",
+      "start": "2027-03-08",
+      "end": "2027-03-10",
+      "url": "https://arquitectura.uanl.mx/foro-internacional-del-conocimiento/",
+      "evidence": "Official Spanish university program verified 2026-12-07."
+    },
+    {
+      "name": "SA-SBE27 + 1SBE: Places of belonging - designing hope and regenerating futures",
+      "start": "2027-07-07",
+      "end": "2027-07-09",
+      "url": "https://sustainablebuiltenvironments.co.za/",
+      "evidence": "Official conference venue and dates; call https://sustainablebuiltenvironments.co.za/submissions.php ; verified 2026-12-07."
+    },
+    {
+      "name": "XVIII Congreso Internacional de Expresión Gráfica Aplicada a la Edificación APEGA 2027",
+      "start": "2027-09-30",
+      "end": "2027-10-02",
+      "url": "https://www.ubu.es/te-interesa/xviii-congreso-internacional-de-expresion-grafica-aplicada-la-edificacion-apega-2027-envio-de-resumenes",
+      "evidence": "University of Burgos official September 25 call and event dates; verified 2026-12-07."
+    }
+  ],
+  "expired": [
+    {
+      "name": "New Everyday Life, By Design 2026",
+      "url": "https://designsingapore.org/nelbd/",
+      "end": "2026-12-06",
+      "status": "Announced dates elapsed; delivery not confirmed"
+    },
+    {
+      "name": "Good Design Week 2026: Profitable Creativity and Creative Economy",
+      "url": "https://www.swinburne.edu.my/events/good-design-week-2026/",
+      "end": "2026-12-06",
+      "status": "Announced dates elapsed; delivery not confirmed"
+    },
+    {
+      "name": "Miami Art Week 2026",
+      "url": "https://www.miamiartweek.org/events",
+      "end": "2026-12-06",
+      "status": "Announced dates elapsed; delivery not confirmed"
+    },
+    {
+      "name": "UNSW Built Environment Graduate Exhibition 2026 (BE GradEx)",
+      "url": "https://www.unsw.edu.au/arts-design-architecture/our-schools/built-environment/news-events/events/BE-grad-ex-2026",
+      "end": "2026-12-06",
+      "status": "Announced dates elapsed; delivery not confirmed"
+    }
+  ],
+  "coverage": {
+    "US": "MoMA, Cooper Hewitt, Walker (MN), RISD (RI), IDEC (DC/VA), EDRA (FL); Art Institute of Chicago and AIGA blocked. State rotation partial, not all 50 states.",
+    "Europe": "KU Leuven CA2RE, University of Antwerp, Lisbon Design Week, ACM TEI, UK Design Museum, University of Burgos, IASDR. Antwerp applications closed; not selected.",
+    "other": "Canada RGD and CDW; Australia RMIT and RTD; Japan 21_21 DESIGN SIGHT; South Africa SA-SBE; Nigeria AfriCHI; Senegal Dakar symposium; Mexico UANL and UAEMex; Argentina Palermo; Colombia RAD; Thailand CEA; Oman IDF; Caribbean and Pacific queries returned no additional verified candidate. Middle East and Pacific island sourcing remains thin.",
+    "disciplinary": "Academic design, education, environmental design, interaction, graphic communication, ceramics, GLAM, architecture, temporal design, regenerative futures. Independent foresight and STEAM sources not fully covered."
+  },
+  "held": [
+    {
+      "name": "IDEC 2027",
+      "reason": "Organizer page combines 2027 dates with stale Chicago 2026 schedule and rates; hold pending correct registration details",
+      "url": "https://idec.org/conference/idec-2027-annual-conference/"
+    },
+    {
+      "name": "Antwerp IDW",
+      "reason": "Applications closed, participant-only format",
+      "url": "https://www.uantwerpen.be/en/projects/international-design-workshops/winter-school/application-deadline/"
+    },
+    {
+      "name": "IDF Oman",
+      "reason": "Trade-focused, standalone substantive 2027 program not established",
+      "url": "https://idfoman.com/"
+    },
+    {
+      "name": "Gee issues #5 and #6",
+      "reason": "Both official tool pages reachable from homepage; terms and About reviewed. No independent synthetic functionality or privacy/network tests; operator provenance remains insufficient. Both remain open.",
+      "urls": [
+        "https://github.com/brandiejanow/design-reservoir/issues/5",
+        "https://github.com/brandiejanow/design-reservoir/issues/6"
+      ]
+    }
+  ],
+  "rights": "Original descriptions and official links only; no third-party assets copied or blanket license inferred."
+}
