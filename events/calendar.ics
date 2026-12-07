@@ -1284,6 +1284,24 @@ DESCRIPTION:Announced dates\; confirm with organizer. Submission deadline
 URL:https://eksig2027.thedrs.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:wwsm0y@design-reservoir
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Better Design Award (BDA) 2026: Submission Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. International desig
+ n competition based in the Guangdong-Hong Kong-Macao Greater Bay Area. P
+ roduct Design covers industrial equipment\, infrastructure\, consumer pr
+ oducts and future concepts\; Design for Industry includes industrial str
+ ategy\, system-level solutions and foundational design research. Categor
+ y-specific eligibility includes professionals\, students and emerging te
+ ams. Announced total prize pool RMB 4.1 million. Submissions close at 24
+ :00 Beijing time on December 12\, 2026. Entry fees not established in th
+ is review.
+URL:https://bdaward.com/EN/Info/Inner/1384
+END:VEVENT
+BEGIN:VEVENT
 UID:14xl574@design-reservoir
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261213
