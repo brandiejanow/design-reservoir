@@ -2318,6 +2318,24 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of Illin
 URL:https://designcenter.illinois.edu/events/SignatureEvents/UXDay27
 END:VEVENT
 BEGIN:VEVENT
+UID:1y9atod@design-reservoir
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:IN:SENSE Design Award 2027: Regular Submission Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. International paid 
+ sensory design competition accepting student and general entries across 
+ object and sensation\, space and environment\, interaction and AI\, and 
+ art and research. Academic theses\, experimental concepts and research m
+ ethods are eligible. Regular entry fees are USD 40 (student) and USD 90 
+ (general)\; finalist review fees are USD 130 and USD 200 respectively\; 
+ mandatory winner packages cost USD 40 and USD 80 respectively. Deadline 
+ time zone not established. Not a peer-reviewed publication or cash-prize
+  opportunity.
+URL:https://insensedesign.com/award
+END:VEVENT
+BEGIN:VEVENT
 UID:1jc6ekp@design-reservoir
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20270201
