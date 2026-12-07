@@ -1145,6 +1145,24 @@ DESCRIPTION:Announced dates\; confirm with organizer. Free online GPAU fo
 URL:https://gpaunit.org/performance-excellence-digital-forum
 END:VEVENT
 BEGIN:VEVENT
+UID:1hp2z1@design-reservoir
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:The Three Ecologies of Quantum Technology: A Transdisciplinary Sy
+ mposium
+LOCATION:Dublin\, Ireland
+DESCRIPTION:Announced dates\; confirm with organizer. Hybrid academic sym
+ posium at the Maxwell Lecture Theatre\, Hamilton Building\, Trinity Coll
+ ege Dublin\, examining quantum technologies through environmental\, soci
+ al and mental ecologies. Researchers\, artists\, philosophers and policy
+  specialists discuss energy and material costs\, governance\, ethics and
+  cultural implications. Official event announcement specifies 09:15–18
+ :00 GMT\, with separate in-person and online registration.
+URL:https://www.tcd.ie/engineering/news/2026/trinity-symposium-to-explore
+ -the-environmental-social-and-cultural-dimensions-of-quantum-technology/
+END:VEVENT
+BEGIN:VEVENT
 UID:12ckq41@design-reservoir
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261210
