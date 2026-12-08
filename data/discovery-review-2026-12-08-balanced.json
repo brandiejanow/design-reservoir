@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-08",
+  "baseline_commit": "3c0822f7823b168dd33d5061947fad53e3fbc642",
+  "baseline_counts": {
+    "data/events.csv": 312,
+    "data/events-archive.csv": 260,
+    "data/design-weeks.csv": 83,
+    "resources": 615,
+    "country_and_territory_labels": 147
+  },
+  "result_counts": {
+    "active": 327,
+    "archive": 260,
+    "design_weeks": 83,
+    "resources": 615,
+    "country_and_territory_labels": 147
+  },
+  "additions": [
+    {
+      "name": "History of American Architecture: Cities",
+      "start": "2027-02-03",
+      "end": "2027-03-10",
+      "country": "United States",
+      "url": "https://center.cranbrook.edu/history-american-architecture-2027",
+      "evidence": "Cranbrook Center for Collections and Research official series announcement; verified 2026-12-08. Original summary and source links only.",
+      "access": "Six Wednesday lectures by Cranbrook curator Kevin Adkisson examining Detroit, Philadelphia, Chicago, Los Angeles, Tulsa and New York through urban plans, building types, local economies and architectural history. Noon virtual or evening in-person/virtual sessions; advance registration for the series is USD 85 adults, USD 25 full-time students, free for Cranbrook students. Eligible for AIA continuing education credits.",
+      "rights": "Original summary and links only; no images, source text or datasets republished.",
+      "status": "recently published organizer announcement"
+    },
+    {
+      "name": "Harry Bertoia: Void and Matter",
+      "start": "2027-06-19",
+      "end": "2028-02-27",
+      "country": "United States",
+      "url": "https://cranbrookartmuseum.org/exhibition/harry-bertoia-void-and-matter/",
+      "evidence": "Cranbrook Art Museum official exhibition page; verified 2026-12-08. Original summary and source links only.",
+      "access": "Cranbrook Art Museum survey of Bertoia's wire furniture, jewelry, monoprints, metal sculpture and sound-producing works. The exhibition marks 90 years since his arrival at Cranbrook Academy of Art and examines his work across industrial design, metalsmithing and art. Museum admission applies; consult current rates.",
+      "rights": "Original summary and links only; no images, source text or datasets republished.",
+      "status": "newly discovered forthcoming listing"
+    },
+    {
+      "name": "Marissa Tirone: Spatial Geographies",
+      "start": "2027-01-11",
+      "end": "2027-02-27",
+      "country": "United States",
+      "url": "https://www.rit.edu/universitygallery/exhibitions/upcoming-exhibitions",
+      "evidence": "RIT College of Art and Design official gallery schedule; verified 2026-12-08. Original summary and source links only.",
+      "access": "Rochester Institute of Technology University Gallery exhibition of drawings that assemble building typologies into a fictional urban plan. Plans, sections, grids and notation connect architectural representation with public space and industrial design education. James E. Booth Hall; consult gallery hours and access information.",
+      "rights": "Original summary and links only; no images, source text or datasets republished.",
+      "status": "newly discovered forthcoming listing"
+    },
+    {
+      "name": "Olga de Amaral: Weaving the Infinite",
+      "start": "2027-04-02",
+      "end": "2027-10-11",
+      "country": "United States",
+      "url": "https://www.cooperhewitt.org/exhibitions/upcoming/",
+      "evidence": "Cooper Hewitt Smithsonian Design Museum official upcoming exhibitions; New York venue and dates; verified 2026-12-08. Original summary and source links only.",
+      "access": "Cooper Hewitt and Pulitzer Arts Foundation exhibition tracing the Colombian artist's experiments with fiber, scale and technique, including furnishings and clothing produced by Telas Amaral. The New York presentation follows the St. Louis venue; consult the museum for admission.",
+      "rights": "Original summary and links only; no images, source text or datasets republished.",
+      "status": "newly discovered forthcoming listing"
+    },
+    {
+      "name": "BEFORE DARK: Viennese Interior Design in the Interwar Period",
+      "start": "2026-12-16",
+      "end": "2027-05-02",
+      "country": "Austria",
+      "url": "https://www.mak.at/en/program/exhibitions/before_dark",
+      "evidence": "MAK official dated exhibition and visitor information https://www.mak.at/visit; venue dates take precedence over German Design Council calendar; verified 2026-12-08. Original summary and source links only.",
+      "access": "MAK exhibition using furniture, domestic objects and an installation by Anna Viebrock to examine housing policy, social conditions and interior design in interwar Vienna. Lower Exhibition Hall. Current standard admission is EUR 18 online or EUR 19 on site; concessions apply.",
+      "rights": "Original summary and links only; no images, source text or datasets republished.",
+      "status": "newly discovered forthcoming listing"
+    },
+    {
+      "name": "Contemporary Craft: Kobina Adusah",
+      "start": "2026-11-27",
+      "end": "2027-04-25",
+      "country": "Germany",
+      "url": "https://www.mkg-hamburg.de/en/exhibitions/kobina-adusah",
+      "evidence": "MK&G official exhibition and visitor information https://www.mkg-hamburg.de/en/visit; verified 2026-12-08. Original summary and source links only.",
+      "access": "Museum für Kunst und Gewerbe Hamburg presents a solo museum exhibition of Ghanaian ceramic artist Kobina Adusah. Large clay vessels assembled from slabs offer a study of material handling, craft production and contemporary Ghanaian practice. Current regular museum admission EUR 14; concessions and selected free admission periods apply.",
+      "rights": "Original summary and links only; no images, source text or datasets republished.",
+      "status": "currently scheduled/on view"
+    },
+    {
+      "name": "RGD Design Educators Conference 2027: Abstract Deadline",
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "country": "Online",
+      "url": "https://rgd.ca/articles/call-for-abstracts-design-educators-conference-2027",
+      "evidence": "Association of Registered Graphic Designers official call dated November 23, 2026; verified 2026-12-08. Original summary and source links only.",
+      "access": "Deadline at 11:59 p.m. Pacific time for presentation and workshop proposals for the RGD and British Columbia Institute of Technology conference. The call addresses experimentation, teaching methods and processes in design education. Conference May 6 in Vancouver; registration opens in February.",
+      "rights": "Original summary and links only; no images, source text or datasets republished.",
+      "status": "newly discovered forthcoming listing"
+    },
+    {
+      "name": "RGD Design Educators Conference 2027: Work in Progress",
+      "start": "2027-05-06",
+      "end": "2027-05-06",
+      "country": "Canada",
+      "url": "https://rgd.ca/connecting-learning/events-training/2027-design-educators-conference",
+      "evidence": "RGD official event and call for abstracts; verified 2026-12-08. Original summary and source links only.",
+      "access": "Association of Registered Graphic Designers and British Columbia Institute of Technology meeting for educators and researchers on experimentation, classroom methods and creative processes. BCIT Downtown Campus; registration opens February 2027. Fees and remote participation are not yet stated.",
+      "rights": "Original summary and links only; no images, source text or datasets republished.",
+      "status": "newly discovered forthcoming listing"
+    },
+    {
+      "name": "Crafting Design Practices 2027: Submission Deadline",
+      "start": "2027-02-15",
+      "end": "2027-02-15",
+      "country": "Online",
+      "url": "https://designliteracy.net/craftingdesign2027/",
+      "evidence": "Crafting Design Practices official conference call and track table; verified 2026-12-08. Original summary and source links only.",
+      "access": "Shared deadline for the public Istanbul and Nanjing meetings. The organizer accepts research papers, case studies, workshops and visual papers according to track. Topics include design literacy, assessment, interfaces and biodesign education. Bergen's related workshop is invitation-only. Check track and submission requirements on the official site.",
+      "rights": "Original summary and links only; no images, source text or datasets republished.",
+      "status": "newly discovered forthcoming listing"
+    },
+    {
+      "name": "Crafting Design Practices 2027: Crafting Design Literacy in Action",
+      "start": "2027-09-29",
+      "end": "2027-10-01",
+      "country": "Türkiye",
+      "url": "https://designliteracy.net/craftingdesign2027/about/",
+      "evidence": "Crafting Design Practices official host and date listing; call https://designliteracy.net/craftingdesign2027/; verified 2026-12-08. Original summary and source links only.",
+      "access": "Three-day university-hosted conference at Özyeğin University on design literacy across general education, ecological literacy, interfaces, computation and professional practice. Research papers, cases, visual contributions and workshops are accepted according to track. Shared submission deadline February 15; consult organizer fee and registration information.",
+      "rights": "Original summary and links only; no images, source text or datasets republished.",
+      "status": "newly discovered forthcoming listing"
+    },
+    {
+      "name": "Crafting Design Practices 2027: Crafting Innovative Design Education and Practices",
+      "start": "2027-10-27",
+      "end": "2027-10-29",
+      "country": "China",
+      "url": "https://designliteracy.net/craftingdesign2027/about/",
+      "evidence": "Crafting Design Practices official host and date listing; call https://designliteracy.net/craftingdesign2027/; verified 2026-12-08. Original summary and source links only.",
+      "access": "Three-day conference hosted by Nanjing University of the Arts examining assessment, design literacy across cultures, biodesign and educational practice. Research papers, case studies and workshops vary by track. Shared submission deadline February 15; consult organizer fee and registration information.",
+      "rights": "Original summary and links only; no images, source text or datasets republished.",
+      "status": "newly discovered forthcoming listing"
+    },
+    {
+      "name": "AIMAIMOKO: Atelier Zo A to Z",
+      "start": "2027-01-14",
+      "end": "2027-03-21",
+      "country": "Japan",
+      "url": "https://info.jp.toto.com/gallerma/ex270114/top/index_e.htm",
+      "evidence": "TOTO GALLERY·MA official English and Japanese exhibition pages https://info.jp.toto.com/gallerma/ex270114/top/index.htm; verified 2026-12-08. Original summary and source links only.",
+      "access": "Free TOTO GALLERY·MA exhibition examining Atelier Zo's architecture through projects in Japan and Taiwan, including schools, civic buildings and public landscapes. Drawings, photographs and design principles provide a record of regional architectural practice. Related Japanese-language lecture takes place February 5.",
+      "rights": "Original summary and links only; no images, source text or datasets republished.",
+      "status": "newly discovered forthcoming listing"
+    },
+    {
+      "name": "Atelier Zo Lecture: AIMAIMOKO: Atelier Zo A to Z",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "country": "Japan",
+      "url": "https://info.jp.toto.com/gallerma/ex270114/top/index.htm",
+      "evidence": "TOTO GALLERY·MA Japanese event details and English lecture calendar https://info.jp.toto.com/gallerma/lec_list_coming_e.htm; verified 2026-12-08. Original summary and source links only.",
+      "access": "Public lecture connected with TOTO GALLERY·MA's Atelier Zo exhibition at Kenchiku Kaikan Hall, 17:30 to 19:30 local time. Japanese only; free with advance application by January 24, with a lottery if oversubscribed. The Japanese organizer page confirms applications are open.",
+      "rights": "Original summary and links only; no images, source text or datasets republished.",
+      "status": "newly discovered forthcoming listing"
+    },
+    {
+      "name": "ルネ・ラリック展（仮称） / René Lalique Exhibition (working title)",
+      "start": "2027-07-03",
+      "end": "2027-09-12",
+      "country": "Japan",
+      "url": "https://www.teien-art-museum.ne.jp/exhibition/20270703-0912_rl/",
+      "evidence": "Tokyo Metropolitan Teien Art Museum official Japanese exhibition and October 9, 2026 program announcement; verified 2026-12-08. Original summary and source links only.",
+      "access": "Tokyo Metropolitan Teien Art Museum exhibition on Lalique's jewelry and glasswork in the context of early mass production and consumer culture. The museum plans to bring together its Lalique collection and reexamine works in the former Asaka residence. Main building and annex; title provisional and admission fee pending.",
+      "rights": "Original summary and links only; no images, source text or datasets republished.",
+      "status": "newly discovered forthcoming listing"
+    },
+    {
+      "name": "生誕130年　山名文夫　つかまえてはなさないデザイン / Ayao Yamana 130th Anniversary Exhibition",
+      "start": "2027-10-09",
+      "end": "2027-12-19",
+      "country": "Japan",
+      "url": "https://www.teien-art-museum.ne.jp/exhibition/20271009-1219_yamanaayao/",
+      "evidence": "Tokyo Metropolitan Teien Art Museum official Japanese exhibition and October 9, 2026 program announcement; verified 2026-12-08. Original summary and source links only.",
+      "access": "Tokyo Metropolitan Teien Art Museum exhibition on Ayao Yamana's advertising, packaging, magazine illustration, corporate visual identity and design education. Examines his relationships with other designers and the history of Japanese graphic communication. Main building and annex; admission fee pending.",
+      "rights": "Original summary and links only; no images, source text or datasets republished.",
+      "status": "newly discovered forthcoming listing"
+    }
+  ],
+  "archive_changes": [],
+  "updates": [],
+  "coverage": {
+    "US": {
+      "states_searched": [
+        "Michigan",
+        "New York",
+        "Wisconsin",
+        "Rhode Island"
+      ],
+      "sources": [
+        "https://center.cranbrook.edu/history-american-architecture-2027",
+        "https://cranbrookartmuseum.org/exhibition/",
+        "https://www.risd.edu/news/campus-exhibitions",
+        "https://events.umich.edu/event/152919",
+        "https://www.rit.edu/universitygallery/exhibitions/upcoming-exhibitions",
+        "https://mam.org/exhibitions/",
+        "https://www.cooperhewitt.org/exhibitions/upcoming/"
+      ],
+      "note": "Rotating state checks, not a complete 50-state review; prior full scan 2026-11-24."
+    },
+    "Europe": {
+      "sources": [
+        "https://www.mak.at/en/program/exhibitions/before_dark",
+        "https://www.mkg-hamburg.de/en/exhibitions",
+        "https://designmuseum.org/exhibitions/",
+        "https://www.helsinki.fi/en/conferences/history-design-2027",
+        "https://www.societaitalianadesign.it/en/events-communications/call-for-papers-sid-annual-conference-2027-design-intersections/",
+        "https://www.ucl.ac.uk/bartlett/architecture/digitalfutures-cdrf-2027",
+        "https://designliteracy.net/craftingdesign2027/"
+      ],
+      "note": "UK, Finland, Italy, Austria, Germany, Türkiye, Norway; repeat sources mostly already listed."
+    },
+    "Canada": [
+      "https://rgd.ca/connecting-learning/events-training/2027-design-educators-conference",
+      "https://uwaterloo.ca/canadian-design-workshop/call-proposals",
+      "https://2027.caadfutures.org/"
+    ],
+    "Asia": [
+      "https://www.teien-art-museum.ne.jp/news/20261009-2/",
+      "https://info.jp.toto.com/gallerma/schedule/index.htm",
+      "https://www.2121designsight.jp/en/program/time/",
+      "https://designliteracy.net/craftingdesign2027/",
+      "https://emergeconf.org/"
+    ],
+    "Africa": [
+      "https://arcca2027.com/",
+      "https://idsk.or.ke/interior-design-summit-2027/",
+      "https://www.designsociety.org/2095/call_for_papers_1st_international_africa_design_innovation_symposium_%E2%80%93_dakar_2027",
+      "https://guc.edu.eg/en/home/events/event_details.aspx?eventID=382"
+    ],
+    "Latin_America": [
+      "https://artesplasticasyvisuales.udec.cl/cinia",
+      "https://vinculacion.uv.cl/"
+    ],
+    "Caribbean": [
+      "https://sta.uwi.edu/news/ecalendar/event.asp?id=4821",
+      "https://www.uwi.edu/climatehub/"
+    ],
+    "Middle_East": [
+      "https://www.cud.ac.ae/events/designed-visions-of-tomorrow-the-future-human-condition"
+    ],
+    "Oceania": [
+      "https://researchthroughdesign.org/rtd-roams-2027-full-call-for-contributions-launched/",
+      "https://designweek.melbourne/theme/",
+      "https://www.rmit.edu.au/library/news/2026/oct/rdaj-proposals-17-1-2027"
+    ],
+    "gap": "No new geographic labels. Pacific island and additional Caribbean/local African and Latin American primary-source coverage remains incomplete; no qualifying new record verified in those regions today. No Saudi records added."
+  },
+  "held": [
+    {
+      "name": "ARCCA 2027 Ghana",
+      "url": "https://arcca2027.com/",
+      "reason": "Exact dates not established on reviewed organizer pages."
+    },
+    {
+      "name": "Interior Design Summit Kenya",
+      "url": "https://idsk.or.ke/interior-design-summit-2027/",
+      "reason": "2027 edition announced; dates and substantive program not established."
+    },
+    {
+      "name": "Folding – Unfolding",
+      "url": "https://www.mkg-hamburg.de/en/exhibitions",
+      "reason": "Dates in museum preview but detailed curatorial evidence pending."
+    },
+    {
+      "name": "Crafting Design Practices Bergen",
+      "url": "https://designliteracy.net/craftingdesign2027/",
+      "reason": "Invitation-only; no open call for that venue."
+    },
+    {
+      "name": "RMIT Design Archives Journal special issue",
+      "url": "https://www.rmit.edu.au/library/news/2026/oct/rdaj-proposals-17-1-2027",
+      "reason": "Submission deadline passed November 9."
+    },
+    {
+      "name": "OSAKA INTERNATIONAL ART 2027",
+      "url": "https://osaka-international-art.com/en/",
+      "reason": "Gallery-led art fair; no separate research event selected."
+    },
+    {
+      "name": "Gee resource suggestions #5 and #6",
+      "url": "https://github.com/brandiejanow/design-reservoir/issues",
+      "reason": "Official tool pages and privacy endpoint inaccessible in this run; previous provider claims not independently tested; no new resource accepted."
+    }
+  ],
+  "duplicate_examples": [
+    "SID Design Intersections and deadline",
+    "DigitalFUTURES CDRF and deadline",
+    "History by Design and deadline",
+    "Design History Society conference and deadline",
+    "Canadian Design Workshop and deadline",
+    "RTD Roams Melbourne and Tokyo",
+    "CINIA Chile",
+    "Caribbean Research Methodologies Jamaica",
+    "Dubai Design(ed) Visions of Tomorrow",
+    "ICCAUA multi-venue",
+    "Vitra Sleep",
+    "ICED27",
+    "DesignThinkers",
+    "EMERGE (existing official organizer dates supersede older society notice)"
+  ],
+  "limitations": [
+    "No complete country-by-country scan or browser functional testing; no new historical evidence selected.",
+    "Live home, calendar and archive accessible before commit; live data publication after commit must be checked separately.",
+    "No design or style changes."
+  ]
+}
