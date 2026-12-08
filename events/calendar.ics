@@ -938,6 +938,21 @@ URL:https://www.dissenyhub.barcelona/en/exhibition/vectors-digital-art-th
  ink-about-future
 END:VEVENT
 BEGIN:VEVENT
+UID:1tqkoa7@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270426
+SUMMARY:Contemporary Craft: Kobina Adusah
+LOCATION:Hamburg\, Germany
+DESCRIPTION:Announced dates\; confirm with organizer. Museum für Kunst u
+ nd Gewerbe Hamburg presents a solo museum exhibition of Ghanaian ceramic
+  artist Kobina Adusah. Large clay vessels assembled from slabs offer a s
+ tudy of material handling\, craft production and contemporary Ghanaian p
+ ractice. Current regular museum admission EUR 14\; concessions and selec
+ ted free admission periods apply.
+URL:https://www.mkg-hamburg.de/en/exhibitions/kobina-adusah
+END:VEVENT
+BEGIN:VEVENT
 UID:1mvj9n6@design-reservoir
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20261202
@@ -1241,20 +1256,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Registration deadli
 URL:https://www.njit.edu/precollege/estem-challenge
 END:VEVENT
 BEGIN:VEVENT
-UID:173s04m@design-reservoir
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:EKSIG 2027: Full Paper and Practice-Based Contribution Deadline
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. Submission deadline
-  for full papers and practice-based research contributions to DRS EKSIG 
- 2027\, Designing with Hybrid Intelligence\, at Tongji University in Shan
- ghai. Workshops have a separate December 31 deadline\; PhD consortium de
- adlines are later. No deadline hour or time zone inferred.
-URL:https://eksig2027.thedrs.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:wwsm0y@design-reservoir
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20261212
@@ -1271,6 +1272,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. International desig
  :00 Beijing time on December 12\, 2026. Entry fees not established in th
  is review.
 URL:https://bdaward.com/EN/Info/Inner/1384
+END:VEVENT
+BEGIN:VEVENT
+UID:173s04m@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:EKSIG 2027: Full Paper and Practice-Based Contribution Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Submission deadline
+  for full papers and practice-based research contributions to DRS EKSIG 
+ 2027\, Designing with Hybrid Intelligence\, at Tongji University in Shan
+ ghai. Workshops have a separate December 31 deadline\; PhD consortium de
+ adlines are later. No deadline hour or time zone inferred.
+URL:https://eksig2027.thedrs.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:14xl574@design-reservoir
@@ -1466,6 +1481,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Deadline for Englis
  27\; the organizer specifies double-blind review for full papers. No cut
  off hour is stated.
 URL:https://zemch2027.jea.org.jo/en/program
+END:VEVENT
+BEGIN:VEVENT
+UID:154slnb@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20270503
+SUMMARY:BEFORE DARK: Viennese Interior Design in the Interwar Period
+LOCATION:Vienna\, Austria
+DESCRIPTION:Announced dates\; confirm with organizer. MAK exhibition usin
+ g furniture\, domestic objects and an installation by Anna Viebrock to e
+ xamine housing policy\, social conditions and interior design in interwa
+ r Vienna. Lower Exhibition Hall. Current standard admission is EUR 18 on
+ line or EUR 19 on site\; concessions apply.
+URL:https://www.mak.at/en/program/exhibitions/before_dark
 END:VEVENT
 BEGIN:VEVENT
 UID:1bzlnee@design-reservoir
@@ -1787,6 +1816,22 @@ DESCRIPTION:Announced dates\; confirm with organizer. Deadline for resear
 URL:https://ewh.ieee.org/conf/stem/author.html
 END:VEVENT
 BEGIN:VEVENT
+UID:15zlonp@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270228
+SUMMARY:Marissa Tirone: Spatial Geographies
+LOCATION:Rochester\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Rochester Institute
+  of Technology University Gallery exhibition of drawings that assemble b
+ uilding typologies into a fictional urban plan. Plans\, sections\, grids
+  and notation connect architectural representation with public space and
+  industrial design education. James E. Booth Hall\; consult gallery hour
+ s and access information.
+URL:https://www.rit.edu/universitygallery/exhibitions/upcoming-exhibition
+ s
+END:VEVENT
+BEGIN:VEVENT
 UID:1do74ii@design-reservoir
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20270111
@@ -1832,6 +1877,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Hosted by the Unive
  sions are closed\; the organizer states registration closes December 13\
  , 2026. Fees and remote attendance were not established.
 URL:https://www.caribbeanmethodology.org/crm-conference-4
+END:VEVENT
+BEGIN:VEVENT
+UID:df5fcv@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270322
+SUMMARY:AIMAIMOKO: Atelier Zo A to Z
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Announced dates\; confirm with organizer. Free TOTO GALLERY·
+ MA exhibition examining Atelier Zo's architecture through projects in Ja
+ pan and Taiwan\, including schools\, civic buildings and public landscap
+ es. Drawings\, photographs and design principles provide a record of reg
+ ional architectural practice. Related Japanese-language lecture takes pl
+ ace February 5.
+URL:https://info.jp.toto.com/gallerma/ex270114/top/index_e.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:ygbtmy@design-reservoir
@@ -2121,6 +2181,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Rice University’s
 URL:https://moody.rice.edu/exhibitions/diana-thater
 END:VEVENT
 BEGIN:VEVENT
+UID:1isoijb@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:RGD Design Educators Conference 2027: Abstract Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Deadline at 11:59 p
+ .m. Pacific time for presentation and workshop proposals for the RGD and
+  British Columbia Institute of Technology conference. The call addresses
+  experimentation\, teaching methods and processes in design education. C
+ onference May 6 in Vancouver\; registration opens in February.
+URL:https://rgd.ca/articles/call-for-abstracts-design-educators-conferenc
+ e-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:1istbg2@design-reservoir
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20270124
@@ -2255,6 +2330,24 @@ DESCRIPTION:Announced dates\; confirm with organizer. European Council of
 URL:https://conference.eclas.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:1y9atod@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:IN:SENSE Design Award 2027: Regular Submission Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. International paid 
+ sensory design competition accepting student and general entries across 
+ object and sensation\, space and environment\, interaction and AI\, and 
+ art and research. Academic theses\, experimental concepts and research m
+ ethods are eligible. Regular entry fees are USD 40 (student) and USD 90 
+ (general)\; finalist review fees are USD 130 and USD 200 respectively\; 
+ mandatory winner packages cost USD 40 and USD 80 respectively. Deadline 
+ time zone not established. Not a peer-reviewed publication or cash-prize
+  opportunity.
+URL:https://insensedesign.com/award
+END:VEVENT
+BEGIN:VEVENT
 UID:f0y8b1@design-reservoir
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -2305,24 +2398,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of Illin
  sal is a short overview and presenter background\; selected applicants s
  ubmit materials by February 12.
 URL:https://designcenter.illinois.edu/events/SignatureEvents/UXDay27
-END:VEVENT
-BEGIN:VEVENT
-UID:1y9atod@design-reservoir
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:IN:SENSE Design Award 2027: Regular Submission Deadline
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. International paid 
- sensory design competition accepting student and general entries across 
- object and sensation\, space and environment\, interaction and AI\, and 
- art and research. Academic theses\, experimental concepts and research m
- ethods are eligible. Regular entry fees are USD 40 (student) and USD 90 
- (general)\; finalist review fees are USD 130 and USD 200 respectively\; 
- mandatory winner packages cost USD 40 and USD 80 respectively. Deadline 
- time zone not established. Not a peer-reviewed publication or cash-prize
-  opportunity.
-URL:https://insensedesign.com/award
 END:VEVENT
 BEGIN:VEVENT
 UID:1jc6ekp@design-reservoir
@@ -2403,6 +2478,22 @@ DESCRIPTION:Announced dates\; confirm with organizer. College Art Associa
 URL:https://www.collegeart.org/programs/conference/
 END:VEVENT
 BEGIN:VEVENT
+UID:1j8rki5@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270311
+SUMMARY:History of American Architecture: Cities
+LOCATION:Bloomfield Hills / Online\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Six Wednesday lectu
+ res by Cranbrook curator Kevin Adkisson examining Detroit\, Philadelphia
+ \, Chicago\, Los Angeles\, Tulsa and New York through urban plans\, buil
+ ding types\, local economies and architectural history. Noon virtual or 
+ evening in-person/virtual sessions\; advance registration for the series
+  is USD 85 adults\, USD 25 full-time students\, free for Cranbrook stude
+ nts. Eligible for AIA continuing education credits.
+URL:https://center.cranbrook.edu/history-american-architecture-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:qjnka8@design-reservoir
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20270204
@@ -2416,6 +2507,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Twentieth Design So
  line announced for November 2026.
 URL:https://www.designsociety.org/2066/join_the_20th_design_theory_paris_
  workshop_2027
+END:VEVENT
+BEGIN:VEVENT
+UID:1hw5n8d@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Atelier Zo Lecture: AIMAIMOKO: Atelier Zo A to Z
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Announced dates\; confirm with organizer. Public lecture conn
+ ected with TOTO GALLERY·MA's Atelier Zo exhibition at Kenchiku Kaikan H
+ all\, 17:30 to 19:30 local time. Japanese only\; free with advance appli
+ cation by January 24\, with a lottery if oversubscribed. The Japanese or
+ ganizer page confirms applications are open.
+URL:https://info.jp.toto.com/gallerma/ex270114/top/index.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:pnoc8h@design-reservoir
@@ -2520,6 +2625,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Chelsea College of
   undergo anonymized committee review.
 URL:https://www.arts.ac.uk/colleges/chelsea-college-of-arts/research-at-c
  helsea/veiling-unveiling-design-conference
+END:VEVENT
+BEGIN:VEVENT
+UID:1cxwzlb@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Crafting Design Practices 2027: Submission Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Shared deadline for
+  the public Istanbul and Nanjing meetings. The organizer accepts researc
+ h papers\, case studies\, workshops and visual papers according to track
+ . Topics include design literacy\, assessment\, interfaces and biodesign
+  education. Bergen's related workshop is invitation-only. Check track an
+ d submission requirements on the official site.
+URL:https://designliteracy.net/craftingdesign2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:6d7as1@design-reservoir
@@ -3167,6 +3287,20 @@ URL:https://www.ur.edu.pl/pl/konferencje/urban-plantscapes-cities-working
  -landscape-and-botanical-life/call-for-papers
 END:VEVENT
 BEGIN:VEVENT
+UID:ap5ivq@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20271012
+SUMMARY:Olga de Amaral: Weaving the Infinite
+LOCATION:New York\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Cooper Hewitt and P
+ ulitzer Arts Foundation exhibition tracing the Colombian artist's experi
+ ments with fiber\, scale and technique\, including furnishings and cloth
+ ing produced by Telas Amaral. The New York presentation follows the St. 
+ Louis venue\; consult the museum for admission.
+URL:https://www.cooperhewitt.org/exhibitions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
 UID:2vwx86@design-reservoir
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20270406
@@ -3626,6 +3760,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Annual internationa
  terclasses and exhibitions. Paid workshops are separate from the main fe
  stival pass.
 URL:https://www.offf.barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:1hoqiay@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:RGD Design Educators Conference 2027: Work in Progress
+LOCATION:Vancouver\, Canada
+DESCRIPTION:Announced dates\; confirm with organizer. Association of Regi
+ stered Graphic Designers and British Columbia Institute of Technology me
+ eting for educators and researchers on experimentation\, classroom metho
+ ds and creative processes. BCIT Downtown Campus\; registration opens Feb
+ ruary 2027. Fees and remote participation are not yet stated.
+URL:https://rgd.ca/connecting-learning/events-training/2027-design-educat
+ ors-conference
 END:VEVENT
 BEGIN:VEVENT
 UID:1lvifmi@design-reservoir
@@ -4122,6 +4271,22 @@ DESCRIPTION:Announced dates\; confirm with organizer. Second stage of the
 URL:https://www.heritageresearch-hub.eu/call/rch-2027-call/
 END:VEVENT
 BEGIN:VEVENT
+UID:1x505vb@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20280228
+SUMMARY:Harry Bertoia: Void and Matter
+LOCATION:Bloomfield Hills\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Cranbrook Art Museu
+ m survey of Bertoia's wire furniture\, jewelry\, monoprints\, metal scul
+ pture and sound-producing works. The exhibition marks 90 years since his
+  arrival at Cranbrook Academy of Art and examines his work across indust
+ rial design\, metalsmithing and art. Museum admission applies\; consult 
+ current rates.
+URL:https://cranbrookartmuseum.org/exhibition/harry-bertoia-void-and-matt
+ er/
+END:VEVENT
+BEGIN:VEVENT
 UID:1ipxyly@design-reservoir
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20270625
@@ -4212,6 +4377,22 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of Rzesz
  s 800 PLN\; online speakers pay 370 PLN. Accommodation is separate.
 URL:https://www.ur.edu.pl/pl/konferencje/urban-plantscapes-cities-working
  -landscape-and-botanical-life/call-for-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:xt4dtx@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270913
+SUMMARY:ルネ・ラリック展（仮称） / René Lalique Exhibition (
+ working title)
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Announced dates\; confirm with organizer. Tokyo Metropolitan 
+ Teien Art Museum exhibition on Lalique's jewelry and glasswork in the co
+ ntext of early mass production and consumer culture. The museum plans to
+  bring together its Lalique collection and reexamine works in the former
+  Asaka residence. Main building and annex\; title provisional and admiss
+ ion fee pending.
+URL:https://www.teien-art-museum.ne.jp/exhibition/20270703-0912_rl/
 END:VEVENT
 BEGIN:VEVENT
 UID:13stck0@design-reservoir
@@ -4529,6 +4710,22 @@ DESCRIPTION:Announced dates\; confirm with organizer. Citywide festival s
 URL:https://atlantadesignfestival.net/
 END:VEVENT
 BEGIN:VEVENT
+UID:11hpe03@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271002
+SUMMARY:Crafting Design Practices 2027: Crafting Design Literacy in Actio
+ n
+LOCATION:Istanbul\, Türkiye
+DESCRIPTION:Announced dates\; confirm with organizer. Three-day universit
+ y-hosted conference at Özyeğin University on design literacy across ge
+ neral education\, ecological literacy\, interfaces\, computation and pro
+ fessional practice. Research papers\, cases\, visual contributions and w
+ orkshops are accepted according to track. Shared submission deadline Feb
+ ruary 15\; consult organizer fee and registration information.
+URL:https://designliteracy.net/craftingdesign2027/about/
+END:VEVENT
+BEGIN:VEVENT
 UID:vf1k7r@design-reservoir
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20270929
@@ -4557,6 +4754,23 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of Burgo
  tablished.
 URL:https://www.ubu.es/te-interesa/xviii-congreso-internacional-de-expres
  ion-grafica-aplicada-la-edificacion-apega-2027-envio-de-resumenes
+END:VEVENT
+BEGIN:VEVENT
+UID:45bdeu@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271220
+SUMMARY:生誕130年　山名文夫　つかまえてはなさないデ
+ ザイン / Ayao Yamana 130th Anniversary Exhibition
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Announced dates\; confirm with organizer. Tokyo Metropolitan 
+ Teien Art Museum exhibition on Ayao Yamana's advertising\, packaging\, m
+ agazine illustration\, corporate visual identity and design education. E
+ xamines his relationships with other designers and the history of Japane
+ se graphic communication. Main building and annex\; admission fee pendin
+ g.
+URL:https://www.teien-art-museum.ne.jp/exhibition/20271009-1219_yamanaaya
+ o/
 END:VEVENT
 BEGIN:VEVENT
 UID:2376z3@design-reservoir
@@ -4633,6 +4847,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. International Assoc
  \, registration fees and program details have not yet been published on 
  this page.
 URL:https://iasdr.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:ei4761@design-reservoir
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+SUMMARY:Crafting Design Practices 2027: Crafting Innovative Design Educat
+ ion and Practices
+LOCATION:Nanjing\, China
+DESCRIPTION:Announced dates\; confirm with organizer. Three-day conferenc
+ e hosted by Nanjing University of the Arts examining assessment\, design
+  literacy across cultures\, biodesign and educational practice. Research
+  papers\, case studies and workshops vary by track. Shared submission de
+ adline February 15\; consult organizer fee and registration information.
+URL:https://designliteracy.net/craftingdesign2027/about/
 END:VEVENT
 BEGIN:VEVENT
 UID:12aec4m@design-reservoir
