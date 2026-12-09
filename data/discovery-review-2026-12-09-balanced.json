@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-09",
+  "baseline": {
+    "active": 323,
+    "archive": 264,
+    "design_weeks": 83,
+    "resources": 615,
+    "distinct_country_territory_labels": 147,
+    "active_country_labels": 83,
+    "archive_country_labels": 115,
+    "design_week_country_labels": 50
+  },
+  "result_counts": {
+    "data/events.csv": 330,
+    "data/events-archive.csv": 264,
+    "data/design-weeks.csv": 83,
+    "data/resources.csv": 615
+  },
+  "country_labels": 147,
+  "commits": [
+    "69333ad95c5a2e25271fbf371b573ff90df7c74f",
+    "93c8ed8739ca1a35dd3c1d8f3408a237971f7a34"
+  ],
+  "additions": [
+    {
+      "name": "ACM DIS 2027: Paper and Pictorial Title and Abstract Deadline",
+      "start": "2027-01-11",
+      "end": "2027-01-11",
+      "country": "Online",
+      "url": "https://dis.acm.org/2027/contributing/",
+      "evidence": "ACM DIS official contribution schedule; verified 2026-12-09; dates provisional",
+      "access_and_context": "Provisional deadline for titles and abstracts ahead of the January 18 full paper and pictorial submission at the ACM Designing Interactive Systems conference in Stockholm. Check the individual track instructions and deadline updates before submitting.",
+      "status": "provisional organizer deadline",
+      "rights": "Original metadata summary and links only. No source images, text or datasets republished."
+    },
+    {
+      "name": "ACM DIS 2027: Full Paper and Pictorial Deadline",
+      "start": "2027-01-18",
+      "end": "2027-01-18",
+      "country": "Online",
+      "url": "https://dis.acm.org/2027/contributing/",
+      "evidence": "ACM DIS official contribution schedule; verified 2026-12-09; dates provisional",
+      "access_and_context": "Provisional full paper and pictorial submission deadline for ACM Designing Interactive Systems. The call concerns interactive technologies, embodied experience and critical design research. Initial title and abstract due January 11; consult track-specific requirements.",
+      "status": "provisional organizer deadline",
+      "rights": "Original metadata summary and links only. No source images, text or datasets republished."
+    },
+    {
+      "name": "SIGGRAPH 2027: Art Papers Submission Deadline",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "country": "Online",
+      "url": "https://s2027.siggraph.org/program/art-papers/",
+      "evidence": "ACM SIGGRAPH official Art Papers call and submissions index https://s2027.siggraph.org/submit-to-siggraph/; verified 2026-12-09 using indexed organizer text; direct page challenged browser",
+      "access_and_context": "ACM SIGGRAPH call for anonymized long and short papers on computational art, methods, creative technology, history and critical studies. Deadline 22:00 UTC. Accepted authors must arrange necessary rights and present in Anaheim with Enhanced registration or above; consult publication terms.",
+      "status": "newly discovered forthcoming listing",
+      "rights": "Original metadata summary and links only. No source images, text or datasets republished."
+    },
+    {
+      "name": "Paul R. Williams: From Archive to Exhibition",
+      "start": "2027-02-15",
+      "end": "2027-02-15",
+      "country": "United States",
+      "url": "https://www.getty.edu/calendar/paul-r-williams-from-archive-to-exhibition-at-palm-springs-museum-of-art/",
+      "evidence": "Getty official event calendar; dates, venue and admission reviewed 2026-12-09",
+      "access_and_context": "Getty Research Institute, LACMA and USC Fisher Museum curators discuss archival discoveries and three exhibitions on architect Paul R. Williams. Annenberg Theater, Palm Springs Art Museum, 5:30 p.m. during Modernism Week. Talk USD 20; talk and reception USD 100.",
+      "status": "newly discovered forthcoming listing",
+      "rights": "Original metadata summary and links only. No source images, text or datasets republished."
+    },
+    {
+      "name": "Design Forge 2027: Cultivation",
+      "start": "2027-03-24",
+      "end": "2027-03-25",
+      "country": "United States",
+      "url": "https://www.elon.edu/u/design-thinking/design-forge/",
+      "evidence": "Elon University official Center for Design Thinking schedule; reviewed 2026-12-09",
+      "access_and_context": "Elon University Center for Design Thinking convening for educators and practitioners examining design pedagogy, intergenerational knowledge and resilient social systems. Hybrid participation; online registration is open with limited spaces. An additional writing fellowship is scheduled March 26. Fees not established.",
+      "status": "newly discovered forthcoming listing",
+      "rights": "Original metadata summary and links only. No source images, text or datasets republished."
+    },
+    {
+      "name": "SIGGRAPH 2027",
+      "start": "2027-08-08",
+      "end": "2027-08-12",
+      "country": "United States",
+      "url": "https://s2027.siggraph.org/",
+      "evidence": "ACM SIGGRAPH official conference and Art Papers pages; verified 2026-12-09",
+      "access_and_context": "ACM SIGGRAPH conference on computer graphics and interactive techniques, including research papers, computational art, robotics and immersive media. Anaheim Convention Center. Art Papers due January 19; registration fees and detailed session schedule should be checked with the organizer.",
+      "status": "newly discovered forthcoming listing",
+      "rights": "Original metadata summary and links only. No source images, text or datasets republished."
+    },
+    {
+      "name": "World Design Congress Seoul 2027",
+      "start": "2027-09-22",
+      "end": "2027-09-25",
+      "country": "South Korea",
+      "url": "https://wdo.org/programmes/world-design-congress/35worlddesigncongress/",
+      "evidence": "WDO official congress page and host program https://worlddesigncongress2027seoul.com/program-overview/; verified 2026-12-09",
+      "access_and_context": "World Design Organization and Seoul Design Foundation congress at Dongdaemun Design Plaza, with a research and education forum, two days of international design conference sessions and the WDO General Assembly. Forum program includes future design education and AI. Detailed speakers and registration fees pending.",
+      "status": "newly discovered forthcoming listing",
+      "rights": "Original metadata summary and links only. No source images, text or datasets republished."
+    }
+  ],
+  "updated": [
+    {
+      "name": "Munich Creative Business Week",
+      "url": "https://www.mcbw.de/en/",
+      "change": "Existing recurring record updated from unannounced dates to May 10–16, 2027; official organizer replaces secondary URL."
+    }
+  ],
+  "archived": [],
+  "coverage": {
+    "US": {
+      "states_with_retrieved_primary_sources": [
+        "California",
+        "Colorado",
+        "Pennsylvania",
+        "Texas",
+        "North Carolina"
+      ],
+      "sources": [
+        "https://www.getty.edu/calendar/paul-r-williams-from-archive-to-exhibition-at-palm-springs-museum-of-art/",
+        "https://www.denverartmuseum.org/en/exhibitions",
+        "https://arts.psu.edu/academics/stuckeman-school/symposium-2027",
+        "https://www.uta.edu/academics/schools-colleges/cappa/news-events/cappa-forum",
+        "https://www.elon.edu/u/design-thinking/design-forge/",
+        "https://s2027.siggraph.org/",
+        "https://www.nycxdesign.org/festival"
+      ],
+      "note": "Rotating scan, not all states."
+    },
+    "Europe": [
+      "https://dis.acm.org/2027/contributing/",
+      "https://www.mcbw.de/en/",
+      "https://designmuseum.org/exhibitions",
+      "https://www.helsinki.fi/en/conferences/history-design-2027",
+      "https://www.design-museum.de/en/exhibitions/preview.html",
+      "https://www.ucl.ac.uk/bartlett/architecture/digitalfutures-cdrf-2027",
+      "https://www.societaitalianadesign.it/en/events-communications/sid-annual-conferences/call-for-papers-sid-annual-conference-2027-design-intersections/"
+    ],
+    "Asia": [
+      "https://wdo.org/programmes/world-design-congress/35worlddesigncongress/",
+      "https://sdb.designsingapore.org/",
+      "https://panasonic.co.jp/ew/museum/topics/",
+      "https://www.2121designsight.jp/en/program/time/"
+    ],
+    "Canada": [
+      "https://interiordesignshow.com/toronto/",
+      "https://int.design/en/expo-design/"
+    ],
+    "Oceania": [
+      "https://www.ngv.vic.gov.au/explore/collection/design-architecture/",
+      "https://adnz.org.nz/iCore/Events/Event_display.aspx?EventKey=CON271027",
+      "https://nzdesignweek.com/global-design-conference/"
+    ],
+    "Africa": [
+      "https://www.guc.edu.eg/en/home/events/event_details.aspx?eventID=382",
+      "https://www.africanpublicspaces.org/ifla-africa-2027-conference-call-for-papers/"
+    ],
+    "Caribbean": [
+      "https://sta.uwi.edu/news/ecalendar/event.asp?id=4821",
+      "https://www.uwi.edu/climatehub/"
+    ],
+    "Latin_America": [
+      "https://diseno.uc.cl/2026/10/conferencia-internacional-design-principles-practices-abre-convocatoria-2027/"
+    ],
+    "Middle_East": [
+      "https://omandesignandbuildweek.com/",
+      "https://idfoman.com/",
+      "https://www.cud.ac.ae/events/designed-visions-of-tomorrow-the-future-human-condition"
+    ],
+    "gaps": "No new geographic labels. Dedicated searches for Pacific islands, Ecuador and Bahrain did not return a qualifying primary event. Africa and Latin America source depth remains limited."
+  },
+  "held": [
+    {
+      "name": "UTA CAPPA Forum",
+      "url": "https://www.uta.edu/academics/schools-colleges/cappa/news-events/cappa-forum",
+      "reason": "Public registration and access not established; expired proposal call."
+    },
+    {
+      "name": "IFLA Africa 2027",
+      "url": "https://www.africanpublicspaces.org/ifla-africa-2027-conference-call-for-papers/",
+      "reason": "Further confirmation from organizing association needed; abstract deadline passed."
+    },
+    {
+      "name": "New Zealand Architectural Design Conference",
+      "url": "https://adnz.org.nz/iCore/Events/Event_display.aspx?EventKey=CON271027",
+      "reason": "Save-the-date only; precise research content pending."
+    },
+    {
+      "name": "Panasonic Shiodome Museum 2027 exhibitions",
+      "url": "https://panasonic.co.jp/ew/museum/topics/",
+      "reason": "Detailed curatorial and admission information pending."
+    },
+    {
+      "name": "Space Is the Place",
+      "url": "https://www.denverartmuseum.org/en/exhibitions/space-place",
+      "reason": "On view; full opening date not confirmed."
+    }
+  ],
+  "excluded": [
+    "Oman construction and interiors trade fairs; sales-led; substantive current educational programs not established.",
+    "IDS Toronto and Expo Design Quebec; commercial trade show focus; no separate research event verified.",
+    "Saudi listings not added."
+  ],
+  "submissions": [
+    {
+      "issue": 5,
+      "status": "held open",
+      "comment_id": 7553009312
+    },
+    {
+      "issue": 6,
+      "status": "held open",
+      "comment_id": 7553010791
+    }
+  ],
+  "validation": {
+    "malformed": [],
+    "live_before_edits": "Homepage, calendar and archive accessible; homepage showed 698 resources."
+  }
+}
