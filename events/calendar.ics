@@ -520,21 +520,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Milwaukee Art Museu
 URL:https://mam.org/exhibitions/the-shakers/
 END:VEVENT
 BEGIN:VEVENT
-UID:2hsnk9@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20260926
-DTEND;VALUE=DATE:20270503
-SUMMARY:Challenging Masterpieces: Art and Identity in American Furniture
-LOCATION:Winterthur\, United States
-DESCRIPTION:Announced dates\; confirm with organizer. Winterthur exhibiti
- on using furniture\, construction details and material choices to examin
- e craftsmanship and the history of collecting. The presentation asks how
-  museums and collectors have defined a masterpiece and whose work those 
- judgments have excluded. Included with general admission.
-URL:https://www.winterthur.org/challenging-masterpieces-art-and-identity-
- in-american-furniture/
-END:VEVENT
-BEGIN:VEVENT
 UID:d25uio@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260926
@@ -550,6 +535,21 @@ URL:https://www.design-museum.de/en/exhibitions/detailpages/geoffrey-bawa
  .html
 END:VEVENT
 BEGIN:VEVENT
+UID:2hsnk9@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20270503
+SUMMARY:Challenging Masterpieces: Art and Identity in American Furniture
+LOCATION:Winterthur\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Winterthur exhibiti
+ on using furniture\, construction details and material choices to examin
+ e craftsmanship and the history of collecting. The presentation asks how
+  museums and collectors have defined a masterpiece and whose work those 
+ judgments have excluded. Included with general admission.
+URL:https://www.winterthur.org/challenging-masterpieces-art-and-identity-
+ in-american-furniture/
+END:VEVENT
+BEGIN:VEVENT
 UID:fmx4py@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260927
@@ -561,21 +561,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. MoMA exhibition of
   of data and information. The street-level gallery is free to visit\; th
  e collection includes recently acquired examples.
 URL:https://press.moma.org/exhibition/fulldisclosure/
-END:VEVENT
-BEGIN:VEVENT
-UID:dnjtx9@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261002
-DTEND;VALUE=DATE:20270907
-SUMMARY:Anthony James: 80″ Truncated Triangular Trapezohedron
-LOCATION:Oklahoma City\, United States
-DESCRIPTION:Announced dates\; confirm with organizer. Oklahoma Contempora
- ry installation using mirror-polished steel\, glass and LEDs to examine 
- geometry\, repetition and visual perception. The work draws on Dürer’
- s geometric solid and the artist’s investigations of Platonic and Arch
- imedean forms. Free public admission.
-URL:https://oklahomacontemporary.org/exhibition/anthony-james-truncated-t
- riangular-trapezohedron/
 END:VEVENT
 BEGIN:VEVENT
 UID:1g5z6rq@design-reservoir
@@ -593,6 +578,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Institute of Contem
 URL:https://meca.edu/ica/dear-data/
 END:VEVENT
 BEGIN:VEVENT
+UID:dnjtx9@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20270907
+SUMMARY:Anthony James: 80″ Truncated Triangular Trapezohedron
+LOCATION:Oklahoma City\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Oklahoma Contempora
+ ry installation using mirror-polished steel\, glass and LEDs to examine 
+ geometry\, repetition and visual perception. The work draws on Dürer’
+ s geometric solid and the artist’s investigations of Platonic and Arch
+ imedean forms. Free public admission.
+URL:https://oklahomacontemporary.org/exhibition/anthony-james-truncated-t
+ riangular-trapezohedron/
+END:VEVENT
+BEGIN:VEVENT
 UID:1sfv1sr@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261009
@@ -608,19 +608,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Anchorage Museum ex
 URL:https://www.anchoragemuseum.org/exhibits/faux-flora/
 END:VEVENT
 BEGIN:VEVENT
-UID:1pxofx@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20270412
-SUMMARY:INNER CHILD: Playing with Design
-LOCATION:Gustavsberg\, Sweden
-DESCRIPTION:Announced dates\; confirm with organizer. Artipelag exhibitio
- n bringing together more than 100 artists and designers to examine play\
- , imagination and experimentation with material and form.
-URL:https://artipelag.se/en/whats-on/exhibition/inner-child-playing-with-
- design/
-END:VEVENT
-BEGIN:VEVENT
 UID:tpwywq@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261010
@@ -633,6 +620,19 @@ DESCRIPTION:Announced dates\; confirm with organizer. Museum of the Movin
  anoramic and long-exposure images document cinema architecture\, drive-i
  ns\, projection work and the cultural use of screening spaces.
 URL:https://movingimage.org/event/seeing-the-cinema/
+END:VEVENT
+BEGIN:VEVENT
+UID:1pxofx@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20270412
+SUMMARY:INNER CHILD: Playing with Design
+LOCATION:Gustavsberg\, Sweden
+DESCRIPTION:Announced dates\; confirm with organizer. Artipelag exhibitio
+ n bringing together more than 100 artists and designers to examine play\
+ , imagination and experimentation with material and form.
+URL:https://artipelag.se/en/whats-on/exhibition/inner-child-playing-with-
+ design/
 END:VEVENT
 BEGIN:VEVENT
 UID:1ufytar@design-reservoir
@@ -682,6 +682,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. SITE SANTA FE exhib
 URL:https://www.sitesantafe.org/en/exhibitions/larry-bell-improvisations/
 END:VEVENT
 BEGIN:VEVENT
+UID:1wr9w4p@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20270118
+SUMMARY:SHAPES - Beyond Geometry
+LOCATION:Luxembourg City\, Luxembourg
+DESCRIPTION:Announced dates\; confirm with organizer. Cercle Cité exhibi
+ tion in the Ratskeller with mathematics departments at the universities 
+ of Luxembourg and Fribourg. Geometric abstraction\, algorithms\, natural
+  structures and perception are explored through art and mathematical inq
+ uiry. Free admission and regular guided tours\; holiday closures apply.
+URL:https://cerclecite.lu/en/event/shapes-beyond-geometry
+END:VEVENT
+BEGIN:VEVENT
 UID:c82l93@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261016
@@ -696,20 +710,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Hirshhorn Museum ex
  ation within visual art and design.
 URL:https://hirshhorn.si.edu/exhibitions/carlotta-corpron-light-is-a-plas
  tic-medium/
-END:VEVENT
-BEGIN:VEVENT
-UID:1wr9w4p@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20270118
-SUMMARY:SHAPES - Beyond Geometry
-LOCATION:Luxembourg City\, Luxembourg
-DESCRIPTION:Announced dates\; confirm with organizer. Cercle Cité exhibi
- tion in the Ratskeller with mathematics departments at the universities 
- of Luxembourg and Fribourg. Geometric abstraction\, algorithms\, natural
-  structures and perception are explored through art and mathematical inq
- uiry. Free admission and regular guided tours\; holiday closures apply.
-URL:https://cerclecite.lu/en/event/shapes-beyond-geometry
 END:VEVENT
 BEGIN:VEVENT
 UID:1g3w2ix@design-reservoir
@@ -744,21 +744,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Cranbrook Art Museu
 URL:https://cranbrookartmuseum.org/exhibition/the-world-of-anna-sui/
 END:VEVENT
 BEGIN:VEVENT
-UID:1adcvug@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20271108
-SUMMARY:New Work: Raven Chacon
-LOCATION:San Francisco\, United States
-DESCRIPTION:Announced dates\; confirm with organizer. SFMOMA commission l
- inking archival film\, electronic sound\, topographical drawing and spec
- ulative fiction. Chacon combines Diné perspectives with images from the
-  Prelinger Archives to examine colonial representation and relationships
-  between terrestrial and imagined worlds. Floor 6\; included with genera
- l admission.
-URL:https://www.sfmoma.org/exhibition/new-work-raven-chacon/
-END:VEVENT
-BEGIN:VEVENT
 UID:18js9mj@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261024
@@ -772,6 +757,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Multimedia exhibiti
  sky and the Nukus museum. Ticketed\; price not verified.
 URL:https://www.acdf.uz/index.php/en/news/savitskys-diaries-old-and-new-e
  xhibition-opens-in-tashkent
+END:VEVENT
+BEGIN:VEVENT
+UID:1adcvug@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20271108
+SUMMARY:New Work: Raven Chacon
+LOCATION:San Francisco\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. SFMOMA commission l
+ inking archival film\, electronic sound\, topographical drawing and spec
+ ulative fiction. Chacon combines Diné perspectives with images from the
+  Prelinger Archives to examine colonial representation and relationships
+  between terrestrial and imagined worlds. Floor 6\; included with genera
+ l admission.
+URL:https://www.sfmoma.org/exhibition/new-work-raven-chacon/
 END:VEVENT
 BEGIN:VEVENT
 UID:1iwfxw5@design-reservoir
@@ -857,6 +857,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Senegal's 16th bien
 URL:https://biennaledakar.org/visiter/
 END:VEVENT
 BEGIN:VEVENT
+UID:1t6yi37@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20270125
+SUMMARY:Glow at the Exploratorium
+LOCATION:San Francisco\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Exploratorium exhib
+ ition combining light art\, perception and interactive engineering\, wit
+ h works using lenses\, LEDs\, motors\, mirrors and fluid systems. Includ
+ es Tinkering Studio light-painting and shadow activities. At Pier 15\; i
+ ncluded with museum admission. The museum is closed November 26.
+URL:https://www.exploratorium.edu/visit/calendar/glow
+END:VEVENT
+BEGIN:VEVENT
 UID:n3bwe9@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261119
@@ -872,20 +886,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Namibian Arts Assoc
  ld be checked with NAA.
 URL:https://www.naa.na/event-details/developed-vocabularies-adp-artists-2
  026-group-exhibition
-END:VEVENT
-BEGIN:VEVENT
-UID:1t6yi37@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20270125
-SUMMARY:Glow at the Exploratorium
-LOCATION:San Francisco\, United States
-DESCRIPTION:Announced dates\; confirm with organizer. Exploratorium exhib
- ition combining light art\, perception and interactive engineering\, wit
- h works using lenses\, LEDs\, motors\, mirrors and fluid systems. Includ
- es Tinkering Studio light-painting and shadow activities. At Pier 15\; i
- ncluded with museum admission. The museum is closed November 26.
-URL:https://www.exploratorium.edu/visit/calendar/glow
 END:VEVENT
 BEGIN:VEVENT
 UID:s8wr4u@design-reservoir
@@ -1014,33 +1014,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Online interactive
 URL:https://biomimicry.org/events/
 END:VEVENT
 BEGIN:VEVENT
-UID:1qs3o1f@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261212
-SUMMARY:HWWE 2026: Humanizing Work and Work Environment
-LOCATION:Dehradun\, India
-DESCRIPTION:Announced dates\; confirm with organizer. Indian Society of E
- rgonomics research conference hosted by UPES School of Design at its Bid
- holi campus\, Dehradun\, December 9-11\, 2026. The 2026 theme\, Converge
- nce\, examines human-AI work systems\, occupational ergonomics and wellb
- eing\, design in informal economies\, resilient buildings\, organization
- al cultures\, and climate-related behavior. Announced keynote speakers i
- nclude Gjoko Muratovski\, Andrew Thatcher\, Mick Abbott\, Acran Salmen-N
- avarro and Suresh Sethi. Includes peer-reviewed research presentations\,
-  panels and workshops\, but the detailed agenda remains tentative. In-pe
- rson attendance is described\; no remote-access option verified. Organiz
- er fee table lists foreign academic/industry delegates USD 500\, foreign
-  students USD 290\, Indian academic delegates INR 11\,000 and Indian stu
- dents INR 4\,000. The organizer states that 18% GST applies except to UP
- ES participants. Registration is linked on the official UPES conference 
- page\; current ticket availability not independently confirmed. Springer
-  proceedings and Scopus indexing are organizer publication plans\, not c
- onfirmed published volumes\; advertised 300 abstracts and 200 delegates 
- were not independently audited.
-URL:https://www.upes.ac.in/humanizing-work-and-work-environment
-END:VEVENT
-BEGIN:VEVENT
 UID:40chyt@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
@@ -1089,19 +1062,31 @@ URL:https://www.tcd.ie/engineering/news/2026/trinity-symposium-to-explore
  -the-environmental-social-and-cultural-dimensions-of-quantum-technology/
 END:VEVENT
 BEGIN:VEVENT
-UID:12ckq41@design-reservoir
+UID:1qs3o1f@design-reservoir
 DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261212
-SUMMARY:ADIC 2026: The 3rd Asia Design and Innovation Conference
-LOCATION:Shanghai\, China
-DESCRIPTION:Announced dates\; confirm with organizer. Tongji University c
- onference on the role of design in science\, education\, systems\, susta
- inability and AI. In person at the College of Design and Innovation. Pub
- lished registration period ended November 30\; regular fees USD 200 for 
- Design Society members or 250 for nonmembers\, student rates 100 or 120.
-  Late access unconfirmed.
-URL:https://adic.tongji.edu.cn/
+SUMMARY:HWWE 2026: Humanizing Work and Work Environment
+LOCATION:Dehradun\, India
+DESCRIPTION:Announced dates\; confirm with organizer. Indian Society of E
+ rgonomics research conference hosted by UPES School of Design at its Bid
+ holi campus\, Dehradun\, December 9-11\, 2026. The 2026 theme\, Converge
+ nce\, examines human-AI work systems\, occupational ergonomics and wellb
+ eing\, design in informal economies\, resilient buildings\, organization
+ al cultures\, and climate-related behavior. Announced keynote speakers i
+ nclude Gjoko Muratovski\, Andrew Thatcher\, Mick Abbott\, Acran Salmen-N
+ avarro and Suresh Sethi. Includes peer-reviewed research presentations\,
+  panels and workshops\, but the detailed agenda remains tentative. In-pe
+ rson attendance is described\; no remote-access option verified. Organiz
+ er fee table lists foreign academic/industry delegates USD 500\, foreign
+  students USD 290\, Indian academic delegates INR 11\,000 and Indian stu
+ dents INR 4\,000. The organizer states that 18% GST applies except to UP
+ ES participants. Registration is linked on the official UPES conference 
+ page\; current ticket availability not independently confirmed. Springer
+  proceedings and Scopus indexing are organizer publication plans\, not c
+ onfirmed published volumes\; advertised 300 abstracts and 200 delegates 
+ were not independently audited.
+URL:https://www.upes.ac.in/humanizing-work-and-work-environment
 END:VEVENT
 BEGIN:VEVENT
 UID:1g8lkga@design-reservoir
@@ -1118,22 +1103,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Disseny Hub Barcelo
  10:00–12:30 local time\; free with advance registration and limited pl
  aces.
 URL:https://www.dissenyhub.barcelona/en/node/7776
-END:VEVENT
-BEGIN:VEVENT
-UID:1d0u56f@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20270111
-SUMMARY:Biennale Internationale de Casablanca 2026: Fabriquer l'Impossibl
- e
-LOCATION:Essaouira\, Morocco
-DESCRIPTION:Announced dates\; confirm with organizer. Sixth edition of th
- e Biennale Internationale de Casablanca\, exceptionally staged in Essaou
- ira. Curated contemporary art across heritage sites and the Ifitry artis
- ts' residency\, exploring ecology\, memory\, identity and creative exper
- imentation\; organizer announces over 80 Moroccan and international arti
- sts.
-URL:https://www.biennalecasablanca.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:wgzmej@design-reservoir
@@ -1166,6 +1135,21 @@ URL:https://informalscience.org/event/nsf-stem-k-12-funding-for-informal-
  stem-education/
 END:VEVENT
 BEGIN:VEVENT
+UID:12ckq41@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261212
+SUMMARY:ADIC 2026: The 3rd Asia Design and Innovation Conference
+LOCATION:Shanghai\, China
+DESCRIPTION:Announced dates\; confirm with organizer. Tongji University c
+ onference on the role of design in science\, education\, systems\, susta
+ inability and AI. In person at the College of Design and Innovation. Pub
+ lished registration period ended November 30\; regular fees USD 200 for 
+ Design Society members or 250 for nonmembers\, student rates 100 or 120.
+  Late access unconfirmed.
+URL:https://adic.tongji.edu.cn/
+END:VEVENT
+BEGIN:VEVENT
 UID:14fekv3@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261210
@@ -1179,6 +1163,22 @@ DESCRIPTION:Announced dates\; confirm with organizer. Architects' Resourc
  climate-positive design and AI. Abstract deadline 23 November 2026\; ful
  l-paper deadline 1 December.
 URL:https://taric.thearchitectsresourcery.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:1d0u56f@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20270111
+SUMMARY:Biennale Internationale de Casablanca 2026: Fabriquer l'Impossibl
+ e
+LOCATION:Essaouira\, Morocco
+DESCRIPTION:Announced dates\; confirm with organizer. Sixth edition of th
+ e Biennale Internationale de Casablanca\, exceptionally staged in Essaou
+ ira. Curated contemporary art across heritage sites and the Ifitry artis
+ ts' residency\, exploring ecology\, memory\, identity and creative exper
+ imentation\; organizer announces over 80 Moroccan and international arti
+ sts.
+URL:https://www.biennalecasablanca.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:bwbcq3@design-reservoir
@@ -1347,21 +1347,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Abstract submission
 URL:https://www.ucl.ac.uk/bartlett/architecture/digitalfutures-cdrf-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:52w740@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261217
-SUMMARY:ICCAD 2026: International Conference on Creative Arts and Design
-LOCATION:Kuala Lumpur\, Malaysia
-DESCRIPTION:Announced dates\; confirm with organizer. UCSI University's D
- ESIGN-Verse conference at ICAD\, Level 1\, UCSI College\, spanning inter
- active media\, communication\, sustainable and industrial design\, art a
- nd creative technologies. Research presentations and parallel sessions\;
-  general participant fee RM1\,500\, with different presenter rates. Publ
- ication-indexing claims remain organizer claims.
-URL:https://apps.ucsiuniversity.edu.my/iccad2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:gfgy5l@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261215
@@ -1375,22 +1360,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. MODE Society invite
  . Accepted paper authors should plan for in-person presentation. Proceed
  ings rights not verified.
 URL:https://www.modesummit.com/call-for-proposals
-END:VEVENT
-BEGIN:VEVENT
-UID:fl96wr@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261218
-SUMMARY:MUSANABANDI Film Festival 2026: Stories Without Barriers
-LOCATION:Kigali\, Rwanda
-DESCRIPTION:Announced dates\; confirm with organizer. Disability-inclusiv
- e festival with cinema\, an exhibition of visual art by disabled artists
-  and a photography workshop for Rwandan youth with disabilities. The org
- anizer announces December 15-17 in Kigali and accessible screenings. App
- lications closed November 20\; selection announcements are scheduled Dec
- ember 1. Participation fees are waived for persons with disabilities. Ex
- act venues and general admission terms remain unconfirmed.
-URL:https://musanabandi.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:1bvrq55@design-reservoir
@@ -1421,6 +1390,37 @@ DESCRIPTION:Announced dates\; confirm with organizer. Deadline for Englis
  27\; the organizer specifies double-blind review for full papers. No cut
  off hour is stated.
 URL:https://zemch2027.jea.org.jo/en/program
+END:VEVENT
+BEGIN:VEVENT
+UID:52w740@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261217
+SUMMARY:ICCAD 2026: International Conference on Creative Arts and Design
+LOCATION:Kuala Lumpur\, Malaysia
+DESCRIPTION:Announced dates\; confirm with organizer. UCSI University's D
+ ESIGN-Verse conference at ICAD\, Level 1\, UCSI College\, spanning inter
+ active media\, communication\, sustainable and industrial design\, art a
+ nd creative technologies. Research presentations and parallel sessions\;
+  general participant fee RM1\,500\, with different presenter rates. Publ
+ ication-indexing claims remain organizer claims.
+URL:https://apps.ucsiuniversity.edu.my/iccad2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:fl96wr@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261218
+SUMMARY:MUSANABANDI Film Festival 2026: Stories Without Barriers
+LOCATION:Kigali\, Rwanda
+DESCRIPTION:Announced dates\; confirm with organizer. Disability-inclusiv
+ e festival with cinema\, an exhibition of visual art by disabled artists
+  and a photography workshop for Rwandan youth with disabilities. The org
+ anizer announces December 15-17 in Kigali and accessible screenings. App
+ lications closed November 20\; selection announcements are scheduled Dec
+ ember 1. Participation fees are waived for persons with disabilities. Ex
+ act venues and general admission terms remain unconfirmed.
+URL:https://musanabandi.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:154slnb@design-reservoir
@@ -1546,6 +1546,22 @@ DESCRIPTION:Announced dates\; confirm with organizer. EPOKA University ab
 URL:https://bccce.epoka.edu.al/2027/category-topics-5320.html
 END:VEVENT
 BEGIN:VEVENT
+UID:8fq958@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Drawing Narratives Symposium: Abstract and Drawings Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. UHasselt's Trace re
+ search group invites proposals on drawing as an investigative method in 
+ adaptive reuse\, interior architecture and heritage studies. Submit an a
+ bstract of up to 500 words\, up to three original drawings and short bio
+ graphies. The organizer lists April 14–(15) for the symposium\; its fu
+ ll date range and registration details remain to be confirmed.
+URL:https://www.uhasselt.be/nl/faculteiten/facark/nieuws/call-for-abstrac
+ ts-drawings-drawing-narratives-symposium
+END:VEVENT
+BEGIN:VEVENT
 UID:1owhuag@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261221
@@ -1561,22 +1577,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. ARCH College of Des
  dings publisher\, fees and remote participation are not confirmed in the
   reviewed material.
 URL:https://www.archedu.org/research-confluence-design-impact/
-END:VEVENT
-BEGIN:VEVENT
-UID:8fq958@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Drawing Narratives Symposium: Abstract and Drawings Deadline
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. UHasselt's Trace re
- search group invites proposals on drawing as an investigative method in 
- adaptive reuse\, interior architecture and heritage studies. Submit an a
- bstract of up to 500 words\, up to three original drawings and short bio
- graphies. The organizer lists April 14–(15) for the symposium\; its fu
- ll date range and registration details remain to be confirmed.
-URL:https://www.uhasselt.be/nl/faculteiten/facark/nieuws/call-for-abstrac
- ts-drawings-drawing-narratives-symposium
 END:VEVENT
 BEGIN:VEVENT
 UID:1lhmvpk@design-reservoir
@@ -1756,22 +1756,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Deadline for resear
 URL:https://ewh.ieee.org/conf/stem/author.html
 END:VEVENT
 BEGIN:VEVENT
-UID:15zlonp@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270228
-SUMMARY:Marissa Tirone: Spatial Geographies
-LOCATION:Rochester\, United States
-DESCRIPTION:Announced dates\; confirm with organizer. Rochester Institute
-  of Technology University Gallery exhibition of drawings that assemble b
- uilding typologies into a fictional urban plan. Plans\, sections\, grids
-  and notation connect architectural representation with public space and
-  industrial design education. James E. Booth Hall\; consult gallery hour
- s and access information.
-URL:https://www.rit.edu/universitygallery/exhibitions/upcoming-exhibition
- s
-END:VEVENT
-BEGIN:VEVENT
 UID:1do74ii@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270111
@@ -1786,6 +1770,36 @@ DESCRIPTION:Announced dates\; confirm with organizer. First joint call of
   CET through EPSS. At least three eligible teams from three participatin
  g countries are required\; national funder rules apply.
 URL:https://www.heritageresearch-hub.eu/call/rch-2027-call/
+END:VEVENT
+BEGIN:VEVENT
+UID:ddr2hk@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:ACM DIS 2027: Paper and Pictorial Title and Abstract Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Provisional deadlin
+ e for titles and abstracts ahead of the January 18 full paper and pictor
+ ial submission at the ACM Designing Interactive Systems conference in St
+ ockholm. Check the individual track instructions and deadline updates be
+ fore submitting.
+URL:https://dis.acm.org/2027/contributing/
+END:VEVENT
+BEGIN:VEVENT
+UID:15zlonp@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270228
+SUMMARY:Marissa Tirone: Spatial Geographies
+LOCATION:Rochester\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Rochester Institute
+  of Technology University Gallery exhibition of drawings that assemble b
+ uilding typologies into a fictional urban plan. Plans\, sections\, grids
+  and notation connect architectural representation with public space and
+  industrial design education. James E. Booth Hall\; consult gallery hour
+ s and access information.
+URL:https://www.rit.edu/universitygallery/exhibitions/upcoming-exhibition
+ s
 END:VEVENT
 BEGIN:VEVENT
 UID:88ovco@design-reservoir
@@ -1832,30 +1846,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Free TOTO GALLERY·
  ional architectural practice. Related Japanese-language lecture takes pl
  ace February 5.
 URL:https://info.jp.toto.com/gallerma/ex270114/top/index_e.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:ygbtmy@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270316
-SUMMARY:Dutch L'Oréal-UNESCO For Women in Science Fellowships 2027: Appl
- ication Window
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. Announced Dutch mid
- -career researcher fellowship call opening January 15 and closing March 
- 15\, 2027. Two five-month research residencies at NIAS-KNAW Amsterdam ar
- e announced for 2027\, one in life sciences and one in STEM. Women appli
- cants must have earned a PhD approximately 3-10 years before the deadlin
- e and hold temporary or permanent employment at a Dutch university or re
- search institute\, with adjustments for eligible caregiving circumstance
- s. Applications require a project proposal\, CV limited to three pages i
- ncluding publications and two recommendations. The deadline hour and tim
- e zone are not confirmed\; call was not yet open as of November 26\, 202
- 6. Exact 2027 funding amounts and file-submission availability require a
-  check of final regulations. This is a restricted academic opportunity\,
-  not a globally open application.
-URL:https://unesco.nl/publicatie/het-loreal-unesco-women-in-science-progr
- amma
 END:VEVENT
 BEGIN:VEVENT
 UID:1budoqs@design-reservoir
@@ -1909,6 +1899,37 @@ URL:https://ibu.edu.mk/events/icasema-2027-the-6th-international-conferen
  ce-of-applied-sciences-1osfsbd
 END:VEVENT
 BEGIN:VEVENT
+UID:1x9sfi3@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:SID Annual Conference 2027: Contribution Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Italian Design Soci
+ ety call for full papers and research ideas presented as posters and sho
+ rt papers on relationships\, processes and networks in design. Initial s
+ ubmissions may be in Italian or English and receive double-blind review\
+ ; accepted revisions must be in English. Deadline hour and participation
+  fees are not stated.
+URL:https://www.societaitalianadesign.it/en/events-communications/call-fo
+ r-papers-sid-annual-conference-2027-design-intersections/
+END:VEVENT
+BEGIN:VEVENT
+UID:18bqxgj@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:VI Foro de la Red de Investigadores en Diseño 2027: Presentation
+  Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Universidad de Pale
+ rmo invites network members to propose brief presentations on completed 
+ or ongoing theoretical\, applied and project-based design research for t
+ he February virtual forum. Submit a 100–200-word summary using organiz
+ er instructions. Free participation\; cutoff hour not stated.
+URL:https://www.palermo.edu/dyc/red_investigacion/convocatoria.html
+END:VEVENT
+BEGIN:VEVENT
 UID:1rs48jr@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -1945,35 +1966,28 @@ URL:https://eskenazi.indiana.edu/exhibitions/grunwald-gallery/upcoming/20
  27-01-15-math-medium.html
 END:VEVENT
 BEGIN:VEVENT
-UID:1x9sfi3@design-reservoir
+UID:ygbtmy@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:SID Annual Conference 2027: Contribution Deadline
+DTEND;VALUE=DATE:20270316
+SUMMARY:Dutch L'Oréal-UNESCO For Women in Science Fellowships 2027: Appl
+ ication Window
 LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. Italian Design Soci
- ety call for full papers and research ideas presented as posters and sho
- rt papers on relationships\, processes and networks in design. Initial s
- ubmissions may be in Italian or English and receive double-blind review\
- ; accepted revisions must be in English. Deadline hour and participation
-  fees are not stated.
-URL:https://www.societaitalianadesign.it/en/events-communications/call-fo
- r-papers-sid-annual-conference-2027-design-intersections/
-END:VEVENT
-BEGIN:VEVENT
-UID:18bqxgj@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:VI Foro de la Red de Investigadores en Diseño 2027: Presentation
-  Deadline
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. Universidad de Pale
- rmo invites network members to propose brief presentations on completed 
- or ongoing theoretical\, applied and project-based design research for t
- he February virtual forum. Submit a 100–200-word summary using organiz
- er instructions. Free participation\; cutoff hour not stated.
-URL:https://www.palermo.edu/dyc/red_investigacion/convocatoria.html
+DESCRIPTION:Announced dates\; confirm with organizer. Announced Dutch mid
+ -career researcher fellowship call opening January 15 and closing March 
+ 15\, 2027. Two five-month research residencies at NIAS-KNAW Amsterdam ar
+ e announced for 2027\, one in life sciences and one in STEM. Women appli
+ cants must have earned a PhD approximately 3-10 years before the deadlin
+ e and hold temporary or permanent employment at a Dutch university or re
+ search institute\, with adjustments for eligible caregiving circumstance
+ s. Applications require a project proposal\, CV limited to three pages i
+ ncluding publications and two recommendations. The deadline hour and tim
+ e zone are not confirmed\; call was not yet open as of November 26\, 202
+ 6. Exact 2027 funding amounts and file-submission availability require a
+  check of final regulations. This is a restricted academic opportunity\,
+  not a globally open application.
+URL:https://unesco.nl/publicatie/het-loreal-unesco-women-in-science-progr
+ amma
 END:VEVENT
 BEGIN:VEVENT
 UID:1clfh4n@design-reservoir
@@ -2034,6 +2048,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Universidad Autóno
 URL:https://arquitectura.uanl.mx/foro-internacional-del-conocimiento/
 END:VEVENT
 BEGIN:VEVENT
+UID:rltjsp@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:ACM DIS 2027: Full Paper and Pictorial Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Provisional full pa
+ per and pictorial submission deadline for ACM Designing Interactive Syst
+ ems. The call concerns interactive technologies\, embodied experience an
+ d critical design research. Initial title and abstract due January 11\; 
+ consult track-specific requirements.
+URL:https://dis.acm.org/2027/contributing/
+END:VEVENT
+BEGIN:VEVENT
 UID:10ct878@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270119
@@ -2047,17 +2075,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. In-person Museum-iD
 URL:https://museum-id.com/designing-for-children-in-museums-19-january/
 END:VEVENT
 BEGIN:VEVENT
-UID:z8w4lu@design-reservoir
+UID:1hua4mz@design-reservoir
 DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270125
-SUMMARY:IDS Toronto 2027
-LOCATION:Toronto\, Canada
-DESCRIPTION:Announced dates\; confirm with organizer. Interior Design Sho
- w at Metro Toronto Convention Centre featuring Canadian and internationa
- l furniture\, architecture and interior design alongside accredited prof
- essional talks.
-URL:https://interiordesignshow.com/toronto/
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:SIGGRAPH 2027: Art Papers Submission Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. ACM SIGGRAPH call f
+ or anonymized long and short papers on computational art\, methods\, cre
+ ative technology\, history and critical studies. Deadline 22:00 UTC. Acc
+ epted authors must arrange necessary rights and present in Anaheim with 
+ Enhanced registration or above\; consult publication terms.
+URL:https://s2027.siggraph.org/program/art-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:ilrff@design-reservoir
@@ -2078,6 +2107,19 @@ URL:https://www.aalto.fi/en/department-of-design/wearing-a-symposium-on-t
  he-experiential-dimension-of-clothing
 END:VEVENT
 BEGIN:VEVENT
+UID:z8w4lu@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:IDS Toronto 2027
+LOCATION:Toronto\, Canada
+DESCRIPTION:Announced dates\; confirm with organizer. Interior Design Sho
+ w at Metro Toronto Convention Centre featuring Canadian and internationa
+ l furniture\, architecture and interior design alongside accredited prof
+ essional talks.
+URL:https://interiordesignshow.com/toronto/
+END:VEVENT
+BEGIN:VEVENT
 UID:li265s@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270122
@@ -2092,6 +2134,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Call for workshop b
  ot produce proceedings. A cutoff time and participation fee were not sta
  ted.
 URL:https://uwaterloo.ca/canadian-design-workshop/call-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:1isoijb@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:RGD Design Educators Conference 2027: Abstract Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Deadline at 11:59 p
+ .m. Pacific time for presentation and workshop proposals for the RGD and
+  British Columbia Institute of Technology conference. The call addresses
+  experimentation\, teaching methods and processes in design education. C
+ onference May 6 in Vancouver\; registration opens in February.
+URL:https://rgd.ca/articles/call-for-abstracts-design-educators-conferenc
+ e-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:19vri7t@design-reservoir
@@ -2119,21 +2176,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Rice University’s
  tems. The retrospective considers screens\, enclosures and field sites a
  s structures through which nonhuman life is observed.
 URL:https://moody.rice.edu/exhibitions/diana-thater
-END:VEVENT
-BEGIN:VEVENT
-UID:1isoijb@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-SUMMARY:RGD Design Educators Conference 2027: Abstract Deadline
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. Deadline at 11:59 p
- .m. Pacific time for presentation and workshop proposals for the RGD and
-  British Columbia Institute of Technology conference. The call addresses
-  experimentation\, teaching methods and processes in design education. C
- onference May 6 in Vancouver\; registration opens in February.
-URL:https://rgd.ca/articles/call-for-abstracts-design-educators-conferenc
- e-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:1istbg2@design-reservoir
@@ -2340,20 +2382,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of Illin
 URL:https://designcenter.illinois.edu/events/SignatureEvents/UXDay27
 END:VEVENT
 BEGIN:VEVENT
-UID:1jc6ekp@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270204
-SUMMARY:Design Society SIG Tutorial on Design Theory 2027
-LOCATION:Paris\, France
-DESCRIPTION:Announced dates\; confirm with organizer. Eleventh university
- -based Design Society research tutorial hosted by Mines Paris PSL on des
- ign theory\, academic design methods and research questions for doctoral
-  and postdoctoral researchers\; held before the related Paris workshop.
-URL:https://www.designsociety.org/2065/join_the_11th_sig_tutorial_on_desi
- gn_theory_2027
-END:VEVENT
-BEGIN:VEVENT
 UID:veq86e@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -2386,6 +2414,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Initial deadline fo
  frica/Dar_es_Salaam time zone. Organizer warns dates may change\; submis
  sion fee not confirmed.
 URL:https://sca27.org/deadlines/
+END:VEVENT
+BEGIN:VEVENT
+UID:1jc6ekp@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:Design Society SIG Tutorial on Design Theory 2027
+LOCATION:Paris\, France
+DESCRIPTION:Announced dates\; confirm with organizer. Eleventh university
+ -based Design Society research tutorial hosted by Mines Paris PSL on des
+ ign theory\, academic design methods and research questions for doctoral
+  and postdoctoral researchers\; held before the related Paris workshop.
+URL:https://www.designsociety.org/2065/join_the_11th_sig_tutorial_on_desi
+ gn_theory_2027
 END:VEVENT
 BEGIN:VEVENT
 UID:pcxesq@design-reservoir
@@ -2598,6 +2640,21 @@ URL:https://www.helsinki.fi/en/conferences/history-design-2027/call-paper
  s
 END:VEVENT
 BEGIN:VEVENT
+UID:4grzhp@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Paul R. Williams: From Archive to Exhibition
+LOCATION:Palm Springs\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Getty Research Inst
+ itute\, LACMA and USC Fisher Museum curators discuss archival discoverie
+ s and three exhibitions on architect Paul R. Williams. Annenberg Theater
+ \, Palm Springs Art Museum\, 5:30 p.m. during Modernism Week. Talk USD 2
+ 0\; talk and reception USD 100.
+URL:https://www.getty.edu/calendar/paul-r-williams-from-archive-to-exhibi
+ tion-at-palm-springs-museum-of-art/
+END:VEVENT
+BEGIN:VEVENT
 UID:mrvrxj@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270217
@@ -2667,6 +2724,21 @@ URL:https://www.anchoragemuseum.org/programs/special-events/anchorage-des
  ign-week/
 END:VEVENT
 BEGIN:VEVENT
+UID:1m7hw8b@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Innovation for Resilient Futures 2027: Full-Paper Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Full-paper call for
+  the CIB Urban Cluster conference on resilient cities\, nature-based mat
+ erials\, digital construction\, equity and professional education. The c
+ urrent organizer page explicitly accepts papers even when an abstract wa
+ s not submitted. The meeting is in person in Fortaleza July 26–29\; re
+ gistration rates remain unannounced.
+URL:https://www.innovationresilientfutures.com/call-for-papers.html
+END:VEVENT
+BEGIN:VEVENT
 UID:1dmvjij@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270226
@@ -2683,21 +2755,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Conference partner
 URL:https://www.cipred.org.np/content/408
 END:VEVENT
 BEGIN:VEVENT
-UID:1m7hw8b@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
-SUMMARY:Innovation for Resilient Futures 2027: Full-Paper Deadline
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. Full-paper call for
-  the CIB Urban Cluster conference on resilient cities\, nature-based mat
- erials\, digital construction\, equity and professional education. The c
- urrent organizer page explicitly accepts papers even when an abstract wa
- s not submitted. The meeting is in person in Fortaleza July 26–29\; re
- gistration rates remain unannounced.
-URL:https://www.innovationresilientfutures.com/call-for-papers.html
-END:VEVENT
-BEGIN:VEVENT
 UID:v9br99@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270228
@@ -2712,6 +2769,33 @@ DESCRIPTION:Announced dates\; confirm with organizer. Organizing call inv
  ntee.
 URL:https://www.designsociety.org/2095/call_for_papers_1st_international_
  africa_design_innovation_symposium_%E2%80%93_dakar_2027
+END:VEVENT
+BEGIN:VEVENT
+UID:fawhxv@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Primer Seminario DOCOMOMO Uruguay: Abstract deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Call for abstracts 
+ of up to 500 words with one image on conservation\, documentation and in
+ terpretation of modern architecture and landscapes in Uruguay. Accepted 
+ presenters must confirm registration in May. Follow the organizer's temp
+ late and submission instructions.
+URL:https://patio.fadu.edu.uy/novedades/primer-seminario-docomomo-uruguay
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:stiql@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:World Futures Day: Young Voices 2027
+LOCATION:Online\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Twenty-four-hour gl
+ obal exchange about the future led with younger participants.
+URL:https://www.teachthefuture.org/event-details/world-futures-day-young-
+ voices-2027?lang=pt
 END:VEVENT
 BEGIN:VEVENT
 UID:102c7hg@design-reservoir
@@ -2740,33 +2824,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Cross-disciplinary
  nce\, with a 2027 focus on restoration\, circularity and indigenous know
  ledge.
 URL:https://nzdesignweek.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:fawhxv@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
-SUMMARY:Primer Seminario DOCOMOMO Uruguay: Abstract deadline
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. Call for abstracts 
- of up to 500 words with one image on conservation\, documentation and in
- terpretation of modern architecture and landscapes in Uruguay. Accepted 
- presenters must confirm registration in May. Follow the organizer's temp
- late and submission instructions.
-URL:https://patio.fadu.edu.uy/novedades/primer-seminario-docomomo-uruguay
- /
-END:VEVENT
-BEGIN:VEVENT
-UID:stiql@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
-SUMMARY:World Futures Day: Young Voices 2027
-LOCATION:Online\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. Twenty-four-hour gl
- obal exchange about the future led with younger participants.
-URL:https://www.teachthefuture.org/event-details/world-futures-day-young-
- voices-2027?lang=pt
 END:VEVENT
 BEGIN:VEVENT
 UID:1e6hq71@design-reservoir
@@ -3006,23 +3063,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Four-day Oregon con
 URL:https://masstimberconference.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:18k3ush@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270321
-SUMMARY:A-IDEES 2027: Governing Uncertainty in the Global South
-LOCATION:Hammamet / Online\, Tunisia
-DESCRIPTION:Announced dates\; confirm with organizer. Hybrid academic con
- gress at Hotel Mehari\, organized by A-IDEES with IHEC Carthage research
-  laboratory ECSTRA. March 17-19 congress and March 20 workshop. Tracks a
- ddress adaptive governance\, scenario analysis\, forecasting\, social im
- aginaries\, AI and data governance. Online participation EUR 100 for non
- residents or TND 300 for residents\; other categories differ. Proposal d
- eadline conflicts: main call says November 28\, 2026\, registration inst
- ructions say November 27. Confirm with organizer before submitting.
-URL:https://www.a-idees.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:1hu4z0k@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270317
@@ -3038,19 +3078,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Joint gathering at
 URL:https://ticcih.org/medellin2027/
 END:VEVENT
 BEGIN:VEVENT
-UID:1lznzr4@design-reservoir
+UID:18k3ush@design-reservoir
 DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270318
+DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270321
-SUMMARY:ACSA 115th Annual Meeting: Inside and Outside
-LOCATION:Atlanta\, United States
-DESCRIPTION:Announced dates\; confirm with organizer. Association of Coll
- egiate Schools of Architecture meeting for educators\, practitioners and
-  students to present scholarship on architecture and allied fields. Topi
- cs include building science\, materials\, fabrication\, representation\,
-  design process and relationships between architectural education and ot
- her disciplines. The general paper submission deadline has passed.
-URL:https://www.acsa-arch.org/conference/115th-annual-meeting/
+SUMMARY:A-IDEES 2027: Governing Uncertainty in the Global South
+LOCATION:Hammamet / Online\, Tunisia
+DESCRIPTION:Announced dates\; confirm with organizer. Hybrid academic con
+ gress at Hotel Mehari\, organized by A-IDEES with IHEC Carthage research
+  laboratory ECSTRA. March 17-19 congress and March 20 workshop. Tracks a
+ ddress adaptive governance\, scenario analysis\, forecasting\, social im
+ aginaries\, AI and data governance. Online participation EUR 100 for non
+ residents or TND 300 for residents\; other categories differ. Proposal d
+ eadline conflicts: main call says November 28\, 2026\, registration inst
+ ructions say November 27. Confirm with organizer before submitting.
+URL:https://www.a-idees.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:4vktn8@design-reservoir
@@ -3078,6 +3120,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Fifth international
  imarily in person\; exceptional remote presentation possible. Full progr
  am may change.
 URL:https://rixarch.riseba.eu/
+END:VEVENT
+BEGIN:VEVENT
+UID:1lznzr4@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270321
+SUMMARY:ACSA 115th Annual Meeting: Inside and Outside
+LOCATION:Atlanta\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Association of Coll
+ egiate Schools of Architecture meeting for educators\, practitioners and
+  students to present scholarship on architecture and allied fields. Topi
+ cs include building science\, materials\, fabrication\, representation\,
+  design process and relationships between architectural education and ot
+ her disciplines. The general paper submission deadline has passed.
+URL:https://www.acsa-arch.org/conference/115th-annual-meeting/
 END:VEVENT
 BEGIN:VEVENT
 UID:ahn1yb@design-reservoir
@@ -3109,6 +3166,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Vitra Design Museum
   connectivity\, work and unequal access to rest. Museum admission applie
  s.
 URL:https://www.design-museum.de/en/exhibitions/preview.html
+END:VEVENT
+BEGIN:VEVENT
+UID:bmm575@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270326
+SUMMARY:Design Forge 2027: Cultivation
+LOCATION:Elon / Online\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Elon University Cen
+ ter for Design Thinking convening for educators and practitioners examin
+ ing design pedagogy\, intergenerational knowledge and resilient social s
+ ystems. Hybrid participation\; online registration is open with limited 
+ spaces. An additional writing fellowship is scheduled March 26. Fees not
+  established.
+URL:https://www.elon.edu/u/design-thinking/design-forge/
 END:VEVENT
 BEGIN:VEVENT
 UID:7x1nr3@design-reservoir
@@ -3274,22 +3346,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Urban Future's annu
 URL:https://urban-future.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:19gkwxf@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270412
-SUMMARY:DesignMarch 2027: INSIGHT
-LOCATION:Reykjavík\, Iceland
-DESCRIPTION:Announced dates\; confirm with organizer. Iceland Design and 
- Architecture's citywide festival examines designers' processes\, experim
- ents and working methods through the theme INSIGHT. Exhibitions\, events
-  and conversations connect architecture and contemporary design. Partici
- pant proposals are reviewed by an advisory board\; individual venue and 
- public-access details depend on the final program.
-URL:https://www.honnunarmidstod.is/en/ha-frettir/registration-deadline-ex
- tended-for-designmarch-202
-END:VEVENT
-BEGIN:VEVENT
 UID:1nb0lyg@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270407
@@ -3327,6 +3383,22 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of the W
 URL:https://global.uwi.edu/climate-conference-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:19gkwxf@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270412
+SUMMARY:DesignMarch 2027: INSIGHT
+LOCATION:Reykjavík\, Iceland
+DESCRIPTION:Announced dates\; confirm with organizer. Iceland Design and 
+ Architecture's citywide festival examines designers' processes\, experim
+ ents and working methods through the theme INSIGHT. Exhibitions\, events
+  and conversations connect architecture and contemporary design. Partici
+ pant proposals are reviewed by an advisory board\; individual venue and 
+ public-access details depend on the final program.
+URL:https://www.honnunarmidstod.is/en/ha-frettir/registration-deadline-ex
+ tended-for-designmarch-202
+END:VEVENT
+BEGIN:VEVENT
 UID:dnc42e@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270408
@@ -3341,22 +3413,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Punjab Tianjin Univ
  om PKR 2\,000 for local students to USD 150 for international authors. A
  cademic review and publication plans are organizer statements.
 URL:https://sited.ptut.edu.pk/
-END:VEVENT
-BEGIN:VEVENT
-UID:2mn24o@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270913
-SUMMARY:ANYBODY HOME: Dreams and Dilemmas of the Home in a Changing Clima
- te
-LOCATION:Copenhagen\, Denmark
-DESCRIPTION:Announced dates\; confirm with organizer. Designmuseum Danmar
- k exhibition on domestic space\, comfort\, resource use and climate. Dev
- eloped with researchers from Aalborg University\, the Royal Danish Acade
- my and the University of Copenhagen\, it examines household habits and a
- ssumptions about the good life through art and design. Standard museum a
- dmission and educational exemptions apply.
-URL:https://designmuseum.dk/en/exhibition/anybody-home/
 END:VEVENT
 BEGIN:VEVENT
 UID:ep5kvj@design-reservoir
@@ -3378,17 +3434,20 @@ URL:https://kharkiv.school/en/digest/housing-of-the-present-housing-of-th
  dwelling/
 END:VEVENT
 BEGIN:VEVENT
-UID:1k2tt95@design-reservoir
+UID:2mn24o@design-reservoir
 DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270412
-DTEND;VALUE=DATE:20270419
-SUMMARY:Milan Design Week / Fuorisalone 2027
-LOCATION:Milan\, Italy
-DESCRIPTION:Announced dates\; confirm with organizer. Milan's citywide de
- sign program of showrooms\, independent exhibitions\, installations and 
- talks alongside Salone del Mobile\; Fuorisalone 2027 theme is Design In 
- Relation.
-URL:https://www.fuorisalone.it/en
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270913
+SUMMARY:ANYBODY HOME: Dreams and Dilemmas of the Home in a Changing Clima
+ te
+LOCATION:Copenhagen\, Denmark
+DESCRIPTION:Announced dates\; confirm with organizer. Designmuseum Danmar
+ k exhibition on domestic space\, comfort\, resource use and climate. Dev
+ eloped with researchers from Aalborg University\, the Royal Danish Acade
+ my and the University of Copenhagen\, it examines household habits and a
+ ssumptions about the good life through art and design. Standard museum a
+ dmission and educational exemptions apply.
+URL:https://designmuseum.dk/en/exhibition/anybody-home/
 END:VEVENT
 BEGIN:VEVENT
 UID:brbhx2@design-reservoir
@@ -3407,6 +3466,19 @@ DESCRIPTION:Announced dates\; confirm with organizer. Universidad Tecnol
 URL:https://colcavipanama.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:1k2tt95@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270419
+SUMMARY:Milan Design Week / Fuorisalone 2027
+LOCATION:Milan\, Italy
+DESCRIPTION:Announced dates\; confirm with organizer. Milan's citywide de
+ sign program of showrooms\, independent exhibitions\, installations and 
+ talks alongside Salone del Mobile\; Fuorisalone 2027 theme is Design In 
+ Relation.
+URL:https://www.fuorisalone.it/en
+END:VEVENT
+BEGIN:VEVENT
 UID:en2xxg@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270413
@@ -3417,6 +3489,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. 65th edition of the
   international furniture\, lighting and interiors fair at Fiera Milano R
  ho\, including professional exhibitions and design programs.
 URL:https://www.salonemilano.it/en/exhibitions
+END:VEVENT
+BEGIN:VEVENT
+UID:n7v8e8@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270416
+SUMMARY:A.L.I.C.E. 2027: Beyond design\, what comes after
+LOCATION:Ljubljana\, Slovenia
+DESCRIPTION:Announced dates\; confirm with organizer. Faculty of Design a
+ nd EMUNI University hybrid conference on relationships between architect
+ ure\, landscape\, interiors\, culture\, education and technology. City M
+ useum of Ljubljana is proposed\, not confirmed. Early registration EUR 7
+ 0 through December 20\, then EUR 100. Abstract deadline and acceptance d
+ ates conflict on the website\; consult organizers.
+URL:https://alice.fd.si/
 END:VEVENT
 BEGIN:VEVENT
 UID:1ruio1g@design-reservoir
@@ -3434,21 +3521,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Estonian National M
  EUR 200 through February 28\, then EUR 250. Discounts and separate closi
  ng reception ticket apply.
 URL:https://artefacta2027.ee/en/artefacta/
-END:VEVENT
-BEGIN:VEVENT
-UID:n7v8e8@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270414
-DTEND;VALUE=DATE:20270416
-SUMMARY:A.L.I.C.E. 2027: Beyond design\, what comes after
-LOCATION:Ljubljana\, Slovenia
-DESCRIPTION:Announced dates\; confirm with organizer. Faculty of Design a
- nd EMUNI University hybrid conference on relationships between architect
- ure\, landscape\, interiors\, culture\, education and technology. City M
- useum of Ljubljana is proposed\, not confirmed. Early registration EUR 7
- 0 through December 20\, then EUR 100. Abstract deadline and acceptance d
- ates conflict on the website\; consult organizers.
-URL:https://alice.fd.si/
 END:VEVENT
 BEGIN:VEVENT
 UID:c8f42h@design-reservoir
@@ -3476,20 +3548,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Design conference e
 URL:https://aixconf.co.uk/
 END:VEVENT
 BEGIN:VEVENT
-UID:1imbgyb@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270422
-DTEND;VALUE=DATE:20270428
-SUMMARY:Berlin Design Week 2027: What's Your Code?
-LOCATION:Berlin\, Germany
-DESCRIPTION:Announced dates\; confirm with organizer. Berlin's citywide 2
- 027 design festival\, April 22–27\, featuring exhibitions\, open studi
- os\, university presentations\, talks\, Berlin Design Nights\, a design 
- market and selected iF Design activities. The announced theme asks about
-  design principles and the use of AI and digital tools.
-URL:https://berlindesignweek.com/en/
-END:VEVENT
-BEGIN:VEVENT
 UID:hsz5qc@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270422
@@ -3505,6 +3563,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Canadian University
  dlines are on the university website.
 URL:https://www.cud.ac.ae/events/designed-visions-of-tomorrow-the-future-
  human-condition
+END:VEVENT
+BEGIN:VEVENT
+UID:1imbgyb@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270428
+SUMMARY:Berlin Design Week 2027: What's Your Code?
+LOCATION:Berlin\, Germany
+DESCRIPTION:Announced dates\; confirm with organizer. Berlin's citywide 2
+ 027 design festival\, April 22–27\, featuring exhibitions\, open studi
+ os\, university presentations\, talks\, Berlin Design Nights\, a design 
+ market and selected iF Design activities. The announced theme asks about
+  design principles and the use of AI and digital tools.
+URL:https://berlindesignweek.com/en/
 END:VEVENT
 BEGIN:VEVENT
 UID:1kzlr96@design-reservoir
@@ -3567,20 +3639,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Cross-disciplinary
 URL:https://living-future.org/upcoming-events/
 END:VEVENT
 BEGIN:VEVENT
-UID:1dzerqs@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270429
-DTEND;VALUE=DATE:20270503
-SUMMARY:Pictoplasma Berlin 2027: Character Creativity Conference
-LOCATION:Berlin\, Germany
-DESCRIPTION:Announced dates\; confirm with organizer. International chara
- cter-design and animation conference in Berlin\, April 29–May 2\, 2027
- \, at silent green. Includes 20-plus artist talks\, animation screenings
- \, practical workshops and a Sunday market. Registration and first speak
- ers are on the organizer's conference site.
-URL:https://conference.pictoplasma.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:142wwp8@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270429
@@ -3594,6 +3652,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of Idaho
  cow campus\; detailed times\, rooms and admission conditions remain pend
  ing. Visitor registration opens in January.
 URL:https://www.uidaho.edu/engineering/news-events/engineering-expo
+END:VEVENT
+BEGIN:VEVENT
+UID:1dzerqs@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270503
+SUMMARY:Pictoplasma Berlin 2027: Character Creativity Conference
+LOCATION:Berlin\, Germany
+DESCRIPTION:Announced dates\; confirm with organizer. International chara
+ cter-design and animation conference in Berlin\, April 29–May 2\, 2027
+ \, at silent green. Includes 20-plus artist talks\, animation screenings
+ \, practical workshops and a Sunday market. Registration and first speak
+ ers are on the organizer's conference site.
+URL:https://conference.pictoplasma.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:1xcvg3u@design-reservoir
@@ -3640,6 +3712,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Concurrent in-perso
 URL:https://uwaterloo.ca/canadian-design-workshop/
 END:VEVENT
 BEGIN:VEVENT
+UID:18wi7w8@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270506
+SUMMARY:DesignThinkers Vancouver 2027
+LOCATION:Vancouver\, Canada
+DESCRIPTION:Announced dates\; confirm with organizer. RGD Canada's Design
+ Thinkers professional design conference at the Vancouver Playhouse\, wit
+ h speakers and discussions on graphic design\, brand identity\, communic
+ ation\, ethics and design research\; organizer confirms livestream optio
+ n.
+URL:https://rgd.ca/connecting-learning/events-training/conferences/design
+ -thinkers
+END:VEVENT
+BEGIN:VEVENT
 UID:xkwh0o@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270504
@@ -3654,21 +3741,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Tbilisi State Unive
  tration through December 15: EUR 250 regular or EUR 100 student\; then E
  UR 300 or EUR 130. Local rates differ. Remote attendance not confirmed.
 URL:https://15icaane.tsu.ge/4th-circular/
-END:VEVENT
-BEGIN:VEVENT
-UID:18wi7w8@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270504
-DTEND;VALUE=DATE:20270506
-SUMMARY:DesignThinkers Vancouver 2027
-LOCATION:Vancouver\, Canada
-DESCRIPTION:Announced dates\; confirm with organizer. RGD Canada's Design
- Thinkers professional design conference at the Vancouver Playhouse\, wit
- h speakers and discussions on graphic design\, brand identity\, communic
- ation\, ethics and design research\; organizer confirms livestream optio
- n.
-URL:https://rgd.ca/connecting-learning/events-training/conferences/design
- -thinkers
 END:VEVENT
 BEGIN:VEVENT
 UID:axm7rh@design-reservoir
@@ -3688,20 +3760,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Hybrid conference h
 URL:https://www.iccaua.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:fix9fz@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270506
-DTEND;VALUE=DATE:20270509
-SUMMARY:OFFF Barcelona 2027
-LOCATION:Barcelona\, Spain
-DESCRIPTION:Announced dates\; confirm with organizer. Annual internationa
- l festival of visual communication\, digital art\, motion design and cre
- ative technology at Disseny Hub Barcelona\, with talks\, workshops\, mas
- terclasses and exhibitions. Paid workshops are separate from the main fe
- stival pass.
-URL:https://www.offf.barcelona/
-END:VEVENT
-BEGIN:VEVENT
 UID:1hoqiay@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270506
@@ -3715,6 +3773,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Association of Regi
  ruary 2027. Fees and remote participation are not yet stated.
 URL:https://rgd.ca/connecting-learning/events-training/2027-design-educat
  ors-conference
+END:VEVENT
+BEGIN:VEVENT
+UID:fix9fz@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:OFFF Barcelona 2027
+LOCATION:Barcelona\, Spain
+DESCRIPTION:Announced dates\; confirm with organizer. Annual internationa
+ l festival of visual communication\, digital art\, motion design and cre
+ ative technology at Disseny Hub Barcelona\, with talks\, workshops\, mas
+ terclasses and exhibitions. Paid workshops are separate from the main fe
+ stival pass.
+URL:https://www.offf.barcelona/
 END:VEVENT
 BEGIN:VEVENT
 UID:1lvifmi@design-reservoir
@@ -3991,6 +4063,21 @@ URL:https://lnmm.gov.lv/en/museum-of-decorative-arts-and-design/news/appl
  rt-triennial-347
 END:VEVENT
 BEGIN:VEVENT
+UID:19gnnn9@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270606
+SUMMARY:EDRA58: CONFLUENCE: Where People\, Place\, and Innovation Meet
+LOCATION:Miami\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Environmental Desig
+ n Research Association conference developed with Florida International U
+ niversity on people\, places\, environmental evidence and design practic
+ e. Planned in person at Hilton Miami Downtown. Presenters must register 
+ and pay the applicable fee\; 2027 rates are pending. No virtual presenta
+ tion option is guaranteed.
+URL:https://www.edra.org/edra58
+END:VEVENT
+BEGIN:VEVENT
 UID:xj0kpf@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270602
@@ -4005,21 +4092,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Architecture\, Cult
  Tower Centennial Hall. Paid registration applies\; the organizer lists a
   $530 five-day international participant fee.
 URL:https://acsforum.org/symposium/acsf-16-kyoto/
-END:VEVENT
-BEGIN:VEVENT
-UID:19gnnn9@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270602
-DTEND;VALUE=DATE:20270606
-SUMMARY:EDRA58: CONFLUENCE: Where People\, Place\, and Innovation Meet
-LOCATION:Miami\, United States
-DESCRIPTION:Announced dates\; confirm with organizer. Environmental Desig
- n Research Association conference developed with Florida International U
- niversity on people\, places\, environmental evidence and design practic
- e. Planned in person at Hilton Miami Downtown. Presenters must register 
- and pay the applicable fee\; 2027 rates are pending. No virtual presenta
- tion option is guaranteed.
-URL:https://www.edra.org/edra58
 END:VEVENT
 BEGIN:VEVENT
 UID:y0by9e@design-reservoir
@@ -4054,6 +4126,22 @@ DESCRIPTION:Announced dates\; confirm with organizer. International Small
 URL:https://www.2027isisa.com/conference-info/
 END:VEVENT
 BEGIN:VEVENT
+UID:1jeduba@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270610
+SUMMARY:Information+ 2027
+LOCATION:Milan\, Italy
+DESCRIPTION:Announced dates\; confirm with organizer. Biennial interdisci
+ plinary conference hosted by Politecnico di Milano Department of Design\
+ , exploring information design\, data visualization\, communication and 
+ the social\, political and environmental contexts of visualized informat
+ ion. Presentations\, workshops and an exhibition. Abstract submission de
+ adline November 13\, 2026\; full presentation and workshop proposal dead
+ line November 22\, 2026.
+URL:https://informationplusconference.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:au3bn7@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270607
@@ -4078,22 +4166,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Cumulus conference
  ry\, connecting scholars\, design educators and research methods.
 URL:https://cumulusassociation.org/events/cumulus-conferences/cumulus-gla
  sgow-2027-life-after-limits-creative-practices-for-the-21st-century/
-END:VEVENT
-BEGIN:VEVENT
-UID:1jeduba@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270607
-DTEND;VALUE=DATE:20270610
-SUMMARY:Information+ 2027
-LOCATION:Milan\, Italy
-DESCRIPTION:Announced dates\; confirm with organizer. Biennial interdisci
- plinary conference hosted by Politecnico di Milano Department of Design\
- , exploring information design\, data visualization\, communication and 
- the social\, political and environmental contexts of visualized informat
- ion. Presentations\, workshops and an exhibition. Abstract submission de
- adline November 13\, 2026\; full presentation and workshop proposal dead
- line November 22\, 2026.
-URL:https://informationplusconference.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:o07sts@design-reservoir
@@ -4180,6 +4252,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Design science rese
 URL:https://desrist2027.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:g3demu@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:RCH 2027: Climate-Resilient Cultural Heritage Full-Proposal Deadl
+ ine
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Second stage of the
+  RCH joint funding call\, limited to applicants invited after the pre-pr
+ oposal review. Full proposals due at 14:00 CEST. National funding and el
+ igibility requirements apply. The deadline is not a new open call.
+URL:https://www.heritageresearch-hub.eu/call/rch-2027-call/
+END:VEVENT
+BEGIN:VEVENT
 UID:ztu2kk@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270616
@@ -4195,20 +4281,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Finland Futures Res
  027\, at Medisiina D in Turku\; onsite attendance only. Paper and worksh
  op abstracts are due January 25\, 2027.
 URL:https://futuresconference2027.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:g3demu@design-reservoir
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270617
-SUMMARY:RCH 2027: Climate-Resilient Cultural Heritage Full-Proposal Deadl
- ine
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. Second stage of the
-  RCH joint funding call\, limited to applicants invited after the pre-pr
- oposal review. Full proposals due at 14:00 CEST. National funding and el
- igibility requirements apply. The deadline is not a new open call.
-URL:https://www.heritageresearch-hub.eu/call/rch-2027-call/
 END:VEVENT
 BEGIN:VEVENT
 UID:1x505vb@design-reservoir
@@ -4421,15 +4493,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Universidad de Pale
 URL:https://www.palermo.edu/dyc/coloquio_investigacion_y_desarrollo/
 END:VEVENT
 BEGIN:VEVENT
-UID:1bmf7t1@design-reservoir
+UID:14un2f5@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270726
-DTEND;VALUE=DATE:20270801
-SUMMARY:ATINER 13th Annual International Symposium on Foresight
-LOCATION:Athens\, Greece
-DESCRIPTION:Announced dates\; confirm with organizer. Academic symposium 
- covering scenarios\, forecasting and future studies.
-URL:https://www.atiner.gr/foresight
+DTEND;VALUE=DATE:20270729
+SUMMARY:RTD Roams 2027: Tokyo
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Announced dates\; confirm with organizer. Research Through De
+ sign gathering hosted by Musashino Art University on situated knowledge\
+ , materiality and relationality. Curated research artifacts and work in 
+ progress support roundtable discussions. In-person participation\; no hy
+ brid attendance. Shared abstract deadline February 1\, 2027\; organizer-
+ listed standard registration JPY 54\,000\, with final fee details and co
+ ncessions to follow. Accepted abstracts receive DOIs through Figshare su
+ bject to author attendance.
+URL:https://researchthroughdesign.org/call-for-contributions/
 END:VEVENT
 BEGIN:VEVENT
 UID:vp7uzm@design-reservoir
@@ -4448,21 +4526,15 @@ DESCRIPTION:Announced dates\; confirm with organizer. CIB Urban Cluster a
 URL:https://www.innovationresilientfutures.com/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:14un2f5@design-reservoir
+UID:1bmf7t1@design-reservoir
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270726
-DTEND;VALUE=DATE:20270729
-SUMMARY:RTD Roams 2027: Tokyo
-LOCATION:Tokyo\, Japan
-DESCRIPTION:Announced dates\; confirm with organizer. Research Through De
- sign gathering hosted by Musashino Art University on situated knowledge\
- , materiality and relationality. Curated research artifacts and work in 
- progress support roundtable discussions. In-person participation\; no hy
- brid attendance. Shared abstract deadline February 1\, 2027\; organizer-
- listed standard registration JPY 54\,000\, with final fee details and co
- ncessions to follow. Accepted abstracts receive DOIs through Figshare su
- bject to author attendance.
-URL:https://researchthroughdesign.org/call-for-contributions/
+DTEND;VALUE=DATE:20270801
+SUMMARY:ATINER 13th Annual International Symposium on Foresight
+LOCATION:Athens\, Greece
+DESCRIPTION:Announced dates\; confirm with organizer. Academic symposium 
+ covering scenarios\, forecasting and future studies.
+URL:https://www.atiner.gr/foresight
 END:VEVENT
 BEGIN:VEVENT
 UID:wa84iw@design-reservoir
@@ -4532,6 +4604,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. First Uruguayan DOC
  mote participation not established.
 URL:https://patio.fadu.edu.uy/novedades/primer-seminario-docomomo-uruguay
  /
+END:VEVENT
+BEGIN:VEVENT
+UID:1akkkon@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270813
+SUMMARY:SIGGRAPH 2027
+LOCATION:Anaheim\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. ACM SIGGRAPH confer
+ ence on computer graphics and interactive techniques\, including researc
+ h papers\, computational art\, robotics and immersive media. Anaheim Con
+ vention Center. Art Papers due January 19\; registration fees and detail
+ ed session schedule should be checked with the organizer.
+URL:https://s2027.siggraph.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:1hlt13e@design-reservoir
@@ -4619,6 +4705,22 @@ DESCRIPTION:Announced dates\; confirm with organizer. Annual European Cou
   participation announced\; includes a doctoral colloquium and excursion 
  day. Registration opens April 19\; fees are not yet published.
 URL:https://conference.eclas.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:y9gjce@design-reservoir
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270926
+SUMMARY:World Design Congress Seoul 2027
+LOCATION:Seoul\, South Korea
+DESCRIPTION:Announced dates\; confirm with organizer. World Design Organi
+ zation and Seoul Design Foundation congress at Dongdaemun Design Plaza\,
+  with a research and education forum\, two days of international design 
+ conference sessions and the WDO General Assembly. Forum program includes
+  future design education and AI. Detailed speakers and registration fees
+  pending.
+URL:https://wdo.org/programmes/world-design-congress/35worlddesigncongres
+ s/
 END:VEVENT
 BEGIN:VEVENT
 UID:pkgdbp@design-reservoir
