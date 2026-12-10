@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-10",
+  "baseline": {
+    "events": 325,
+    "archive": 269,
+    "design_weeks": 83,
+    "resources": 615,
+    "unique_country_territory_labels": 147,
+    "active_country_labels": 83,
+    "archive_country_labels": 115,
+    "design_week_country_labels": 50,
+    "online_excluded": true
+  },
+  "added": [
+    {
+      "name": "Nowness: Centenary of Liepāja Art School",
+      "start": "2026-12-10",
+      "end": "2027-02-28",
+      "country": "Latvia",
+      "source": "https://lnmm.gov.lv/en/museum-of-decorative-arts-and-design/exhibitions/nowness-599",
+      "evidence": "Museum exhibition page and October 8 press release; dates, venue and admission; verified 2026-12-10. Original summary and link only; no reuse permission inferred.",
+      "access": "Latvian National Museum of Art exhibition at the Museum of Decorative Arts and Design, Great Hall, examining a century of art and applied arts education through historic wood, fibre, clay and colour workshops and contemporary work. Admission EUR 9 adults, EUR 4.50 reduced.",
+      "announcement": "newly discovered, not necessarily newly announced"
+    },
+    {
+      "name": "Congreso de Innovación en la Construcción 2027: Abstract Deadline",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "country": "Online",
+      "source": "https://cicuy.com/",
+      "evidence": "Official Spanish-language conference call and submission calendar; verified 2026-12-10. Original summary and link only; no reuse permission inferred.",
+      "access": "Spanish-language call for technical case studies and research on integrated architectural and structural design, materials, energy performance and education. Submit 500–1000 words by 23:59 Uruguay time (UTC−3). Selected presenters must register for the April conference.",
+      "announcement": "newly discovered, not necessarily newly announced"
+    },
+    {
+      "name": "Yebisu International Festival for Art & Alternative Visions 2027: Rules of Play",
+      "start": "2027-02-05",
+      "end": "2027-02-21",
+      "country": "Japan",
+      "source": "https://topmuseum.jp/exhibition/5425/",
+      "evidence": "Tokyo Photographic Art Museum Japanese-language exhibition calendar; verified 2026-12-10. Original summary and link only; no reuse permission inferred.",
+      "access": "Tokyo Photographic Art Museum festival exploring moving images and media art through exhibitions, screenings, performances and discussions. Exhibitions are free; screenings and some events charge admission. Third-floor exhibition continues through March 22.",
+      "announcement": "newly discovered, not necessarily newly announced"
+    },
+    {
+      "name": "Arata Isozaki Prints",
+      "start": "2027-02-06",
+      "end": "2027-05-09",
+      "country": "Japan",
+      "source": "https://pref.spec.ed.jp/momas/2027isozaki",
+      "evidence": "Museum of Modern Art, Saitama official Japanese-language program; English title translated from Japanese; verified 2026-12-10. Original summary and link only; no reuse permission inferred.",
+      "access": "Museum of Modern Art, Saitama exhibition on Arata Isozaki's use of prints to communicate architectural ideas and their relation to conceptual art. Admission JPY 1400 adults, JPY 1120 high school and university students; younger students free.",
+      "announcement": "newly discovered, not necessarily newly announced"
+    },
+    {
+      "name": "Curious Methods: Contextual Design with Dynamic Landscape Systems",
+      "start": "2027-02-16",
+      "end": "2027-02-16",
+      "country": "United States",
+      "source": "https://uwm.edu/architecture/event/curious-methods/",
+      "evidence": "University of Wisconsin-Milwaukee School of Architecture and Urban Planning calendar and speaker biographies; spelling Lutsky follows biography; verified 2026-12-10. Original summary and link only; no reuse permission inferred.",
+      "access": "University of Wisconsin-Milwaukee lecture by Sean Burkholder and Karen Lutsky on experimental landscape methods, changing coastal conditions and the temporal behavior of vegetation and water. Architecture and Urban Planning Building, Room 170, 4–5 p.m. local time. Admission terms not stated.",
+      "announcement": "newly discovered, not necessarily newly announced"
+    },
+    {
+      "name": "DTech Open Studio Exhibition 02: AI, Design & Creativity",
+      "start": "2027-03-22",
+      "end": "2027-04-09",
+      "country": "United States",
+      "source": "https://aap.cornell.edu/events/exhibition/dtech-open-studio-exhibition-02-ai-design-creativity/",
+      "evidence": "Cornell College of Architecture, Art, and Planning canonical exhibition page; verified 2026-12-10. Original summary and link only; no reuse permission inferred.",
+      "access": "Cornell Design Tech exhibition of work across computing, architecture, engineering, human ecology and the arts, addressing applications and limitations of artificial intelligence in creative work. Bibliowicz Family Gallery and John Hartell Gallery; weekdays 8 a.m.–4:30 p.m. Admission terms not stated.",
+      "announcement": "newly discovered, not necessarily newly announced"
+    },
+    {
+      "name": "Congreso de Innovación en la Construcción 2027",
+      "start": "2027-04-22",
+      "end": "2027-04-23",
+      "country": "Uruguay",
+      "source": "https://cicuy.com/",
+      "evidence": "Official Spanish-language conference program, technical call and registration schedule; verified 2026-12-10. Original summary and link only; no reuse permission inferred.",
+      "access": "In-person conference at Universidad Católica del Uruguay, Edificio San José, combining technical case studies and committee-reviewed contributions on structural design, timber, concrete, low-carbon building and professional education. Industry sponsors are present; this listing concerns the technical program. USD 88 through December 31, USD 110 January–February, USD 132 from March subject to availability.",
+      "announcement": "newly discovered, not necessarily newly announced"
+    }
+  ],
+  "updated": [
+    {
+      "name": "CA²RE Ghent 2027: Abstract Submission Deadline",
+      "old": "2026-12-15",
+      "new": "2026-12-22",
+      "sources": [
+        "https://arch.kuleuven.be/english/news-calendar/news/ca2re-conference-ghent-call-for-contributions",
+        "https://materialnarratives.eu/CA2RE-Ghent/call.html"
+      ],
+      "announcement": "December 9 university update"
+    }
+  ],
+  "archived": [],
+  "historical_additions": [],
+  "coverage": {
+    "US": "Major-source queries MIT, Harvard, RISD, Cooper Hewitt; retrieved primary RIT, Cranbrook, Cornell, UW Milwaukee, Kansas City Art Institute, Kansas State, Idaho, Penn State. Rotating scan not a full state audit.",
+    "Europe": "UK Design Museum, UCL, Vitra, Finland Helsinki, Estonia EKA, Latvia LNMM, Belgium KU Leuven, Slovenia Banka Slovenije; one addition and one correction.",
+    "Canada": "CAAD Futures, IDS Toronto existing",
+    "Asia": "Japan Japanese-language TOP Museum and Saitama, WDO Philippines; two additions",
+    "Oceania": "NGV Melbourne Design Week and NZ Design Week existing; PIURN Fiji scope not yet established",
+    "Africa": "Design Society Dakar and SCA Tanzania existing; Senegal SENCON commercial with program pending; SA-SBE call elapsed",
+    "Latin_America": "Spanish-language searches Colombia, Costa Rica, Uruguay and Caribbean; two Uruguay listings",
+    "Caribbean": "UWI Grenada existing; UTech Jamaica 2026 lead historical delivery unverified",
+    "Middle_East": "Qatar Museums Design Doha, Oman IDF and ODBW, UAE INDEX; no addition; no Saudi events"
+  },
+  "held": [
+    {
+      "name": "WDO Interdesign Siargao",
+      "source": "https://wdo.org/programmes/interdesign/siargaoisland2026/faq/",
+      "reason": "Applications closed; participant-only residency. No prior dated record located."
+    },
+    {
+      "name": "PIURN Fiji",
+      "source": "https://piurn.org/",
+      "reason": "Design-specific program not established"
+    },
+    {
+      "name": "Andrew Witt",
+      "source": "https://kcai.edu/calendar/current-perspectives-andrew-witt/",
+      "reason": "Organizer search extract available, full direct page retrieval failed"
+    },
+    {
+      "name": "KYOTOGRAPHIE",
+      "source": "https://www.kyotographie.jp/en/news/2026/19281/",
+      "reason": "December 9 program announcement; exact dates not verified in retrieved announcement"
+    }
+  ],
+  "submissions": [
+    {
+      "issue": 5,
+      "status": "hold",
+      "source": "https://gee.app/tools/local-csv-sql-explorer/"
+    },
+    {
+      "issue": 6,
+      "status": "hold",
+      "source": "https://gee.app/tools/graphviz-online/"
+    }
+  ],
+  "submission_note": "Both direct tools inaccessible; Japanese provider catalog and provider privacy guide accessible, but independent functionality, operator provenance and specific-tool privacy/rights not established.",
+  "result": {
+    "events": 332,
+    "archive": 269,
+    "design_weeks": 83,
+    "resources": 615,
+    "unique_country_territory_labels": 147
+  },
+  "release": "Dataset validation only; static build and live deployment require subsequent verification."
+}
