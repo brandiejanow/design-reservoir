@@ -1104,6 +1104,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Sixth edition of th
 URL:https://www.biennalecasablanca.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:5n4sb9@design-reservoir
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20270301
+SUMMARY:Nowness: Centenary of Liepāja Art School
+LOCATION:Riga\, Latvia
+DESCRIPTION:Announced dates\; confirm with organizer. Latvian National Mu
+ seum of Art exhibition at the Museum of Decorative Arts and Design\, Gre
+ at Hall\, examining a century of art and applied arts education through 
+ historic wood\, fibre\, clay and colour workshops and contemporary work.
+  Admission EUR 9 adults\, EUR 4.50 reduced.
+URL:https://lnmm.gov.lv/en/museum-of-decorative-arts-and-design/exhibitio
+ ns/nowness-599
+END:VEVENT
+BEGIN:VEVENT
 UID:bwbcq3@design-reservoir
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261211
@@ -1192,21 +1207,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. Museum Association
   sessions contribute to the March 24–26 conference in Albany. Deadline
   hour and time zone are not stated\; presenter registration is paid.
 URL:https://manyonline.org/annualconference
-END:VEVENT
-BEGIN:VEVENT
-UID:suytpi@design-reservoir
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:CA²RE Ghent 2027: Abstract Submission Deadline
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. Call for design-dri
- ven and artistic research contributions examining material inquiry\, exh
- ibition and evaluation. First-stage submissions via EasyChair\; image ri
- ghts and credits required. Conference fee EUR 200 applies to participant
- s and submissions according to organizer. Deadline hour not stated\; dat
- es subject to organizer updates.
-URL:https://materialnarratives.eu/CA2RE-Ghent/submission.html
 END:VEVENT
 BEGIN:VEVENT
 UID:uzjn84@design-reservoir
@@ -1469,6 +1469,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. EPOKA University ab
 URL:https://bccce.epoka.edu.al/2027/category-topics-5320.html
 END:VEVENT
 BEGIN:VEVENT
+UID:10befq8@design-reservoir
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Congreso de Innovación en la Construcción 2027: Abstract Deadli
+ ne
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Spanish-language ca
+ ll for technical case studies and research on integrated architectural a
+ nd structural design\, materials\, energy performance and education. Sub
+ mit 500–1000 words by 23:59 Uruguay time (UTC−3). Selected presenter
+ s must register for the April conference.
+URL:https://cicuy.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:8fq958@design-reservoir
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261221
@@ -1500,6 +1515,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. ARCH College of Des
  dings publisher\, fees and remote participation are not confirmed in the
   reviewed material.
 URL:https://www.archedu.org/research-confluence-design-impact/
+END:VEVENT
+BEGIN:VEVENT
+UID:1uvjj8o@design-reservoir
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:CA²RE Ghent 2027: Abstract Submission Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Extended deadline f
+ or design-driven and artistic research contributions on material inquiry
+ \, exhibition and assessment. Submit abstracts via EasyChair\; image rig
+ hts and credits required. Conference fee EUR 200 as previously listed\; 
+ cutoff hour not stated.
+URL:https://materialnarratives.eu/CA2RE-Ghent/submission.html
 END:VEVENT
 BEGIN:VEVENT
 UID:1lhmvpk@design-reservoir
@@ -1679,6 +1708,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Deadline for resear
 URL:https://ewh.ieee.org/conf/stem/author.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ddr2hk@design-reservoir
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:ACM DIS 2027: Paper and Pictorial Title and Abstract Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Provisional deadlin
+ e for titles and abstracts ahead of the January 18 full paper and pictor
+ ial submission at the ACM Designing Interactive Systems conference in St
+ ockholm. Check the individual track instructions and deadline updates be
+ fore submitting.
+URL:https://dis.acm.org/2027/contributing/
+END:VEVENT
+BEGIN:VEVENT
 UID:1do74ii@design-reservoir
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270111
@@ -1693,20 +1736,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. First joint call of
   CET through EPSS. At least three eligible teams from three participatin
  g countries are required\; national funder rules apply.
 URL:https://www.heritageresearch-hub.eu/call/rch-2027-call/
-END:VEVENT
-BEGIN:VEVENT
-UID:ddr2hk@design-reservoir
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-SUMMARY:ACM DIS 2027: Paper and Pictorial Title and Abstract Deadline
-LOCATION:Online submission\, Online
-DESCRIPTION:Announced dates\; confirm with organizer. Provisional deadlin
- e for titles and abstracts ahead of the January 18 full paper and pictor
- ial submission at the ACM Designing Interactive Systems conference in St
- ockholm. Check the individual track instructions and deadline updates be
- fore submitting.
-URL:https://dis.acm.org/2027/contributing/
 END:VEVENT
 BEGIN:VEVENT
 UID:15zlonp@design-reservoir
@@ -2441,6 +2470,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Purdue-led Indiana
 URL:https://healthtechquitylab.org/hcd-seminar/
 END:VEVENT
 BEGIN:VEVENT
+UID:5l2xwv@design-reservoir
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270222
+SUMMARY:Yebisu International Festival for Art & Alternative Visions 2027:
+  Rules of Play
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Announced dates\; confirm with organizer. Tokyo Photographic 
+ Art Museum festival exploring moving images and media art through exhibi
+ tions\, screenings\, performances and discussions. Exhibitions are free\
+ ; screenings and some events charge admission. Third-floor exhibition co
+ ntinues through March 22.
+URL:https://topmuseum.jp/exhibition/5425/
+END:VEVENT
+BEGIN:VEVENT
 UID:196f82n@design-reservoir
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270205
@@ -2453,6 +2497,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Exhibition at 21_21
  ral systems through design. Exhibition-specific admission fees not yet s
  tated on the program page.
 URL:https://www.2121designsight.jp/en/program/time/
+END:VEVENT
+BEGIN:VEVENT
+UID:zuwo5f@design-reservoir
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270510
+SUMMARY:Arata Isozaki Prints
+LOCATION:Saitama\, Japan
+DESCRIPTION:Announced dates\; confirm with organizer. Museum of Modern Ar
+ t\, Saitama exhibition on Arata Isozaki's use of prints to communicate a
+ rchitectural ideas and their relation to conceptual art. Admission JPY 1
+ 400 adults\, JPY 1120 high school and university students\; younger stud
+ ents free.
+URL:https://pref.spec.ed.jp/momas/2027isozaki
 END:VEVENT
 BEGIN:VEVENT
 UID:374qo6@design-reservoir
@@ -2576,6 +2634,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Getty Research Inst
  0\; talk and reception USD 100.
 URL:https://www.getty.edu/calendar/paul-r-williams-from-archive-to-exhibi
  tion-at-palm-springs-museum-of-art/
+END:VEVENT
+BEGIN:VEVENT
+UID:1vogh6g@design-reservoir
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Curious Methods: Contextual Design with Dynamic Landscape Systems
+LOCATION:Milwaukee\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. University of Wisco
+ nsin-Milwaukee lecture by Sean Burkholder and Karen Lutsky on experiment
+ al landscape methods\, changing coastal conditions and the temporal beha
+ vior of vegetation and water. Architecture and Urban Planning Building\,
+  Room 170\, 4–5 p.m. local time. Admission terms not stated.
+URL:https://uwm.edu/architecture/event/curious-methods/
 END:VEVENT
 BEGIN:VEVENT
 UID:mrvrxj@design-reservoir
@@ -3091,6 +3163,22 @@ DESCRIPTION:Announced dates\; confirm with organizer. Vitra Design Museum
 URL:https://www.design-museum.de/en/exhibitions/preview.html
 END:VEVENT
 BEGIN:VEVENT
+UID:14vwlho@design-reservoir
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270410
+SUMMARY:DTech Open Studio Exhibition 02: AI\, Design & Creativity
+LOCATION:Ithaca\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Cornell Design Tech
+  exhibition of work across computing\, architecture\, engineering\, huma
+ n ecology and the arts\, addressing applications and limitations of arti
+ ficial intelligence in creative work. Bibliowicz Family Gallery and John
+  Hartell Gallery\; weekdays 8 a.m.–4:30 p.m. Admission terms not state
+ d.
+URL:https://aap.cornell.edu/events/exhibition/dtech-open-studio-exhibitio
+ n-02-ai-design-creativity/
+END:VEVENT
+BEGIN:VEVENT
 UID:bmm575@design-reservoir
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270324
@@ -3469,6 +3557,22 @@ LOCATION:Newcastle upon Tyne\, United Kingdom
 DESCRIPTION:Announced dates\; confirm with organizer. Design conference e
  xamining artificial intelligence and digital products.
 URL:https://aixconf.co.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:dwdjdu@design-reservoir
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270424
+SUMMARY:Congreso de Innovación en la Construcción 2027
+LOCATION:Montevideo\, Uruguay
+DESCRIPTION:Announced dates\; confirm with organizer. In-person conferenc
+ e at Universidad Católica del Uruguay\, Edificio San José\, combining 
+ technical case studies and committee-reviewed contributions on structura
+ l design\, timber\, concrete\, low-carbon building and professional educ
+ ation. Industry sponsors are present\; this listing concerns the technic
+ al program. USD 88 through December 31\, USD 110 January–February\, US
+ D 132 from March subject to availability.
+URL:https://cicuy.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:hsz5qc@design-reservoir
