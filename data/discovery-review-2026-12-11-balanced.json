@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-11",
+  "baseline": {
+    "events": 328,
+    "archive": 273,
+    "design_weeks": 83,
+    "resources": 615,
+    "active_country_labels": 83,
+    "archive_country_labels": 115,
+    "design_week_country_labels": 50,
+    "combined": 147
+  },
+  "added": [
+    {
+      "name": "170th Birth Anniversary Exhibition: Asai Chu’s Kyoto Years—Transcending the Boundaries of Western-style Painting and Design",
+      "start": "2026-11-09",
+      "end": "2027-01-23",
+      "country": "Japan",
+      "source": "https://www.museum.kit.ac.jp/20261109a.html",
+      "evidence": "Kyoto Institute of Technology official Japanese-language exhibition, dates, venue and admission; verified 2026-12-11. Original summary and link only; no reuse license inferred.",
+      "access": "Kyoto Institute of Technology Museum and Archives exhibition tracing Asai Chu's contribution to design teaching and the modernization of Kyoto crafts through paintings, ceramics and lacquer designs from its collection. Second floor; admission JPY 200 adults, JPY 150 university students, free for high school students and younger. Check holiday closures.",
+      "announcement": "newly discovered; original announcement dates noted where available"
+    },
+    {
+      "name": "Shape Computation: Fifty Years — One Day Symposium",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "country": "United States",
+      "source": "https://architecture.mit.edu/events/shape-computation-fifty-years-one-day-symposium",
+      "evidence": "MIT official event and book announcement; verified 2026-12-11. Original summary and link only; no reuse license inferred.",
+      "access": "MIT Department of Architecture symposium with authors of the 2025 book on five decades of spatial computation, examining computational theory, applications and future methods. MIT Room W41-4101 and livestream, 10 a.m.–6 p.m. local time. Admission fee not stated.",
+      "announcement": "newly discovered; original announcement dates noted where available"
+    },
+    {
+      "name": "ICAnD 2027: Abstract Submission Deadline",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "country": "Online",
+      "source": "https://icand.ejust.edu.eg/",
+      "evidence": "E-JUST official call and submission guidelines; call opened November 29, 2026; verified 2026-12-11. Original summary and link only; no reuse license inferred.",
+      "access": "E-JUST Faculty of Art & Design invites 200–250-word English abstracts for paper or poster presentations on biological systems, craft, AI, visual communication and interdisciplinary design. Submit by 23:59 Cairo time. Separate student competition is restricted to Egyptian universities.",
+      "announcement": "newly discovered; original announcement dates noted where available"
+    },
+    {
+      "name": "Brutal Scotland",
+      "start": "2027-01-16",
+      "end": "2027-03-21",
+      "country": "United Kingdom",
+      "source": "https://www.vam.ac.uk/dundee/whatson/exhibitions/brutal-scotland",
+      "evidence": "V&A Dundee event and full exhibition schedule https://www.vam.ac.uk/dundee/info/inside-aardman-wallace-gromit-and-friends-exhibition-to-open-at-v-a-dundee-in-2027; verified 2026-12-11. Original summary and link only; no reuse license inferred.",
+      "access": "V&A Dundee display of Simon Phipps photographs examining Scottish postwar architecture across housing, education and public buildings. Upper Foyer; free, no booking required.",
+      "announcement": "newly discovered; original announcement dates noted where available"
+    },
+    {
+      "name": "Speculative Futures of AI: Abstract Submission Deadline",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "country": "Online",
+      "source": "https://www.hf.uio.no/imk/english/research/projects/humanities-hub-for-the-reimagination-of-ai/news/call-for-papers-sfai.html",
+      "evidence": "University of Oslo official November 24, 2026 call; verified 2026-12-11. Original summary and link only; no reuse license inferred.",
+      "access": "University of Oslo and SINTEF Digital call for contributions on AI, foresight, speculative fiction, material futures and creative work. Notifications scheduled for January 31. Deadline hour not stated.",
+      "announcement": "newly discovered; original announcement dates noted where available"
+    },
+    {
+      "name": "Actionable Prototypes: Material Strategies for Climate Mitigation and Adaptation",
+      "start": "2027-01-21",
+      "end": "2027-01-22",
+      "country": "United States",
+      "source": "https://architecture.tulane.edu/events/actionable-prototypes-symposium",
+      "evidence": "Tulane official event and speaker program; verified 2026-12-11. Original summary and link only; no reuse license inferred.",
+      "access": "Tulane University Center on Climate Change and Urbanism symposium on material sourcing, prototyping, testing and application in climate-responsive buildings. Richardson Memorial Hall; January 21 keynote at 5 p.m. and January 22 sessions 9 a.m.–5 p.m. Public program; fee not stated.",
+      "announcement": "newly discovered; original announcement dates noted where available"
+    },
+    {
+      "name": "ICED27: Workshop Submission Deadline",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "country": "Online",
+      "source": "https://iced.designsociety.org/participate",
+      "evidence": "Design Society official ICED27 participation calendar; verified 2026-12-11. Original summary and link only; no reuse license inferred.",
+      "access": "Design Society call for workshop proposals for the August 2027 engineering design conference in Hamburg. Deadline 23:59 CET. Separate from the full-paper submission route.",
+      "announcement": "newly discovered; original announcement dates noted where available"
+    },
+    {
+      "name": "V&A Illustration Awards",
+      "start": "2027-02-13",
+      "end": "2027-08-22",
+      "country": "United Kingdom",
+      "source": "https://www.vam.ac.uk/dundee/whatson/exhibitions/v-a-illustration-awards",
+      "evidence": "V&A Dundee event and full exhibition schedule https://www.vam.ac.uk/dundee/info/inside-aardman-wallace-gromit-and-friends-exhibition-to-open-at-v-a-dundee-in-2027; verified 2026-12-11. Original summary and link only; no reuse license inferred.",
+      "access": "V&A Dundee displays work selected in the 2026 illustration awards, including book art, posters, installations and moving images. Michelin Design Gallery; free, no booking required.",
+      "announcement": "newly discovered; original announcement dates noted where available"
+    },
+    {
+      "name": "Climate-responsive Design: Recent Works in the Jungle",
+      "start": "2027-03-04",
+      "end": "2027-03-04",
+      "country": "Online",
+      "source": "https://www.unlv.edu/announcement/college-fine-arts/spring-2027-unlv-architecture-guest-lectures-announced",
+      "evidence": "UNLV official December 2, 2026 lecture announcement; verified 2026-12-11. Original summary and link only; no reuse license inferred.",
+      "access": "University of Nevada, Las Vegas School of Architecture public lecture with Oliver Schuette and Marije van Lidth de Jeude on climate-responsive architecture in Costa Rica. Free live Zoom session, 1–2:15 p.m. Pacific time.",
+      "announcement": "newly discovered; original announcement dates noted where available"
+    },
+    {
+      "name": "ICAnD 2027: E-JUST International Conference on Art & Design",
+      "start": "2027-03-16",
+      "end": "2027-03-18",
+      "country": "Egypt",
+      "source": "https://icand.ejust.edu.eg/",
+      "evidence": "E-JUST Faculty of Art & Design official conference, venue, call and fee schedule; verified 2026-12-11. Original summary and link only; no reuse license inferred.",
+      "access": "Egypt-Japan University of Science and Technology conference on relationships between natural processes, human creativity and technology. Research tracks include product design, architecture, visual media and materials. Campus in New Borg El Arab, Alexandria; online presenter rates available. International attendance without paper USD 100 early or 120 regular. Registration closes February 15.",
+      "announcement": "newly discovered; original announcement dates noted where available"
+    },
+    {
+      "name": "Climate-responsive Design: Recent Works in the Desert",
+      "start": "2027-03-23",
+      "end": "2027-03-23",
+      "country": "Online",
+      "source": "https://www.unlv.edu/announcement/college-fine-arts/spring-2027-unlv-architecture-guest-lectures-announced",
+      "evidence": "UNLV official December 2, 2026 lecture announcement; verified 2026-12-11. Original summary and link only; no reuse license inferred.",
+      "access": "University of Nevada, Las Vegas School of Architecture public lecture by Joseph Dangaran on climate-responsive architecture in desert settings. Free live Zoom session, 1–2:15 p.m. Pacific time.",
+      "announcement": "newly discovered; original announcement dates noted where available"
+    },
+    {
+      "name": "Speculative Futures of AI",
+      "start": "2027-04-12",
+      "end": "2027-04-13",
+      "country": "Norway",
+      "source": "https://www.hf.uio.no/imk/english/research/projects/humanities-hub-for-the-reimagination-of-ai/news/call-for-papers-sfai.html",
+      "evidence": "University of Oslo official November 24, 2026 conference call and data policy; verified 2026-12-11. Original summary and link only; no reuse license inferred.",
+      "access": "University of Oslo and SINTEF Digital hybrid conference examining how speculative methods, creative work and emerging AI technologies interact. Forum at Forskningsparken and Zoom; public event. Fee not stated. Abstract deadline January 17. Presentation recordings are held privately unless presenters request public release.",
+      "announcement": "newly discovered; original announcement dates noted where available"
+    },
+    {
+      "name": "CLADE 2027: 3er Congreso Latinoamericano de Diseño Escénico",
+      "start": "2027-04-22",
+      "end": "2027-04-24",
+      "country": "Brazil",
+      "source": "https://congresolatdiscenico.com/",
+      "evidence": "Official bilingual CLADE organizer program, dates and fee table; verified 2026-12-11. Original summary and link only; no reuse license inferred.",
+      "access": "Conference organized by ADEA and Grafías da Cena Brasil with UDESC collaborators on scenography, production methods, performance, bodies and technology. Spanish and Portuguese program; attendance free with registration. Presenter call closed December 4; presentation fees apply.",
+      "announcement": "newly discovered; original announcement dates noted where available"
+    },
+    {
+      "name": "Indian Ocean Craft Triennial Australia 2027: When You Look at the Ocean, You See the Sky",
+      "start": "2027-09-17",
+      "end": "2027-12-05",
+      "country": "Australia",
+      "source": "https://www.curtin.edu.au/jcg/exhibitions/indian-ocean-craft-triennial-australia-2027/",
+      "evidence": "Curtin University John Curtin Gallery official exhibition page; verified 2026-12-11. Original summary and link only; no reuse license inferred.",
+      "access": "John Curtin Gallery exhibition of contemporary craft from across the Indian Ocean, examining inherited material techniques and exchange between local and transregional practices. Gallery exhibition dates confirmed; admission terms not specified on the event page.",
+      "announcement": "newly discovered; original announcement dates noted where available"
+    }
+  ],
+  "updated": [
+    {
+      "name": "EMERGE 2027: Product Design Research Paper Deadline",
+      "old": "2026-12-25",
+      "new": "2026-12-31",
+      "sources": [
+        "https://emergeconf.org/",
+        "https://www.ir.iitb.ac.in/node/280"
+      ]
+    }
+  ],
+  "archived": [],
+  "historical_additions": [],
+  "coverage": {
+    "US": "MIT Massachusetts, UNLV Nevada, Tulane Louisiana, Arizona, Penn, Penn State, Pratt, FIT, UCF Florida, Clemson South Carolina, CCA California; major-source MIT and broad university/museum searches. Rotating scan, not all 50 states or a verified complete rolling cycle.",
+    "Europe": "V&A Dundee, Design Society Hamburg, University of Oslo, University of Turku, Helsinki, German Design Council leads; no aggregator imported.",
+    "Canada": "DesignTO, IDS Toronto, CAAD Futures; existing or tentative and sales-led opportunities not added.",
+    "Asia": "Japanese-language Kyoto Institute of Technology, Koriyama municipal museum, 21_21 Design Sight; IIT Bombay deadline correction.",
+    "Oceania": "Curtin University gallery added; Fiji PIURN scope still not confirmed; NZ Design Week lead not duplicated.",
+    "Africa": "Egypt-Japan University of Science and Technology; Cairo ICCAUA existing parallel program; Nigeria IFLA lead held pending primary corroboration; Kenya, Ghana and South African queries yielded no confirmed new item.",
+    "Latin_America": "Spanish-language CLADE Brazil, REFAL Colombia, Universidad Nacional de Colombia and Ecuador UTEQ; CLADE added.",
+    "Caribbean": "University and regional event searches; Trinidad event professionals gathering only month announced and weak scope; no additions.",
+    "Middle_East": "Qatar Museums Design Doha and Lebanon We Design Beirut leads; no additions; no Saudi events.",
+    "disciplinary": "AI futures, engineering workshops, natural intelligence, architecture, material prototyping, graphic illustration, scenography, craft and history."
+  },
+  "held": [
+    {
+      "name": "DesignTO thematic exhibition",
+      "reason": "Closing date tentative in call",
+      "source": "https://designto.org/exhibition-call/"
+    },
+    {
+      "name": "CCA architecture lecture series",
+      "reason": "Provisional calendar holds",
+      "source": "https://campusevents.cca.edu/events/UWYRguDGqC8GE53WpSX6/HaBPJ2Gmy1hh16HC6c1P"
+    },
+    {
+      "name": "PIURN Fiji",
+      "reason": "Design-specific program unverified",
+      "source": "https://piurn.org/"
+    },
+    {
+      "name": "Caribbean Design With Purpose",
+      "reason": "Only month announced; event industry focus",
+      "source": "https://www.caribbeaneventsociety.com/events/design-with-purpose"
+    },
+    {
+      "name": "IFLA Africa",
+      "reason": "Primary organizing association confirmation still pending",
+      "source": "https://www.africanpublicspaces.org/ifla-africa-2027-conference-call-for-papers/"
+    }
+  ],
+  "submissions": [
+    {
+      "issue": 5,
+      "status": "held",
+      "comment": 7621905544
+    },
+    {
+      "issue": 6,
+      "status": "held",
+      "comment": 7621906249
+    }
+  ],
+  "result": {
+    "events": 342,
+    "archive": 273,
+    "design_weeks": 83,
+    "resources": 615,
+    "active_country_labels": 84,
+    "archive_country_labels": 115,
+    "design_week_country_labels": 50,
+    "combined": 147
+  },
+  "dataset_commit": "a5dae4c384b9be6266ce56b51e2936b03f9c1012",
+  "release": "Live homepage, calendar and archive accessible. Latest data deployment not independently verified. No changes to site appearance."
+}
