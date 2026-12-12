@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-12",
+  "baseline": {
+    "events": 338,
+    "archive": 277,
+    "weeks": 83,
+    "resources": 615,
+    "active_country_labels": 84,
+    "archive_country_labels": 115,
+    "week_country_labels": 50,
+    "combined": 147
+  },
+  "after": {
+    "events": 349,
+    "archive": 277,
+    "weeks": 83,
+    "resources": 615,
+    "active_country_labels": 85,
+    "archive_country_labels": 115,
+    "week_country_labels": 50,
+    "combined": 147
+  },
+  "added": [
+    {
+      "name": "Edie McKee Harper: Modernist at Play",
+      "start": "2026-10-17",
+      "end": "2027-01-24",
+      "country": "United States",
+      "source": "https://www.taftmuseum.org/exhibitions/edieharper/",
+      "evidence": "Taft Museum exhibition and admission https://www.taftmuseum.org/tickets/; verified 2026-12-12. Original summary and link only; no blanket reuse license inferred.",
+      "access": "Taft Museum of Art survey of Harper's modernist work in illustration, weaving, photography, enamel and print, accompanied by a catalogue. Fifth Third Gallery. Admission USD 15 adults, USD 12 seniors; free Sundays and Mondays and for eligible groups.",
+      "announcement": "newly discovered, original announcement date not confirmed in this review"
+    },
+    {
+      "name": "January Design Lecture: Mind the Matter",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "country": "United States",
+      "source": "https://aiacolumbus.org/events/january-design-lecture-mind-the-matter/",
+      "evidence": "AIA Columbus official program, registration and fees; verified 2026-12-12. Original summary and link only; no blanket reuse license inferred.",
+      "access": "AIA Columbus lecture with Frank Jacobus, director of Ohio State's Knowlton School, discussing material experiments, fabrication, furniture prototypes and architectural pedagogy. Center for Architecture and Design, noon to 1 p.m.; USD 30 nonmembers, free for listed members and students.",
+      "announcement": "newly discovered, original announcement date not confirmed in this review"
+    },
+    {
+      "name": "Contemporary Metal and Lacquer from Japan",
+      "start": "2027-02-27",
+      "end": "2027-08-08",
+      "country": "United States",
+      "source": "https://new.artsmia.org/exhibition/contemporary-metal-lacquer-japan",
+      "evidence": "Mia official exhibition dates, venue and access; verified 2026-12-12. Original summary and link only; no blanket reuse license inferred.",
+      "access": "Minneapolis Institute of Art exhibition of 56 functional objects by individual Japanese makers, examining metalwork and lacquer techniques. Mary Griggs Burke Gallery of Japanese Art; free admission.",
+      "announcement": "newly discovered, original announcement date not confirmed in this review"
+    },
+    {
+      "name": "ACM Creativity & Cognition 2027: Phase I Abstract Deadline",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "country": "Online",
+      "source": "https://cc.acm.org/2027/",
+      "evidence": "ACM official conference calendar and organizer timeline https://cc.acm.org/2027/organizers/timeline/; verified 2026-12-12. Original summary and link only; no blanket reuse license inferred.",
+      "access": "ACM SIGCHI abstract deadline for papers, pictorials and artworks concerning tacit knowledge, creative cognition, material agency, archives and computational creativity. Submissions open December 15, 2026; deadline 23:59 Anywhere on Earth.",
+      "announcement": "newly discovered, original announcement date not confirmed in this review"
+    },
+    {
+      "name": "ACM Creativity & Cognition 2027: Phase I Full Submission Deadline",
+      "start": "2027-01-25",
+      "end": "2027-01-25",
+      "country": "Online",
+      "source": "https://cc.acm.org/2027/",
+      "evidence": "ACM official conference calendar and organizer timeline https://cc.acm.org/2027/organizers/timeline/; verified 2026-12-12. Original summary and link only; no blanket reuse license inferred.",
+      "access": "Full submissions for the papers, pictorials and artworks tracks of the ACM Creativity & Cognition virtual conference. Abstract deadline January 19; full submission deadline 23:59 Anywhere on Earth.",
+      "announcement": "newly discovered, original announcement date not confirmed in this review"
+    },
+    {
+      "name": "ACM Creativity & Cognition 2027: Creativity and the Unseen",
+      "start": "2027-06-13",
+      "end": "2027-06-16",
+      "country": "Online",
+      "source": "https://cc.acm.org/2027/",
+      "evidence": "ACM official conference and calendar https://cc.acm.org/2027/organizers/timeline/; verified 2026-12-12. Original summary and link only; no blanket reuse license inferred.",
+      "access": "ACM SIGCHI virtual conference bringing together computing, art, psychology and design to study embodied cognition, creative inheritance, craft and human-AI collaboration. Registration fee not confirmed; abstract deadline January 19 and full submissions January 25.",
+      "announcement": "newly discovered, original announcement date not confirmed in this review"
+    },
+    {
+      "name": "BICeBé 2027: International Poster Submission Deadline",
+      "start": "2027-04-02",
+      "end": "2027-04-02",
+      "country": "Online",
+      "source": "https://bicebebolivia.com/convocatorias/",
+      "evidence": "Official bilingual participation rules https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf; verified 2026-12-12. Original summary and link only; no blanket reuse license inferred.",
+      "access": "Free international poster call from Bienal de Diseño y Cartel Bolivia, covering cultural, social, advertising and motion posters plus unpublished themes. Deadline 23:59 Bolivia time (UTC-4). Generative AI is prohibited; authors retain copyright while submissions enter the biennial archive.",
+      "announcement": "newly discovered, original announcement date not confirmed in this review"
+    },
+    {
+      "name": "BICeBé 2027: Bienal de Diseño y Cartel Bolivia (Santa Cruz)",
+      "start": "2027-11-18",
+      "end": "2027-11-20",
+      "country": "Bolivia",
+      "source": "https://bicebebolivia.com/",
+      "evidence": "Official BICeBé 2027 organizer and date banner; https://bicebebolivia.com/envio-de-carteles/; verified 2026-12-12. Original summary and link only; no blanket reuse license inferred.",
+      "access": "Santa Cruz dates for the Bolivian biennial of visual communication, posters and design education, with congress, workshops and exhibitions. Exact venue, session schedule and attendance fees not yet confirmed. Separate La Paz program November 22–25.",
+      "announcement": "newly discovered, original announcement date not confirmed in this review"
+    },
+    {
+      "name": "BICeBé 2027: Bienal de Diseño y Cartel Bolivia (La Paz)",
+      "start": "2027-11-22",
+      "end": "2027-11-25",
+      "country": "Bolivia",
+      "source": "https://bicebebolivia.com/",
+      "evidence": "Official BICeBé organizer date banner and participation rules https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf; verified 2026-12-12. Original summary and link only; no blanket reuse license inferred.",
+      "access": "La Paz dates for the Bolivian biennial of visual communication and poster design. International poster winners are scheduled to be announced November 24. Exact venue, session schedule and attendance fees remain pending.",
+      "announcement": "newly discovered, original announcement date not confirmed in this review"
+    },
+    {
+      "name": "吉田璋也のデザイン ―新作民藝運動が目指した未来 (Shoya Yoshida and the New Mingei Movement)",
+      "start": "2027-10-09",
+      "end": "2027-11-23",
+      "country": "Japan",
+      "source": "https://tottori-moa.jp/exhibition/view/yoshidashouya/",
+      "evidence": "Tottori Prefectural Museum official Japanese exhibition and November 30 schedule https://tottori-moa.jp/exhibition/view/; verified 2026-12-12. Original summary and link only; no blanket reuse license inferred.",
+      "access": "Tottori Prefectural Museum of Art exhibition on physician and designer Shoya Yoshida's work linking regional handicraft, everyday products, production and distribution. Third-floor exhibition gallery. Planned adult fee JPY 1,500; check final rates and closures.",
+      "announcement": "newly discovered, original announcement date not confirmed in this review"
+    },
+    {
+      "name": "The LEGO® Exhibition: Building Worlds",
+      "start": "2027-05-31",
+      "end": "2028-04-23",
+      "country": "United Kingdom",
+      "source": "https://beta.designmuseum.org/exhibitions-and-displays/the-lego-exhibition-building-worlds",
+      "evidence": "Design Museum official exhibition and future program https://designmuseum.org/exhibitions-and-displays/future-exhibitions-and-displays; verified 2026-12-12. Original summary and link only; no blanket reuse license inferred.",
+      "access": "Design Museum exhibition developed with the LEGO Group, using archival objects and examples of making to examine the toy system's development, play and its influence on artists, architects and designers. Public ticket sales expected in 2027; members' preview May 28–30.",
+      "announcement": "recent announcement indexed December 11, 2026"
+    }
+  ],
+  "updated": [],
+  "archived": [],
+  "historical_additions": [],
+  "coverage": {
+    "US": "Cooper Hewitt, MoMA, Walker, Mia, AIA Columbus, Taft; university searches Iowa State and Virginia yielded no qualifying new listings. Rotating state scan, not complete daily cycle.",
+    "Europe": "Design Museum London, La Biennale Venice, Helsinki, Dutch and continental discovery queries. Venice and Helsinki already indexed.",
+    "Canada": "RGD Vancouver already indexed; Expo Design held/excluded as trade-led pending substantive program.",
+    "Asia": "Japanese-language Tottori museum, Panasonic, Tottori Folk Crafts Museum; no Saudi additions.",
+    "Africa": "KNUST Ghana and Design Society Dakar already indexed; South Africa education event registration passed and weak direct fit.",
+    "Latin_America": "BICeBé official bilingual sources and Peru UNT Spanish-language source; Peru duplicate.",
+    "Caribbean": "UWI Grenada existing; broader Caribbean queries no confirmed new additions.",
+    "Oceania": "Australia market sales-led; Pacific island searches did not yield verified new qualifying entries.",
+    "Middle_East": "Qatar Museums Interlaced closing date verified but opening date not established in this pass. No new Saudi listings.",
+    "disciplinary": "Creative cognition, HCI, STEAM, material design, pedagogy, graphic design, craft, museum archives, architectural research; foresight search did not yield qualifying new entry."
+  },
+  "held": [
+    {
+      "name": "Artistry and Abundance: American Crazy Quilts",
+      "reason": "Mia official listing and detail disagree on dates",
+      "source": "https://new.artsmia.org/exhibition/american-crazy-quilts"
+    },
+    {
+      "name": "INTERLACED Dialogues in Design",
+      "reason": "opening date not established",
+      "source": "https://qm.org.qa/en/calendar/interlaced-dialogues-in-design/"
+    },
+    {
+      "name": "Expo Design Quebec",
+      "reason": "trade-led; detailed educational program pending",
+      "source": "https://int.design/en/expo-design/"
+    },
+    {
+      "name": "Big Design Market Australia",
+      "reason": "retail market",
+      "source": "https://melbourne.thebigdesignmarket.com/"
+    }
+  ],
+  "issues": [
+    {
+      "number": 5,
+      "decision": "hold",
+      "source": "https://gee.app/tools/local-csv-sql-explorer/",
+      "reason": "specific page inaccessible; tool execution, operator provenance and privacy not independently established"
+    },
+    {
+      "number": 6,
+      "decision": "hold",
+      "source": "https://gee.app/tools/graphviz-online/",
+      "reason": "page and terms now accessible; operator identity and independent execution/network verification outstanding; policy discloses telemetry"
+    }
+  ],
+  "rights": "No third-party images, datasets or long text copied. Original descriptions and links only.",
+  "live_before": "Homepage, calendar, archive accessible; live deployment of new commit to be verified separately."
+}
