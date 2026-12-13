@@ -5235,4 +5235,165 @@ DESCRIPTION:Announced dates\; confirm with organizer. UN-Habitat and Mexi
 URL:https://wuf.unhabitat.org/news/un-habitat-and-mexico-city-unveil-date
  s-world-urban-forum-14
 END:VEVENT
+BEGIN:VEVENT
+UID:tzdn6i@design-reservoir
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Engage! Designing for Community Power
+LOCATION:Philadelphia\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. PennPraxis summit c
+ oncluding a three-year case study program on community-engaged design. D
+ iscusses methods of public participation\, planning\, place-keeping and 
+ evaluation with community leaders\, students and policymakers. Fringe Ar
+ ts\; registration announced\, fee not stated.
+URL:https://www.design.upenn.edu/events/engage-designing-community-power
+END:VEVENT
+BEGIN:VEVENT
+UID:1gwt960@design-reservoir
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Allan Wexler: The Fine Art of Applied Art
+LOCATION:Philadelphia\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Public Weitzman Sch
+ ool and Institute of Contemporary Art lecture on work between architectu
+ re\, art and everyday objects\, including a forthcoming collaborative co
+ okbook examining design and culinary performance. ICA\, 6 p.m.\; free\; 
+ Zoom and registration links pending.
+URL:https://www.design.upenn.edu/events/allan-wexler-fine-art-applied-art
+END:VEVENT
+BEGIN:VEVENT
+UID:stjle2@design-reservoir
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270719
+SUMMARY:The Many Styles of Paula Scher—Icon of Graphic Design
+LOCATION:Zurich\, Switzerland
+DESCRIPTION:Announced dates\; confirm with organizer. Museum für Gestalt
+ ung Zürich survey of Scher's typography\, posters\, identities\, wayfin
+ ding and maps across five decades\, with exhibition design by Scher. Aus
+ stellungsstrasse 60\; CHF 15 regular\, 10 reduced\; free Thursday after 
+ 5 p.m. and under 20.
+URL:https://museum-gestaltung.ch/en/exhibition/many-styles-paula-scher-ic
+ on-graphic-design
+END:VEVENT
+BEGIN:VEVENT
+UID:1xk1xs8@design-reservoir
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270906
+SUMMARY:maxxx bill—form + space
+LOCATION:Zurich\, Switzerland
+DESCRIPTION:Announced dates\; confirm with organizer. Museum für Gestalt
+ ung Zürich exhibition examining Max Bill's product design\, teaching an
+ d international connections through objects\, graphics\, architectural p
+ rojects and archival media. Ausstellungsstrasse 60\; CHF 15 regular\, 10
+  reduced\; free Thursday after 5 p.m. and under 20.
+URL:https://museum-gestaltung.ch/en/exhibition/maxxx-bill-form-space
+END:VEVENT
+BEGIN:VEVENT
+UID:6gec93@design-reservoir
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20280103
+SUMMARY:Clean by Design
+LOCATION:Zurich\, Switzerland
+DESCRIPTION:Announced dates\; confirm with organizer. Museum für Gestalt
+ ung Zürich exhibition examining cleaning\, maintenance and modernist id
+ eals through objects\, architecture and everyday routines. Ausstellungss
+ trasse 60\; CHF 15 regular\, 10 reduced\; free Thursday after 5 p.m. and
+  under 20.
+URL:https://museum-gestaltung.ch/en/exhibition/clean-design
+END:VEVENT
+BEGIN:VEVENT
+UID:180xkfm@design-reservoir
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270222
+SUMMARY:生誕130年 東郷青児展 (130th Anniversary of the Birth of T
+ ogo Seiji)
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Announced dates\; confirm with organizer. SOMPO Museum of Art
+  retrospective combining paintings with commercial illustrations\, book 
+ covers\, wrapping paper and packaging from its holdings. Relevant to the
+  relationship between Japanese modern art and graphic design. Admission 
+ JPY 1600 at door for age 26+\, 1100 for age 25 and younger\, free for sc
+ hoolchildren\; advance discounts available.
+URL:https://www.sompo-museum.org/exhibitions/2025/togoseiji-130th-anniver
+ sary/
+END:VEVENT
+BEGIN:VEVENT
+UID:1ftp9ws@design-reservoir
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20270907
+SUMMARY:Sovereign Stitches + Wild Weaves
+LOCATION:Montreal\, Canada
+DESCRIPTION:Announced dates\; confirm with organizer. McCord Stewart Muse
+ um exhibition curated by Wanda Nanibush and Sage Paul\, bringing togethe
+ r Indigenous artists across more than 30 nations. Examines kinship\, anc
+ estral futures\, customary making and contemporary art through fashion\,
+  craft and material culture. Museum tickets apply\; members free.
+URL:https://www.musee-mccord-stewart.ca/en/exhibitions/sovereign-stitches
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:1v3iz74@design-reservoir
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:REMADE 2027: Extended Abstract Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Extended call for r
+ esearch abstracts on circular manufacturing\, material recovery\, life-c
+ ycle and material-flow analysis. Paper submission follows January 22. De
+ adline time not stated\; conference registration is paid.
+URL:https://remadeinstitute.org/2027-conference/call-for-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:ekjsiz@design-reservoir
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:REMADE Circular Economy Technology Summit & Conference
+LOCATION:Tempe\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. REMADE Institute an
+ d Ellen MacArthur Foundation conference at Arizona State University's Gl
+ obal Futures Laboratory on circular manufacturing\, resource recovery an
+ d systems analysis. Paid registration: USD 1099 early public rate\, USD 
+ 499 students\; other rates apply. Abstract deadline December 16.
+URL:https://remadeinstitute.org/2027-conference/
+END:VEVENT
+BEGIN:VEVENT
+UID:lthg2o@design-reservoir
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:eCAADe RIS 2027: Extended Abstract and Workshop Proposal Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. University of Minho
+  symposium call for anonymous 1000–1500-word extended abstracts and se
+ parate workshop proposals on uncertain material behavior\, sensing and a
+ daptive fabrication. Deadline hour not stated. Paper call opens January 
+ 15\, 2027 according to the call page\; dates page contains an inconsiste
+ nt opening year.
+URL:https://ecaaderis2027.eu/call-for-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:fpc2at@design-reservoir
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270605
+SUMMARY:eCAADe Regional International Symposium 2027: Designing Through U
+ ncertainty
+LOCATION:Guimarães\, Portugal
+DESCRIPTION:Announced dates\; confirm with organizer. University of Minho
+  and Guimarães Design Institute symposium on computational design\, fee
+ dback\, material variability and distributed fabrication. Paid registrat
+ ion required\; published regular rates EUR 160 early or 200 standard\, s
+ tudent discounts. Registration milestone dates differ across organizer p
+ ages\; confirm before payment.
+URL:https://ecaaderis2027.eu/
+END:VEVENT
 END:VCALENDAR
