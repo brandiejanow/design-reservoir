@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-13",
+  "baseline": {
+    "events": 346,
+    "archive": 280,
+    "weeks": 83,
+    "resources": 615
+  },
+  "after": {
+    "events": 357,
+    "archive": 281,
+    "weeks": 83,
+    "resources": 615
+  },
+  "country_labels": {
+    "active": 85,
+    "archive": 115,
+    "weeks": 50,
+    "combined": 147,
+    "excludes": "Online"
+  },
+  "added": [
+    {
+      "name": "Engage! Designing for Community Power",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "country": "United States",
+      "url": "https://www.design.upenn.edu/events/engage-designing-community-power",
+      "evidence": "University of Pennsylvania official event; verified 2026-12-13. Original summary and link only; no blanket reuse license inferred.",
+      "access": "PennPraxis summit concluding a three-year case study program on community-engaged design. Discusses methods of public participation, planning, place-keeping and evaluation with community leaders, students and policymakers. Fringe Arts; registration announced, fee not stated.",
+      "announcement": "newly discovered; not confirmed newly announced"
+    },
+    {
+      "name": "Allan Wexler: The Fine Art of Applied Art",
+      "start": "2027-03-18",
+      "end": "2027-03-18",
+      "country": "United States",
+      "url": "https://www.design.upenn.edu/events/allan-wexler-fine-art-applied-art",
+      "evidence": "University of Pennsylvania official lecture and series; verified 2026-12-13. Original summary and link only; no blanket reuse license inferred.",
+      "access": "Public Weitzman School and Institute of Contemporary Art lecture on work between architecture, art and everyday objects, including a forthcoming collaborative cookbook examining design and culinary performance. ICA, 6 p.m.; free; Zoom and registration links pending.",
+      "announcement": "newly discovered; not confirmed newly announced"
+    },
+    {
+      "name": "The Many Styles of Paula Scher—Icon of Graphic Design",
+      "start": "2027-02-12",
+      "end": "2027-07-18",
+      "country": "Switzerland",
+      "url": "https://museum-gestaltung.ch/en/exhibition/many-styles-paula-scher-icon-graphic-design",
+      "evidence": "Museum official exhibition dates and admission; verified 2026-12-13. Original summary and link only; no blanket reuse license inferred.",
+      "access": "Museum für Gestaltung Zürich survey of Scher's typography, posters, identities, wayfinding and maps across five decades, with exhibition design by Scher. Ausstellungsstrasse 60; CHF 15 regular, 10 reduced; free Thursday after 5 p.m. and under 20.",
+      "announcement": "newly discovered; not confirmed newly announced"
+    },
+    {
+      "name": "maxxx bill—form + space",
+      "start": "2027-04-02",
+      "end": "2027-09-05",
+      "country": "Switzerland",
+      "url": "https://museum-gestaltung.ch/en/exhibition/maxxx-bill-form-space",
+      "evidence": "Museum official exhibition dates and admission; verified 2026-12-13. Original summary and link only; no blanket reuse license inferred.",
+      "access": "Museum für Gestaltung Zürich exhibition examining Max Bill's product design, teaching and international connections through objects, graphics, architectural projects and archival media. Ausstellungsstrasse 60; CHF 15 regular, 10 reduced; free Thursday after 5 p.m. and under 20.",
+      "announcement": "newly discovered; not confirmed newly announced"
+    },
+    {
+      "name": "Clean by Design",
+      "start": "2027-08-27",
+      "end": "2028-01-02",
+      "country": "Switzerland",
+      "url": "https://museum-gestaltung.ch/en/exhibition/clean-design",
+      "evidence": "Museum official exhibition dates and admission; verified 2026-12-13. Original summary and link only; no blanket reuse license inferred.",
+      "access": "Museum für Gestaltung Zürich exhibition examining cleaning, maintenance and modernist ideals through objects, architecture and everyday routines. Ausstellungsstrasse 60; CHF 15 regular, 10 reduced; free Thursday after 5 p.m. and under 20.",
+      "announcement": "newly discovered; not confirmed newly announced"
+    },
+    {
+      "name": "生誕130年 東郷青児展 (130th Anniversary of the Birth of Togo Seiji)",
+      "start": "2027-01-09",
+      "end": "2027-02-21",
+      "country": "Japan",
+      "url": "https://www.sompo-museum.org/exhibitions/2025/togoseiji-130th-anniversary/",
+      "evidence": "SOMPO Museum Japanese exhibition page and ticket schedule; verified 2026-12-13. Original summary and link only; no blanket reuse license inferred.",
+      "access": "SOMPO Museum of Art retrospective combining paintings with commercial illustrations, book covers, wrapping paper and packaging from its holdings. Relevant to the relationship between Japanese modern art and graphic design. Admission JPY 1600 at door for age 26+, 1100 for age 25 and younger, free for schoolchildren; advance discounts available.",
+      "announcement": "newly discovered; not confirmed newly announced"
+    },
+    {
+      "name": "Sovereign Stitches + Wild Weaves",
+      "start": "2026-11-26",
+      "end": "2027-09-06",
+      "country": "Canada",
+      "url": "https://www.musee-mccord-stewart.ca/en/exhibitions/sovereign-stitches/",
+      "evidence": "Museum exhibition and November 25 press release https://www.musee-mccord-stewart.ca/en/news/sovereign-stitches-wild-weaves/; verified 2026-12-13. Original summary and link only; no blanket reuse license inferred.",
+      "access": "McCord Stewart Museum exhibition curated by Wanda Nanibush and Sage Paul, bringing together Indigenous artists across more than 30 nations. Examines kinship, ancestral futures, customary making and contemporary art through fashion, craft and material culture. Museum tickets apply; members free.",
+      "announcement": "newly discovered; not confirmed newly announced"
+    },
+    {
+      "name": "REMADE 2027: Extended Abstract Deadline",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "country": "Online",
+      "url": "https://remadeinstitute.org/2027-conference/call-for-papers/",
+      "evidence": "REMADE Institute official call and extended deadline; verified 2026-12-13. Original summary and link only; no blanket reuse license inferred.",
+      "access": "Extended call for research abstracts on circular manufacturing, material recovery, life-cycle and material-flow analysis. Paper submission follows January 22. Deadline time not stated; conference registration is paid.",
+      "announcement": "newly discovered; not confirmed newly announced"
+    },
+    {
+      "name": "REMADE Circular Economy Technology Summit & Conference",
+      "start": "2027-04-07",
+      "end": "2027-04-08",
+      "country": "United States",
+      "url": "https://remadeinstitute.org/2027-conference/",
+      "evidence": "Organizer conference, call and https://remadeinstitute.org/2027-conference/conference-registration/; verified 2026-12-13. Original summary and link only; no blanket reuse license inferred.",
+      "access": "REMADE Institute and Ellen MacArthur Foundation conference at Arizona State University's Global Futures Laboratory on circular manufacturing, resource recovery and systems analysis. Paid registration: USD 1099 early public rate, USD 499 students; other rates apply. Abstract deadline December 16.",
+      "announcement": "newly discovered; not confirmed newly announced"
+    },
+    {
+      "name": "eCAADe RIS 2027: Extended Abstract and Workshop Proposal Deadline",
+      "start": "2027-03-01",
+      "end": "2027-03-01",
+      "country": "Online",
+      "url": "https://ecaaderis2027.eu/call-for-papers/",
+      "evidence": "Official call and dates https://ecaaderis2027.eu/important-dates/; verified 2026-12-13. Original summary and link only; no blanket reuse license inferred.",
+      "access": "University of Minho symposium call for anonymous 1000–1500-word extended abstracts and separate workshop proposals on uncertain material behavior, sensing and adaptive fabrication. Deadline hour not stated. Paper call opens January 15, 2027 according to the call page; dates page contains an inconsistent opening year.",
+      "announcement": "newly discovered; not confirmed newly announced"
+    },
+    {
+      "name": "eCAADe Regional International Symposium 2027: Designing Through Uncertainty",
+      "start": "2027-06-03",
+      "end": "2027-06-04",
+      "country": "Portugal",
+      "url": "https://ecaaderis2027.eu/",
+      "evidence": "Official dates https://ecaaderis2027.eu/important-dates/ ; host https://ecaaderis2027.eu/host-institutions/ ; fees https://ecaaderis2027.eu/registration/; verified 2026-12-13. Original summary and link only; no blanket reuse license inferred.",
+      "access": "University of Minho and Guimarães Design Institute symposium on computational design, feedback, material variability and distributed fabrication. Paid registration required; published regular rates EUR 160 early or 200 standard, student discounts. Registration milestone dates differ across organizer pages; confirm before payment.",
+      "announcement": "newly discovered; not confirmed newly announced"
+    }
+  ],
+  "historical_additions": [
+    {
+      "name": "Second African Architectural and Urban History Network Conference (AFRAUHN Nairobi)",
+      "start": "2026-09-08",
+      "end": "2026-09-10",
+      "source": "https://www.afrauhn.org/items/call-for-papers-afrauhn-nairobi",
+      "evidence": "Network program and University of Nairobi September 11 retrospective https://www.uonbi.ac.ke/node/5582 ; indexed official retrospective retrieved, direct university page returned an access error; corroborating university program https://architecture.uonbi.ac.ke/latest-news/call-papers-afrauhn-nairobi; verified 2026-12-13. Original summary and link only; no blanket reuse license inferred.",
+      "archive_note": "Host university retrospective confirms delivery; indexed text available, direct retrieval restricted. Historical conference, not upcoming."
+    }
+  ],
+  "updated": [],
+  "archived": [],
+  "coverage": {
+    "US": "Penn, Tulane, CCA, MIT and REMADE/ASU; MoMA source rechecked; rotating state searches, not a complete state audit.",
+    "Europe": "Museum für Gestaltung Zürich, UCL, Helsinki, Ghent, Italian Design Society, eCAADe Portugal, UK Design Museum; broader Czech, Dutch and Polish queries returned limited usable evidence.",
+    "Canada": "McCord Stewart, AGO, Textile Museum, Halifax festival, Bruce Museum.",
+    "Asia": "Japanese-language SOMPO and museum searches; broader Taiwan and Vietnam search yielded no selected new candidate.",
+    "Africa": "University of Nairobi, KNUST, Accra Technical University, Dakar Design Society call; historical Nairobi conference verified.",
+    "Other": "Australia, Caribbean/Pacific, Latin America (Spanish-language Ecuador, Guatemala, Paraguay), Qatar, Oman and Lebanon searches attempted; no further verified additions; regional and local-language coverage incomplete.",
+    "Disciplinary": "Futures Conference, CAAD Futures, CDRF, TEI, SID, eCAADe, REMADE, museum and university programs."
+  },
+  "held": [
+    {
+      "name": "Tulane Collective Energies",
+      "url": "https://architecture.tulane.edu/events/lecture-series-sheila-kennedy",
+      "reason": "Calendar says 2027 but detail says 2026; exact year needs confirmation."
+    },
+    {
+      "name": "DesignTO Between Flood and Forgetting",
+      "url": "https://textilemuseum.ca/event/opening-reception-between-flood-and-forgetting/",
+      "reason": "Reception confirmed but exhibition end date provisional; not added as separate festival listing."
+    },
+    {
+      "name": "Expo Design Québec",
+      "url": "https://int.design/en/expo-design/",
+      "reason": "Trade-led, talks program pending."
+    }
+  ],
+  "submissions": [
+    {
+      "issue": 5,
+      "status": "hold",
+      "reason": "Specific tool page inaccessible; functionality and data handling unverified."
+    },
+    {
+      "issue": 6,
+      "status": "hold",
+      "reason": "Page and privacy/terms accessible; generic SQL/JSON documentation conflicts with DOT-specific description; no independent runtime test or operator verification. Telemetry disclosed."
+    }
+  ],
+  "rights": "Original descriptions and links only. No copied images or datasets. No Saudi additions.",
+  "limitations": "No comprehensive cancellation recheck of every existing listing; no complete state audit or global census. No visual changes."
+}
