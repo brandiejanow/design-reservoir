@@ -1,10 +1,10 @@
 {
-  "records": 698,
-  "resources": 615,
+  "records": 699,
+  "resources": 616,
   "weeks": 83,
   "groups": 267,
   "events": 357,
-  "sitemapUrls": 1624,
+  "sitemapUrls": 1625,
   "paths": [
     {
       "name": "21_21 DESIGN SIGHT",
@@ -1095,6 +1095,11 @@
       "name": "DesignBlok: Prague International Design Festival",
       "url": "https://www.designblok.cz/en/",
       "path": "browse/weeks/designblok-prague-international-design-festival-1grrw2d/"
+    },
+    {
+      "name": "Designed.org",
+      "url": "https://designed.org/",
+      "path": "browse/resources/designed-org-1wvxtne/"
     },
     {
       "name": "Designer Fund",
