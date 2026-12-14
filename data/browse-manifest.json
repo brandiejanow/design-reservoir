@@ -1,10 +1,10 @@
 {
-  "records": 699,
-  "resources": 616,
+  "records": 702,
+  "resources": 619,
   "weeks": 83,
-  "groups": 267,
+  "groups": 269,
   "events": 362,
-  "sitemapUrls": 1633,
+  "sitemapUrls": 1639,
   "paths": [
     {
       "name": "21_21 DESIGN SIGHT",
@@ -618,8 +618,8 @@
     },
     {
       "name": "Chiang Mai Design Week",
-      "url": "https://www.worlddesignweeks.org/members/chiang-mai-design-week",
-      "path": "browse/weeks/chiang-mai-design-week-1pwid99/"
+      "url": "https://www.chiangmaidesignweek.com/en/cmdw2026",
+      "path": "browse/weeks/chiang-mai-design-week-1yu8ouh/"
     },
     {
       "name": "Chicago Architecture Biennial",
@@ -695,6 +695,11 @@
       "name": "Construction Specifications Institute (CSI)",
       "url": "https://www.csiresources.org/",
       "path": "browse/resources/construction-specifications-institute-csi-1v22yio/"
+    },
+    {
+      "name": "Cooper Hewitt Collection Data (historical JSON export)",
+      "url": "https://github.com/cooperhewitt/collection",
+      "path": "browse/resources/cooper-hewitt-collection-data-historical-json-export-1hng99z/"
     },
     {
       "name": "Cooper Hewitt, Smithsonian Design Museum",
@@ -885,6 +890,11 @@
       "name": "DC Design Week",
       "url": "https://www.dcdesignweek.org/",
       "path": "browse/weeks/dc-design-week-1isdt6f/"
+    },
+    {
+      "name": "Decision Making under Deep Uncertainty: From Theory to Practice",
+      "url": "https://link.springer.com/book/10.1007/978-3-030-05252-2",
+      "path": "browse/resources/decision-making-under-deep-uncertainty-from-theory-to-practice-1bjttxa/"
     },
     {
       "name": "Decorex Africa",
@@ -2420,6 +2430,11 @@
       "name": "OpenRefine",
       "url": "https://openrefine.org/",
       "path": "browse/resources/openrefine-isgguk/"
+    },
+    {
+      "name": "OpenStax (Rice University)",
+      "url": "https://openstax.org/higher-education",
+      "path": "browse/resources/openstax-rice-university-l8od1l/"
     },
     {
       "name": "Openverse: Open Media Search",
