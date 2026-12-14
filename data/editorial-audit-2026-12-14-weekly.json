@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-14",
+  "scope": "Targeted weekly editorial review; all active dates screened; organizer checks for three imminent deadlines; edition labels screened; not a comprehensive URL audit",
+  "counts": {
+    "resources": 619,
+    "design_weeks": 83,
+    "searchable": 702,
+    "active_events": 362,
+    "archive": 284
+  },
+  "additions": [
+    {
+      "name": "Decision Making under Deep Uncertainty: From Theory to Practice",
+      "url": "https://link.springer.com/book/10.1007/978-3-030-05252-2",
+      "evidence": "Publisher book overview and R. J. Lempert chapter checked; society publication announcement corroborates provenance. Book is openly readable; publisher chapter explicitly CC BY 4.0, with third-party exceptions. Check each component before reuse. Published in 2019, not a 2026 release. https://link.springer.com/chapter/10.1007/978-3-030-05252-2_2 ; https://www.deepuncertainty.org/2019/04/09/open-access-dmdu-book-decision-making-under-deep-uncertainty-springer/"
+    },
+    {
+      "name": "OpenStax (Rice University)",
+      "url": "https://openstax.org/higher-education",
+      "evidence": "Official About, higher-education and science catalog pages and current textbook licensing guidance reviewed. Current publisher guidance specifies CC BY-NC-SA 4.0; verify the license on individual editions and third-party assets. Commercial reuse requires separate permission under current terms. Free reading does not imply unrestricted reuse. https://openstax.org/about ; https://openstax.org/new-subjects/science-books ; https://help.openstax.org/s/article/Licensing-information-of-OpenStax-textbooks"
+    },
+    {
+      "name": "Cooper Hewitt Collection Data (historical JSON export)",
+      "url": "https://github.com/cooperhewitt/collection",
+      "evidence": "Museum's official open-source page and its own GitHub repository confirm provenance and CC0 metadata release; images excluded from this license. GitHub organization listing reports repository last updated January 10, 2018. Historical snapshot retained for reproducible analyses; do not present as live or complete. Current Smithsonian developer documentation offers refreshed data separately. https://www.cooperhewitt.org/open-source-at-cooper-hewitt/ ; https://www.si.edu/openaccess/devtools"
+    }
+  ],
+  "updates": [
+    "National Center for Science and Engineering Statistics (NCSES)",
+    "Cooper Hewitt, Smithsonian Design Museum",
+    "Chiang Mai Design Week"
+  ],
+  "expired_events": 0,
+  "confirmed_cancellations_identified": 0,
+  "excluded": [
+    "December 14 academic candidate exclusions",
+    "2026-12-14",
+    "Not added: duplicates or restricted scope",
+    "UNESCO Futures Literacy, DRS Digital Library, Smithsonian Learning Lab, Smithsonian Open Access, JRC Megatrends and UNDP Foresight Toolkit already indexed. UNDP Future Trends and Signals System describes itself as an internal UNDP resource; public access to the actual signal database not established. NCSES Indicators incorporated into existing NCSES entry instead of creating another parent.",
+    "https://www.unesco.org/en/futures-literacy; https://learninglab.si.edu/; https://knowledge-for-policy.ec.europa.eu/foresight/tool/megatrends-hub_en; https://www.undp.org/future-development/foresight-cpd-toolkit/chapter-1/chapter-1/chapter-1/horizon-scanning/undps-future-trends-signals-system",
+    "No duplicate records; reconsider internal signal database only with confirmed public access."
+  ],
+  "unresolved": [
+    "Gee submissions #5 and #6",
+    "2026-12-14",
+    "Hold: privacy and functionality not independently verified",
+    "Graphviz editor landing page accessible, but technical documentation contains generic SQL and token examples that do not establish the actual DOT implementation or claimed zero uploads. CSV explorer could not be retrieved in this pass. Neither browser network behavior nor specific source-code license independently tested. No sensitive research data submitted.",
+    "https://gee.app/tools/graphviz-online/; https://gee.app/tools/local-csv-sql-explorer/",
+    "Keep both issues open pending reproducible technical evidence; do not recommend for confidential research."
+  ],
+  "live_site": "Custom domain homepage, events and design-weeks HTML retrieved; interactive filters and direct github.io address not verified.",
+  "limitations": "No fresh full link audit or exhaustive organizer validation. Geographic scope unchanged."
+}
