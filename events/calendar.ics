@@ -5353,4 +5353,115 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of Minho
  ages\; confirm before payment.
 URL:https://ecaaderis2027.eu/
 END:VEVENT
+BEGIN:VEVENT
+UID:ej2oq8@design-reservoir
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Reimagining Research in and with City Museums
+LOCATION:London\, United Kingdom
+DESCRIPTION:Announced dates\; confirm with organizer. London Museum\, ICO
+ M CITIES and University of Westminster conference on urban inquiry\, pub
+ lic collections\, participation and museum research methods. Welcome rec
+ eption January 27\; main sessions January 28–29 at London Museum Dockl
+ ands. In-person only\; advance booking from GBP 125.
+URL:https://camoc.mini.icom.museum/programs/london-2027-research/
+END:VEVENT
+BEGIN:VEVENT
+UID:1qj9ydp@design-reservoir
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270219
+SUMMARY:Royal College of Art Research Biennale 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Announced dates\; confirm with organizer. Doctoral exhibition
+  at RCA Battersea with a February 16–18 symposium on digital futures\,
+  sustainability\, spatial politics and inclusive embodiment. Public acce
+ ss is free\; registration required and scheduled to open in January 2027
+ .
+URL:https://www.rca.ac.uk/news-and-events/events/research-biennale-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:icz1oy@design-reservoir
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270228
+SUMMARY:2027 Undergraduate Juried Exhibition
+LOCATION:Ann Arbor\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. University of Michi
+ gan Stamps Gallery exhibition of juried undergraduate art and design pro
+ jects. Free public admission. Exhibition dates agree across university p
+ ages\; opening reception dates conflict in the main description\, so rec
+ eption timing is not indexed.
+URL:https://stamps.umich.edu/events/2027-undergraduate-juried-exhibition
+END:VEVENT
+BEGIN:VEVENT
+UID:numulw@design-reservoir
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270510
+SUMMARY:Kazuyo Sejima + Ryue Nishizawa / SANAA Architecture & Environment
+LOCATION:Taichung\, Taiwan
+DESCRIPTION:Announced dates\; confirm with organizer. Taichung Art Museum
+  exhibition of three decades of architectural models\, drawings and docu
+ mentation at Taichung Green Museumbrary. The exhibition examines relatio
+ nships among buildings\, landscape and public life in a building designe
+ d by SANAA. Admission price not stated in the release.
+URL:https://english.taichung.gov.tw/3411074/post
+END:VEVENT
+BEGIN:VEVENT
+UID:48660r@design-reservoir
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270811
+SUMMARY:Es Devlin: A Memory Palace
+LOCATION:Singapore\, Singapore
+DESCRIPTION:Announced dates\; confirm with organizer. ArtScience Museum r
+ etrospective using nine installations to examine stagecraft\, light\, so
+ und\, storytelling and collective experience. Ticket prices and detailed
+  programming have not yet been announced.
+URL:https://www.marinabaysands.com/museum/exhibitions/es-devlin.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1lnphnq@design-reservoir
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270517
+SUMMARY:More than Human: Making With the Living World
+LOCATION:Singapore\, Singapore
+DESCRIPTION:Announced dates\; confirm with organizer. ArtScience Museum e
+ xhibition connecting ecological inquiry with art\, architecture and desi
+ gn through objects and installations. Public ticketed access\; resident 
+ adult prices from SGD 19.50\, tourist adults from SGD 22.
+URL:https://www.marinabaysands.com/museum/exhibitions/more-than-human.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:1k1jj0f@design-reservoir
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270405
+SUMMARY:The Offbeat Sari
+LOCATION:Liverpool\, Australia
+DESCRIPTION:Announced dates\; confirm with organizer. Design Museum touri
+ ng exhibition at Liverpool Powerhouse examining contemporary sari design
+  and Indian dress culture. Free admission according to Liverpool City Co
+ uncil.
+URL:https://www.liverpool.nsw.gov.au/council/Media/media-releases/october
+ -2026/liverpools-indian-festival-of-fashion-and-entertainment
+END:VEVENT
+BEGIN:VEVENT
+UID:olepi5@design-reservoir
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270906
+SUMMARY:Wes Anderson: The Archives
+LOCATION:Groningen\, Netherlands
+DESCRIPTION:Announced dates\; confirm with organizer. Forum Groningen exh
+ ibition presenting costumes\, props\, models\, storyboards and notebooks
+  from the filmmaker's archive. The touring exhibition documents the coll
+ aborative production of film environments and visual narratives. Listed 
+ admission EUR 17.50.
+URL:https://forum.nl/nl/agenda/expositie/wes-anderson-the-archives
+END:VEVENT
 END:VCALENDAR
