@@ -5435,4 +5435,147 @@ DESCRIPTION:Announced dates\; confirm with organizer. Forum Groningen exh
  admission EUR 17.50.
 URL:https://forum.nl/nl/agenda/expositie/wes-anderson-the-archives
 END:VEVENT
+BEGIN:VEVENT
+UID:1h0ft8s@design-reservoir
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270315
+SUMMARY:Paul R. Williams: Architecture Across the Color Line
+LOCATION:Los Angeles\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Getty Research Inst
+ itute Galleries exhibition on Williams's architectural archive and work 
+ for Black residents and developers in Southern California. English and S
+ panish interpretation\; free timed-entry reservation\, parking fee appli
+ es.
+URL:https://www.getty.edu/exhibitions/paul-r-williams/
+END:VEVENT
+BEGIN:VEVENT
+UID:odtyxd@design-reservoir
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270104
+SUMMARY:Reframing the American Landscape
+LOCATION:Montréal\, Canada
+DESCRIPTION:Announced dates\; confirm with organizer. Canadian Centre for
+  Architecture Octagonal Gallery exhibition by Andy Lu Lee revisiting US 
+ federal documentary films and their circulation in Mexico\, with attenti
+ on to landscape representation\, infrastructure and labor. Admission not
+  specified on event page.
+URL:https://www.cca.qc.ca/en/events/102331/reframing-the-american-landsca
+ pe
+END:VEVENT
+BEGIN:VEVENT
+UID:5mqjca@design-reservoir
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20270301
+SUMMARY:Online Transcription: Siza Sketchbooks
+LOCATION:Online\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Canadian Centre for
+  Architecture public crowdsourcing project transcribing notes in Álvaro
+  Siza's digitized architectural sketchbooks in Portuguese\, French\, Ita
+ lian and English. Free FromThePage account required. Current event page 
+ extends the closing date from January 10 to February 28\, 2027.
+URL:https://www.cca.qc.ca/en/events/102187/online-transcription-siza-sket
+ chbooks
+END:VEVENT
+BEGIN:VEVENT
+UID:hw67xq@design-reservoir
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20270208
+SUMMARY:Plant Life: The Nature of Design
+LOCATION:Melbourne\, Australia
+DESCRIPTION:Announced dates\; confirm with organizer. National Gallery of
+  Victoria exhibition at the Ian Potter Centre with RMIT University exami
+ ning plant-derived materials\, Indigenous material knowledge and alterna
+ tives to petrochemical products across furniture\, craft and architectur
+ e. Free entry.
+URL:https://www.ngv.vic.gov.au/media_release/plant-life-the-nature-of-des
+ ign-explores-the-future-of-plant-based-materials-as-an-alternative-to-pl
+ astics-and-non-renewable-materials/
+END:VEVENT
+BEGIN:VEVENT
+UID:g84tgo@design-reservoir
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270729
+SUMMARY:ACM CUI 2027: Everyday Embodiments
+LOCATION:Swansea\, United Kingdom
+DESCRIPTION:Announced dates\; confirm with organizer. Ninth ACM Conferenc
+ e on Conversational User Interfaces at Swansea University\, examining la
+ nguage-based interfaces\, embodied agents\, speech technology and human-
+ computer interaction. Registration details pending.
+URL:https://cui.acm.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:17zx79l@design-reservoir
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:ACM CUI 2027: Paper Abstract Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Required complete a
+ bstract and author metadata for full papers on conversational interfaces
+ . Deadline 23:59 Anywhere on Earth. Accepted work published under ACM Op
+ en\; subsidized 2027 APC where applicable USD 250 for ACM/SIG members or
+  USD 350 for nonmembers.
+URL:https://cui.acm.org/2027/submit/full-papers.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ktl9so@design-reservoir
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:ACM CUI 2027: Full Paper Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Peer-reviewed origi
+ nal research papers on speech and language technologies\, interface eval
+ uation and conversational agents. Prior abstract submission required\; d
+ eadline 23:59 Anywhere on Earth. ACM Open publication charges may apply.
+URL:https://cui.acm.org/2027/submit/full-papers.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1tmwymc@design-reservoir
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:SIGraDi 2027: Reflection in Generation
+LOCATION:Cusco\, Peru
+DESCRIPTION:Announced dates\; confirm with organizer. Thirty-first Ibero-
+ American Society of Digital Graphics conference at Cusco Convention Cent
+ er addressing critical computational design\, AI\, digital heritage\, ar
+ chitectural fabrication and education. English\, Spanish and Portuguese.
+  Conference dates confirmed\; abstract schedule is tentative and fees pe
+ nding.
+URL:https://sigradi.org/sigradi2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:fdauen@design-reservoir
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270201
+SUMMARY:Design and the Cradle: The Keiji Nagai Collection and the Making 
+ of an Alternative Design Archive
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Announced dates\; confirm with organizer. Japan Institute of 
+ Design Promotion exhibition at GOOD DESIGN Marunouchi addressing the Kei
+ ji Nagai Collection as a source for documenting design history. Part of 
+ the venue's final program before closing at the end of February 2027. Ad
+ mission details not stated in announcement.
+URL:https://www.jidp.or.jp/ja/2026/12/03/gdmwillbeclosed
+END:VEVENT
+BEGIN:VEVENT
+UID:ly7zj3@design-reservoir
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270215
+SUMMARY:Marine Plastics in Our Lives
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Announced dates\; confirm with organizer. Kyushu University I
+ ntegrated Initiative for Designing Future Society exhibition at GOOD DES
+ IGN Marunouchi examining marine plastic as a design and everyday environ
+ mental concern. Admission and detailed programming not yet stated.
+URL:https://www.jidp.or.jp/ja/2026/12/03/gdmwillbeclosed
+END:VEVENT
 END:VCALENDAR
