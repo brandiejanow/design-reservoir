@@ -1527,8 +1527,9 @@ DESCRIPTION:Announced dates\; confirm with organizer. Deadline for enviro
  nmental design proposals including full papers\, individual and group pr
  esentations\, intensives\, posters and digital media. The announced June
   2–5 Miami conference expects in-person participation and paid present
- er registration. Submission portal is scheduled to open later\; deadline
-  hour and time zone are not specified.
+ er registration. Organizer now lists December 8 as portal opening and pr
+ ovides submission access\; deadline hour and time zone are not specified
+ .
 URL:https://www.edra.org/edra58
 END:VEVENT
 BEGIN:VEVENT
@@ -3091,7 +3092,8 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of Penns
  amining glitch as a critical method across design history\, spatial just
  ice\, repair\, computation and AI. Four panels: Refusal\, Ghosts\, Remed
  iation and Error. Free and open to the public. Call for papers: 350-word
-  abstract and two-page CV due December 1\, 2026\; in-person presenters.
+  abstract and two-page CV deadline extended to December 15\, 2026 (now p
+ assed)\; in-person presenters.
 URL:https://www.design.upenn.edu/events/glitch-refusal-ghosts-remediation
  -error
 END:VEVENT
@@ -5471,5 +5473,205 @@ DESCRIPTION:Announced dates\; confirm with organizer. Kyushu University I
  IGN Marunouchi examining marine plastic as a design and everyday environ
  mental concern. Admission and detailed programming not yet stated.
 URL:https://www.jidp.or.jp/ja/2026/12/03/gdmwillbeclosed
+END:VEVENT
+BEGIN:VEVENT
+UID:1lmf5pw@design-reservoir
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Dearq: Arquitecturas con aroma — Submission Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Universidad de los 
+ Andes architecture journal invites original studies\, critical and visua
+ l essays and project documentation on domestic scale\, representation\, 
+ time and resource use\, with particular interest in Latin American and G
+ lobal South contexts. Submission hour and fees not stated.
+URL:https://arqdis.uniandes.edu.co/clasificados/convocatoria-dearq-arquit
+ ecturas-con-aroma/
+END:VEVENT
+BEGIN:VEVENT
+UID:zsvgja@design-reservoir
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270111
+SUMMARY:Design With Nature Now — Ho Chi Minh City
+LOCATION:Ho Chi Minh City\, Vietnam
+DESCRIPTION:Announced dates\; confirm with organizer. McHarg Center and P
+ enn Climate exhibition with the University of Architecture Ho Chi Minh C
+ ity\, presenting 24 landscape projects on ecological adaptation\, biodiv
+ ersity and urban development. University of Architecture\, 196 Pasteur\;
+  free public entry\, 7 a.m. to 7 p.m. daily.
+URL:https://www.design.upenn.edu/events/design-nature-now-ho-chi-minh-cit
+ y
+END:VEVENT
+BEGIN:VEVENT
+UID:1wob1yk@design-reservoir
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Design With Nature Now — International Symposium
+LOCATION:Ho Chi Minh City\, Vietnam
+DESCRIPTION:Announced dates\; confirm with organizer. Academic symposium 
+ accompanying the McHarg Center landscape exhibition at University of Arc
+ hitecture Ho Chi Minh City. Keynotes from Penn and UAH address environme
+ ntal planning and landscape architecture. Exhibition is free\; separate 
+ symposium registration and fees not specified.
+URL:https://www.design.upenn.edu/events/design-nature-now-ho-chi-minh-cit
+ y
+END:VEVENT
+BEGIN:VEVENT
+UID:6or3hv@design-reservoir
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:OCAD U Teaching Expo 150 — Proposal Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Call for presentati
+ ons\, demonstrations and teaching artifacts on the futures of creative h
+ igher education. Open to teaching and learning contributors at Canadian 
+ post-secondary art and design programs. Deadline 11:59 p.m. Eastern time
+ \; submission fee not stated.
+URL:https://www.ocadu.ca/events-and-exhibitions/ocad-u-teaching-expo-150
+END:VEVENT
+BEGIN:VEVENT
+UID:ivpmfs@design-reservoir
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270604
+SUMMARY:OCAD U Teaching Expo 150: 150 Years Forward: Art\, Design and Edu
+ cational Futures
+LOCATION:Toronto\, Canada
+DESCRIPTION:Announced dates\; confirm with organizer. OCAD University Cen
+ tre for Learning & Teaching anniversary conference on studio pedagogy\, 
+ educational futures\, cultural contexts and emerging technologies. Main 
+ Building and Rosalie Sharp Centre for Design\; public event\, attendance
+  fees not announced.
+URL:https://www.ocadu.ca/events-and-exhibitions/ocad-u-teaching-expo-150
+END:VEVENT
+BEGIN:VEVENT
+UID:18anqdn@design-reservoir
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270329
+SUMMARY:Marimekko: Art of Printmaking — Beauty\, Dream\, Love
+LOCATION:Hiroshima\, Japan
+DESCRIPTION:Announced dates\; confirm with organizer. Hiroshima Museum of
+  Art exhibition tracing Finnish printed textiles and dress across period
+ s\, with cooperation from Helsinki's Architecture & Design Museum. Regul
+ ar adult admission JPY 2500\; student reductions available.
+URL:https://www.hiroshima-museum.jp/special/detail/202701_marimekko.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1px3dim@design-reservoir
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270302
+SUMMARY:Kanazawa College of Art — Graduation Exhibition
+LOCATION:Kanazawa\, Japan
+DESCRIPTION:Announced dates\; confirm with organizer. Graduating student 
+ work in industrial\, visual\, holistic and environmental design\, craft 
+ and fine arts at 21st Century Museum of Contemporary Art\, Citizen Galle
+ ries A and B. Free\; final day closes at 5 p.m.
+URL:https://www.kanazawa21.jp/exhibition.php?g=106
+END:VEVENT
+BEGIN:VEVENT
+UID:1iul2vt@design-reservoir
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270403
+SUMMARY:2027 IAWA Symposium: Competition | Collaboration
+LOCATION:Blacksburg / Online\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. International Archi
+ ve of Women in Architecture Center symposium at Virginia Tech examines c
+ ompetition and collaboration in women's architectural careers\, labor an
+ d professional history. Papers may be presented in person or virtually\;
+  abstract call closed November 1. Audience registration and fees not sta
+ ted.
+URL:https://iawacenter.aad.vt.edu/symposia.html
+END:VEVENT
+BEGIN:VEVENT
+UID:vkjx0b@design-reservoir
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Dearq: Hiper Imágenes — Submission Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Universidad de los 
+ Andes architecture journal call for scholarly articles and visual resear
+ ch on computational representation\, AI\, LiDAR\, digital twins and rese
+ arch through design. Opens January 30\, 2027\; submission hour and fees 
+ not stated.
+URL:https://arqdis.uniandes.edu.co/clasificados/revista-dearq-convocatori
+ a-hiper-imagenes/
+END:VEVENT
+BEGIN:VEVENT
+UID:83mqhm@design-reservoir
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271031
+SUMMARY:ACADIA 2027: [re]Assembly
+LOCATION:Ottawa\, Canada
+DESCRIPTION:Announced dates\; confirm with organizer. Association for Com
+ puter Aided Design in Architecture conference at Carleton University. Wo
+ rkshops October 26–28\; conference October 28–30. Themes connect com
+ putational tools\, construction\, ecological responsibilities and multip
+ le ways of knowing. Calls and registration pending.
+URL:https://2027.acadia.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:1plg41v@design-reservoir
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20280306
+SUMMARY:Move it! Graphic Design in Motion
+LOCATION:Zurich\, Switzerland
+DESCRIPTION:Announced dates\; confirm with organizer. Museum für Gestalt
+ ung Zürich exhibition on motion graphics across typography\, interactiv
+ e media and data visualization\, at Ausstellungsstrasse 60. Regular CHF 
+ 15\, reduced CHF 10\, free Thursday from 5 p.m. and under age 20.
+URL:https://museum-gestaltung.ch/en/exhibition/move-it-graphic-design-mot
+ ion
+END:VEVENT
+BEGIN:VEVENT
+UID:1vf5q5x@design-reservoir
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20270614
+SUMMARY:Hella Jongerius: Whispering Things
+LOCATION:Hamburg\, Germany
+DESCRIPTION:Announced dates\; confirm with organizer. Museum für Kunst u
+ nd Gewerbe Hamburg presents a Vitra Design Museum retrospective of Jonge
+ rius's material experiments\, color studies\, prototypes\, furniture and
+  textiles. This is the Hamburg venue of the touring exhibition. Museum a
+ dmission applies\; see visitor information.
+URL:https://www.mkg-hamburg.de/en/exhibitions/hella-jongerius-whispering-
+ things
+END:VEVENT
+BEGIN:VEVENT
+UID:18il5gf@design-reservoir
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Design & Health World Congress 2027 — Abstract Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. International Acade
+ my for Design and Health invites 300-word English abstracts on built env
+ ironments and health\, including methods and findings. Blind review\; ac
+ cepted presenters must pay registration. Deadline hour not stated.
+URL:https://www.wcdh2027designandhealth.com/abstracts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:z7hscd@design-reservoir
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271122
+SUMMARY:16th Design & Health World Congress & Exhibition
+LOCATION:Sydney\, Australia
+DESCRIPTION:Announced dates\; confirm with organizer. International Acade
+ my for Design and Health congress at Hyatt Regency Sydney examines healt
+ h-promoting environments\, equity and sustainability across design\, med
+ icine and engineering. Scientific program November 18–20\; registratio
+ n fees pending\, presenters must register and pay.
+URL:https://www.wcdh2027designandhealth.com/index.html
 END:VEVENT
 END:VCALENDAR
