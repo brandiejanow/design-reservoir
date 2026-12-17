@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-17",
+  "before": {
+    "active": 377,
+    "archive": 293,
+    "design_weeks": 83,
+    "resources": 619,
+    "combined_country_labels": 147
+  },
+  "after": {
+    "active": 384,
+    "archive": 296,
+    "design_weeks": 83,
+    "resources": 619,
+    "country_labels_active": 87,
+    "country_labels_archive": 115,
+    "country_labels_design_weeks": 50,
+    "country_labels_combined": 147
+  },
+  "additions": [
+    {
+      "name": "Desplazamientos interdisciplinares en el taller de arquitectura: Abstract Deadline",
+      "dates": [
+        "2027-02-22",
+        "2027-02-22"
+      ],
+      "country": "Online",
+      "source": "https://revistadearquitectura.ucatolica.edu.co/announcement/view/101",
+      "evidence": "Revista de Arquitectura (Bogotá), official call published December 15, 2026; verified 2026-12-17. Original summary and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "Desplazamientos interdisciplinares en el taller de arquitectura: perspectivas latinoamericanas y caribeñas",
+      "dates": [
+        "2027-04-22",
+        "2027-04-23"
+      ],
+      "country": "Colombia",
+      "source": "https://revistadearquitectura.ucatolica.edu.co/announcement/view/101",
+      "evidence": "Revista de Arquitectura (Bogotá), official call published December 15, 2026; verified 2026-12-17. Original summary and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "UGLY: Czechoslovak Brutalism 1960–1989",
+      "dates": [
+        "2026-09-12",
+        "2027-01-15"
+      ],
+      "country": "Czech Republic",
+      "source": "https://www.designmuseumprague.com/en/pages/hnusny-brutalismus",
+      "evidence": "Design Museum Prague exhibition and visitor information; verified 2026-12-17. Original summary and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "Radical Design: The Italian Revolution 1965–1980",
+      "dates": [
+        "2027-09-25",
+        "2028-03-12"
+      ],
+      "country": "Germany",
+      "source": "https://www.design-museum.de/en/exhibitions/preview.html",
+      "evidence": "Vitra Design Museum official exhibition preview; verified 2026-12-17. Original summary and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "愛を紡ぎ、祈りを刻む―リトアニアの手仕事― (Lithuanian Handcrafts)",
+      "dates": [
+        "2027-01-16",
+        "2027-03-28"
+      ],
+      "country": "Japan",
+      "source": "https://www.teien-art-museum.ne.jp/exhibition/270116-0328_lithuania/",
+      "evidence": "Tokyo Metropolitan Teien Art Museum Japanese exhibition listing and December 9 ticket notice https://www.teien-art-museum.ne.jp/news/20261209/; verified 2026-12-17. Original summary and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "Yale School of Art: MFA Thesis Exhibition in Graphic Design",
+      "dates": [
+        "2027-04-05",
+        "2027-04-16"
+      ],
+      "country": "United States",
+      "source": "https://art.yale.edu/exhibitions?entrytype=exhibition&slug=2027-mfa-thesis-exhibition-in-graphic-design",
+      "evidence": "Yale School of Art official spring 2027 exhibition schedule; verified 2026-12-17. Original summary and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "Holly Herndon and Mat Dryhurst: Candlelight",
+      "dates": [
+        "2027-03-27",
+        "2027-09-06"
+      ],
+      "country": "United States",
+      "source": "https://press.moma.org/film-media/herndon-dryhurst/",
+      "evidence": "Museum of Modern Art official commission announcement; verified 2026-12-17. Original summary and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "100 Years | 100 Chairs",
+      "dates": [
+        "2027-03-24",
+        "2027-07-11"
+      ],
+      "country": "Australia",
+      "source": "https://www.heide.com.au/exhibitions/100-years-100-chairs/",
+      "evidence": "Heide Museum of Modern Art official exhibition listing; verified 2026-12-17. Original summary and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "Top Designs 2027",
+      "dates": [
+        "2027-04-10",
+        "2027-07-25"
+      ],
+      "country": "Australia",
+      "source": "https://vcaa.vic.edu.au/news-and-events/events-and-awards/season-excellence/top-designs",
+      "evidence": "Victorian Curriculum and Assessment Authority official exhibition and education forum listing; verified 2026-12-17. Original summary and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "CIDB Postgraduate Conference 2027: Doctoral Workshop Abstract Deadline",
+      "dates": [
+        "2027-01-30",
+        "2027-01-30"
+      ],
+      "country": "Online",
+      "source": "https://www.wits.ac.za/cem/postgraduateconference2027/call-for-abstracts/",
+      "evidence": "Wits University official call and conference page https://www.wits.ac.za/cem/postgraduateconference2027/; verified 2026-12-17. Original summary and link only; no blanket reuse license asserted."
+    }
+  ],
+  "archived": [
+    {
+      "name": "Dieter Rams: A Look Back and Ahead / Less, but Better",
+      "source": "https://www.tamabi.ac.jp/news/128700/",
+      "status": "Scheduled end elapsed; delivery not verified"
+    },
+    {
+      "name": "ICCAD 2026: International Conference on Creative Arts and Design",
+      "source": "https://apps.ucsiuniversity.edu.my/iccad2026/",
+      "status": "Scheduled end elapsed; delivery not verified"
+    },
+    {
+      "name": "REMADE 2027: Extended Abstract Deadline",
+      "source": "https://remadeinstitute.org/2027-conference/call-for-papers/",
+      "status": "Scheduled end elapsed; delivery not verified"
+    }
+  ],
+  "passes": {
+    "established": "US: MoMA, Cooper Hewitt, Yale, RIT, MIT; CCA calendar holds; partial searches of western state university sources. Europe: Vitra, Design Museum London, Helsinki, Italian Design Society, Designmuseum Danmark, Prague. Canada: IDS and DesignTO. Australia: Heide, VCAA, MCA; Japan: Teien and Chiba museum.",
+    "global": "Wits, UCT and Skyline University Nigeria; Universidad Católica de Colombia and Universidad Mariana; UWI Grenada; PIURN Fiji; Qatar Museums and Design Doha; limited results elsewhere. No claim of comprehensive regional coverage.",
+    "disciplinary": "Design education, architectural pedagogy, craft, graphic design, GLAM, AI and participatory media, doctoral research, materials and speculative design. CoFUTURES Oslo already covered by existing symposium. MIT IAP access varies; held."
+  },
+  "held": [
+    "Fiji PIURN: disciplinary theme pending",
+    "DesignTO thematic exhibition: provisional closing date",
+    "CCA lecture calendar: placeholders",
+    "Chiba Masato Otaka: exact detail page unavailable; conflicting aggregator dates",
+    "MIT Polymaths: public access not established",
+    "IDS Toronto and Big Design Market: trade/retail-led",
+    "Wits workshop event: venue not confirmed; deadline only"
+  ],
+  "issues": [
+    {
+      "number": 5,
+      "decision": "Held open; official tool retrieval failed"
+    },
+    {
+      "number": 6,
+      "decision": "Held open; functionality, operator and tool-specific documentation unresolved"
+    }
+  ],
+  "rights": "Original descriptions and links only; no third-party content or images republished.",
+  "limitations": "No new historical records beyond expiry transfers; no new country labels, no Saudi listings; rolling US coverage incomplete; live site was accessible before edits but interactive counts not verified."
+}
