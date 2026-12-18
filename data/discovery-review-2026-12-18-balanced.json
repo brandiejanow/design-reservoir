@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-18",
+  "before": {
+    "active": 384,
+    "archive": 296,
+    "resources": 619,
+    "design_weeks": 83,
+    "country_labels_active": 87,
+    "country_labels_archive": 115,
+    "country_labels_combined": 147
+  },
+  "after": {
+    "active": 391,
+    "archive": 301,
+    "design_weeks": 83,
+    "resources": 619,
+    "country_labels_active": 84,
+    "country_labels_archive": 117,
+    "country_labels_design_weeks": 50,
+    "country_labels_combined": 147
+  },
+  "additions": [
+    {
+      "name": "Design@Large: Speculative Design: A Civic Imagination",
+      "dates": [
+        "2027-01-13",
+        "2027-03-10"
+      ],
+      "country": "United States",
+      "source": "https://designlab.ucsd.edu/education/design-at-large/index.html",
+      "evidence": "UC San Diego official winter schedule; verified 2026-12-18. Original description and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "2027 SEGD Academic Summit",
+      "dates": [
+        "2027-06-24",
+        "2027-06-24"
+      ],
+      "country": "Online",
+      "source": "https://segd.org/news/2027-segd-academic-summit-call-for-extended-abstracts-now-open/",
+      "evidence": "SEGD official December 9, 2026 announcement; verified 2026-12-18. Original description and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "2027 SEGD Academic Summit: Extended Abstract Deadline",
+      "dates": [
+        "2027-02-02",
+        "2027-02-02"
+      ],
+      "country": "Online",
+      "source": "https://segd.org/news/2027-segd-academic-summit-call-for-extended-abstracts-now-open/",
+      "evidence": "SEGD official December 9, 2026 call; verified 2026-12-18. Original description and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "National Interdisciplinary Lookout Conference: Beyond the Smoke",
+      "dates": [
+        "2027-03-20",
+        "2027-03-20"
+      ],
+      "country": "United States",
+      "source": "https://cdil.lib.uidaho.edu/lookoutconference/",
+      "evidence": "University of Idaho official conference and https://cdil.lib.uidaho.edu/lookoutconference/participate/; verified 2026-12-18. Original description and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "National Interdisciplinary Lookout Conference: Abstract Deadline",
+      "dates": [
+        "2027-02-01",
+        "2027-02-01"
+      ],
+      "country": "Online",
+      "source": "https://cdil.lib.uidaho.edu/lookoutconference/participate/",
+      "evidence": "University of Idaho official participation page; verified 2026-12-18. Original description and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "Sir John Soane: The Poetry of Architecture",
+      "dates": [
+        "2027-01-14",
+        "2027-07-03"
+      ],
+      "country": "United States",
+      "source": "https://www.architecture.yale.edu/exhibitions/723-sir-john-soane-the-poetry-of-architecture",
+      "evidence": "Yale Architecture official exhibition and https://britishart.yale.edu/exhibitions-programs/school-architecture-exhibition-opening-sir-john-soane-poetry-architecture; verified 2026-12-18. Original description and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "EKA Design Showcase 2027",
+      "dates": [
+        "2027-01-27",
+        "2027-01-27"
+      ],
+      "country": "Estonia",
+      "source": "https://www.artun.ee/en/calendar/eka-design-showcase-2027-2/",
+      "evidence": "Estonian Academy of Arts official calendar; verified 2026-12-18. Original description and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "Le Corbusier and Furniture",
+      "dates": [
+        "2027-04-30",
+        "2027-11-28"
+      ],
+      "country": "Switzerland",
+      "source": "https://museum-gestaltung.ch/en/exhibition/le-corbusier-and-furniture",
+      "evidence": "Museum für Gestaltung Zürich official exhibition and admission information; verified 2026-12-18. Original description and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "新井清一 50 YEARS, AND BEYOND",
+      "dates": [
+        "2027-01-08",
+        "2027-01-16"
+      ],
+      "country": "Japan",
+      "source": "https://gallery.kyoto-seika.ac.jp/exhibition/270108a/",
+      "evidence": "Kyoto Seika University Japanese exhibition and symposium page; verified 2026-12-18. Original description and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "工芸工業デザイン学科インダストリアルデザインコース卒業制作展2027 (Industrial Design Graduation Exhibition)",
+      "dates": [
+        "2027-01-30",
+        "2027-02-01"
+      ],
+      "country": "Japan",
+      "source": "https://www.musabi.ac.jp/topics/20261216_03_06/",
+      "evidence": "Musashino Art University official Japanese announcement dated December 16, 2026; verified 2026-12-18. Original description and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "IV Congreso Internacional de Arte+Ciencia: Energías — Proposal Deadline",
+      "dates": [
+        "2027-04-19",
+        "2027-04-19"
+      ],
+      "country": "Online",
+      "source": "https://noticias.unsam.edu.ar/2026/10/27/convocatoria-abierta-para-el-iv-congreso-internacional-de-arteciencia-energias/",
+      "evidence": "UNSAM official October 27 call updated December 15 and https://nu.unsam.edu.ar/2026/12/02/imperdibles-de-diciembre-17/; verified 2026-12-18. Original description and link only; no blanket reuse license asserted."
+    },
+    {
+      "name": "Coloquio Internacional de Diseño 2027: Poster Deadline",
+      "dates": [
+        "2027-03-07",
+        "2027-03-07"
+      ],
+      "country": "Online",
+      "source": "https://fad.uaemex.mx/eventos/coloquio.html",
+      "evidence": "UAEMéx official Spanish call and fee schedule; verified 2026-12-18. Original description and link only; no blanket reuse license asserted."
+    }
+  ],
+  "archived": [
+    {
+      "name": "On Architecture OA2026: Crosscutting, Exploring New Horizons",
+      "date": "2026-12-17",
+      "url": "https://www.strand.rs/",
+      "status": "Scheduled end elapsed; actual delivery not verified"
+    },
+    {
+      "name": "MUSANABANDI Film Festival 2026: Stories Without Barriers",
+      "date": "2026-12-17",
+      "url": "https://musanabandi.org/",
+      "status": "Scheduled end elapsed; actual delivery not verified"
+    },
+    {
+      "name": "Coalescence: Bringing Fashion Archives into the Digital Space",
+      "date": "2026-12-17",
+      "url": "https://pretix.eu/EFHA/coalescence/",
+      "status": "Scheduled end elapsed; actual delivery not verified"
+    },
+    {
+      "name": "Director’s Talks: Maria Nicanor in Conversation with Laura Kurgan, 2026 National Design Award Winner, Digital Design",
+      "date": "2026-12-17",
+      "url": "https://www.cooperhewitt.org/event/directors-talks-maria-nicanor-in-conversation-with-laura-kurgan-2026-national-design-award-winner-digital-design-12-17-2026/",
+      "status": "Scheduled end elapsed; actual delivery not verified"
+    },
+    {
+      "name": "Vernissage LSA Winterausstellung | Jahresausklang am Red Pavilion",
+      "date": "2026-12-17",
+      "url": "https://www.uni.li/de/veranstaltungen/2026/12/vernissage-lsa-winterausstellung-jahresausklang-am-red-pavilion",
+      "status": "Scheduled end elapsed; actual delivery not verified"
+    }
+  ],
+  "passes": {
+    "established": "US: California UC San Diego, Idaho university library, Yale, Cooper Hewitt, Cooper Union, Tulane, UNLV, Samford; searches targeting Oregon, Washington, Utah, New Mexico and northern Mountain states yielded limited relevant results. Europe: Estonia, Switzerland, Denmark, UK, Italy and Portugal. Canada CCA calendar and Australia NGV; Japanese university calendars.",
+    "global": "Mexico UAEMéx/UANL, Argentina UNSAM/Palermo, Chile UC, Colombia; African Design Society Dakar, Ghana KNUST, AfriCHI Nigeria; Qatar Museums, PIURN Fiji and UWI Jamaica/Trinidad. Limited Pacific, Asian outside Japan, African and Caribbean results; no claim of exhaustive coverage.",
+    "disciplinary": "Speculative design, architecture preservation, graphic communication, STEAM, material/furniture history, education and academic submissions. SEGD, UCSD, Idaho and UNSAM particularly relevant."
+  },
+  "held": [
+    "CCA LAWS: event detail and current calendar dates conflict (March 18–October 24 vs April 8–October 17).",
+    "PIURN Fiji: specific disciplinary program not published.",
+    "UNSAM conference itself: venue/format not established, old date summaries conflict; deadline confirmed.",
+    "UWI Global Reggae Conference: official fee page dates differ from earlier call; design-specific scope not established.",
+    "Palermo forum deadline: current call says November 20, 2026, existing record says January 15, 2027; alternate extension evidence not established; flag for recheck.",
+    "Danish craft biennial: direct page access challenge; hold until fees/program confirmed.",
+    "Lisbon by Design: sales-led fair.",
+    "ARCCA Ghana: exact dates pending.",
+    "NGV Triennial: already in progress; hold pending targeted design program review."
+  ],
+  "duplicates": [
+    "Accessory Design Futures",
+    "SID Design Intersections",
+    "UANL Foro Internacional del Conocimiento",
+    "Paula Scher and Max Bill exhibitions",
+    "Palermo research forum"
+  ],
+  "issues": [
+    {
+      "number": 5,
+      "decision": "Hold; tool page now accessible, functional and network tests not performed; privacy policy discloses telemetry."
+    },
+    {
+      "number": 6,
+      "decision": "Hold; page accessible but tool-specific documentation mismatched; functionality/network tests outstanding."
+    }
+  ],
+  "rights": "Original descriptions and links only; no images or third-party datasets republished.",
+  "limitations": "No standalone historical additions or verified cancellations. No Saudi events added. US rotating checks not full 50-state audit. No new combined country labels. Live site read before edits; deployment to be checked."
+}
