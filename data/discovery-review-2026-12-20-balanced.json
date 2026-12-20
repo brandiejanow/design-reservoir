@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-20",
+  "starting": {
+    "active": 402,
+    "archive": 301,
+    "weeks": 83,
+    "resources": 619,
+    "combined_country_labels": 147
+  },
+  "ending": {
+    "active": 411,
+    "archive": 306,
+    "weeks": 83,
+    "resources": 619,
+    "active_country_labels": 84,
+    "archive_country_labels": 118,
+    "combined_country_labels": 147
+  },
+  "added": [
+    {
+      "name": "Water Lines: Architecture at the Edge",
+      "start": "2026-12-17",
+      "end": "2027-06-27",
+      "source": "https://architecture.mit.edu/events/mit-museum-exhibition-water-lines-architecture-edge",
+      "evidence": "MIT Department of Architecture dated exhibition notice; MIT Museum admission https://mitmuseum.mit.edu/admission-desk/prices . Museum press release direct retrieval failed; university notice confirms dates. Verified 2026-12-20. Original summary and source links only; no third-party material reproduced."
+    },
+    {
+      "name": "Hooke Park; Prototyping Futures",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "source": "https://cooper.edu/architecture/spring-2027-lectures-and-events",
+      "evidence": "Cooper Union official spring 2027 lecture schedule. Verified 2026-12-20. Original summary and source links only; no third-party material reproduced."
+    },
+    {
+      "name": "Reinventing Cast Glass Architecture: From Material Development to Real-World Applications",
+      "start": "2027-03-02",
+      "end": "2027-03-02",
+      "source": "https://cooper.edu/architecture/spring-2027-lectures-and-events",
+      "evidence": "Cooper Union official spring 2027 lecture schedule. Verified 2026-12-20. Original summary and source links only; no third-party material reproduced."
+    },
+    {
+      "name": "INTEXT | OUT OF SERVICE",
+      "start": "2027-01-22",
+      "end": "2027-03-22",
+      "source": "https://www.dnp.co.jp/corporate/culture/news/detail/20178870_5392.html",
+      "evidence": "Official Japanese announcement dated December 17, 2026; gallery schedule https://www.dnpfcp.jp/CGI/gallery/schedule/detail.cgi?l=1&t=2&seq=00000867 . Verified 2026-12-20. Original summary and source links only; no third-party material reproduced."
+    },
+    {
+      "name": "Matters of Time: Contemporary Metal Practices",
+      "start": "2026-12-12",
+      "end": "2027-03-07",
+      "source": "https://ipswichartgallery.qld.gov.au/exhibitions/matters-of-time-contemporary-metal-practices",
+      "evidence": "Ipswich Art Gallery official exhibition schedule. Verified 2026-12-20. Original summary and source links only; no third-party material reproduced."
+    },
+    {
+      "name": "The Architecture of Production: Industry, State and Society in Czechoslovakia 1939–1992",
+      "start": "2026-12-03",
+      "end": "2027-02-28",
+      "source": "https://www.upm.cz/the-architecture-of-production-industry-state-and-society-in-czechoslovakia-1939-1992/",
+      "evidence": "Museum official exhibition and admission https://www.upm.cz/en/visiting/addmission/ ; CTU faculty calendar https://www.fa.cvut.cz/en/events/agenda/45385-erasmus-applications-bip-requests-bip-requests . Verified 2026-12-20. Original summary and source links only; no third-party material reproduced."
+    },
+    {
+      "name": "Teaching with Archives: Material Entanglements in Design Education",
+      "start": "2027-03-19",
+      "end": "2027-03-19",
+      "source": "https://ualdesignhistories.cargo.site/teaching-with-archives",
+      "evidence": "Official organizer research group website; affiliation stated on its homepage. Institutional registration details not yet published. Verified 2026-12-20. Original summary and source links only; no third-party material reproduced."
+    },
+    {
+      "name": "Instituto de Estudios Imaginativos 2027: Application Deadline",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "source": "https://museotamayo.org/agenda/instituto-de-estudios-imaginativos-2027",
+      "evidence": "Museum official Spanish-language call opened December 18, 2026. Verified 2026-12-20. Original summary and source links only; no third-party material reproduced."
+    },
+    {
+      "name": "ITESO Sixth Habitat and Sustainability Congress: Poster Design Deadline",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "source": "https://congreso-sustentabilidad.iteso.mx/web/general/detalle?group_id=22661716",
+      "evidence": "ITESO official Spanish-language poster call; rights assignment requirement documented; individual assignment terms not independently reviewed. Verified 2026-12-20. Original summary and source links only; no third-party material reproduced."
+    },
+    {
+      "name": "Learn X Design 2027: Crossings",
+      "start": "2027-09-08",
+      "end": "2027-09-10",
+      "source": "https://www.learnxdesign2027.com/",
+      "evidence": "Official conference site and ITU December 14, 2026 announcement https://tasarim.itu.edu.tr/en/home/2026/12/14/learn-x-design-2027-comes-to-i-t%C3%BC-ta%C5%9Fk%C4%B1%C5%9Fla-with-the-theme-crossings . Verified 2026-12-20. Original summary and source links only; no third-party material reproduced."
+    },
+    {
+      "name": "Learn X Design 2027: Extended Submission Deadline",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "source": "https://www.learnxdesign2027.com/submissions",
+      "evidence": "Official submission rules and ITU December 14 announcement. Verified 2026-12-20. Original summary and source links only; no third-party material reproduced."
+    },
+    {
+      "name": "Coloquio Internacional de Diseño 2027: Hacia la Humanización del Diseño",
+      "start": "2027-10-29",
+      "end": "2027-10-30",
+      "source": "https://fad.uaemex.mx/eventos/coloquio.html",
+      "evidence": "Official Spanish-language university call and poster PDF https://fad.uaemex.mx/images/2026/ciad/coloquio-2027.pdf ; date, virtual format and fees checked against poster image. Verified 2026-12-20. Original summary and source links only; no third-party material reproduced."
+    },
+    {
+      "name": "Beyti Beytak • بيتي بيتك • My Home is Your Home",
+      "start": "2026-10-26",
+      "end": "2027-05-29",
+      "source": "https://qm.org.qa/en/calendar/beyti-beytak-2026/",
+      "evidence": "Qatar Museums official calendar and fall schedule https://qm.org.qa/en/stories/all-stories/fall-2026-exhibitions/ ; ticket selection https://qm.org.qa/tickets/select-tickets/?museum-deeplink=mathaf-museum-plus-special-exhibitions . Verified 2026-12-20. Original summary and source links only; no third-party material reproduced."
+    },
+    {
+      "name": "DesignBlok 2027: Prague International Design Festival",
+      "start": "2027-10-06",
+      "end": "2027-10-10",
+      "source": "https://www.designblok.cz/en/",
+      "evidence": "Official organizer homepage confirms 2027 edition and dates; previous edition retained in archive. Verified 2026-12-20. Original summary and source links only; no third-party material reproduced."
+    }
+  ],
+  "archived": [
+    {
+      "name": "Jennifer Angus: Like a Moth to the Flame",
+      "end": "2026-12-19",
+      "source": "https://plains.unl.edu/great-plains-art-museum/exhibitions/"
+    },
+    {
+      "name": "Radiant Geometries: Vectors of Knowledge from the Indigenous Americas",
+      "end": "2026-12-19",
+      "source": "https://moody.rice.edu/exhibitions/radiant-geometries"
+    },
+    {
+      "name": "16th Dakar Biennale 2026: (Anti)fragilité",
+      "end": "2026-12-19",
+      "source": "https://biennaledakar.org/visiter/"
+    },
+    {
+      "name": "Building Material Cultures: Reengaging Senegalese Craft-Based Building Traditions",
+      "end": "2026-12-19",
+      "source": "https://www.cca.qc.ca/en/events/106420/in-dakar-building-material-cultures-reengaging-senegalese-craft-based-building-traditions"
+    },
+    {
+      "name": "NYU ITP/IMA Winter Show 2026",
+      "end": "2026-12-19",
+      "source": "https://itp.nyu.edu/itp/event-itp-ima-winter-show-2026/"
+    }
+  ],
+  "updated": [
+    "Time admission",
+    "Coloquio Internacional de Diseño 2027: Full paper deadline date provenance",
+    "DesignBlok recurring entry"
+  ],
+  "coverage": {
+    "established": "US MIT, Cooper Union, USC, Samford and rotating searches including Georgia, Alabama, Oregon, Washington; Canada DesignTO/CCA; UK UAL; Czech museum, Polish and other continental European leads; Australian Ipswich gallery; Japanese-language DNP and 21_21 sources. Rolling state coverage incomplete.",
+    "global": "Kenya University of Nairobi and CUE, South Africa Wits, Ecuador university calls, Mexico ITESO/UAEMex/Museo Tamayo, UWI, Samoa and Fiji conference searches, Qatar Museums Arabic and English pages. No new verified Africa, Caribbean, Pacific island or Canada records selected.",
+    "disciplinary": "Design education, futures, material research, graphic communication, architecture archives, GLAM, STEAM and research calls. CoFutures, Helsinki and DHS screened; no duplicate added."
+  },
+  "issues": [
+    {
+      "number": 5,
+      "decision": "hold",
+      "reason": "Page accessible; no independent browser execution/network inspection. Publisher privacy and terms reviewed."
+    },
+    {
+      "number": 6,
+      "decision": "hold",
+      "reason": "Page accessible but technical text describes SQL rather than DOT rendering; independent browser execution/network inspection unavailable."
+    }
+  ],
+  "limitations": [
+    "No new standalone historical discoveries or verified cancellations. No Saudi event additions.",
+    "No rights assignment contents inspected for ITESO; requirement disclosed. No third-party content reproduced.",
+    "Cooper Union public entry conditions not confirmed; schedule only.",
+    "Live deployment must be verified separately."
+  ]
+}
