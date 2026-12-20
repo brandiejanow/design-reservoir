@@ -4,7 +4,7 @@
   <link rel="icon" type="image/png" href="./assets/favicon.png?v=20261018square">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Design Reservoir is a curated research directory for design, STEAM, futures and foresight, with academic institutions, publications, methods, archives and events.">
+  <meta name="description" content="Discover research, museums, archives, emerging design disciplines, design weeks and events from around the world.">
   <title>Design Reservoir | Design, Futures & STEAM Research Directory</title>
   <link rel="canonical" href="https://designreservoir.design/">
   
@@ -16,11 +16,11 @@
   
   
 
-  <link rel="stylesheet" href="./styles.css?v=20261128titles">
+  <link rel="stylesheet" href="./styles.css?v=20261220browse">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Design Reservoir">
-  <meta property="og:description" content="Explore academic research, institutions, design methods, archives and events across design, STEAM, futures and foresight.">
+  <meta property="og:description" content="Explore design, research, futures, STEAM, museums, archives and events from around the world.">
   <meta property="og:url" content="https://designreservoir.design/">
   <meta property="og:site_name" content="Design Reservoir">
   <meta property="og:image" content="https://designreservoir.design/assets/social-preview.png?v=20261030">
@@ -31,11 +31,11 @@
   <meta property="og:image:alt" content="Design Reservoir link preview graphic">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Design Reservoir">
-  <meta name="twitter:description" content="Explore academic research, institutions, design methods, archives and events across design, STEAM, futures and foresight.">
+  <meta name="twitter:description" content="Explore design, research, futures, STEAM, museums, archives and events from around the world.">
   <meta name="twitter:image" content="https://designreservoir.design/assets/social-preview.png?v=20261030">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Design Reservoir","url":"https://designreservoir.design/","description":"Design Reservoir is a curated research directory for design, STEAM, futures and foresight, with academic institutions, publications, methods, archives and events.","inLanguage":"en"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Design Reservoir","url":"https://designreservoir.design/","description":"Discover research, museums, archives, emerging design disciplines, design weeks and events from around the world.","inLanguage":"en"}</script>
 </head>
-<body>
+<body class="page-directory">
   <header id="top" class="site-nav">
     <a class="site-home" aria-current="page" href="./">Design Reservoir</a>
     <nav class="desktop-nav" aria-label="Sections">
@@ -62,11 +62,20 @@
   <main>
     <section class="hero compact-hero">
       <h1>Design <span class="reservoir-word">Reservoir</span></h1>
-      <p class="intro">An expansive collection of people, places, disciplines, research, and activities that make up the world of design. From museums and archives to design weeks, exhibitions, publications, and emerging fields, it documents what is happening around the world, where it is happening, and how design connects with culture, science, technology, and futures. Search the collection by subject, industry or resource type.</p>
+      <p class="intro"><strong>Discover the world of design and the many fields it connects.</strong> Explore museums, archives, research, emerging disciplines, design weeks, and events from around the world. Find something specific, or discover something you never knew existed.</p>
+      <!-- homepage-counts:start -->
+<p class="index-counts collection-stats">619 resources <span aria-hidden="true">·</span> <a href="./design-weeks/">83 design weeks and festivals</a> <span aria-hidden="true">·</span> <a href="./events/">411 current and upcoming events</a> <span aria-hidden="true">·</span> <a href="./events/archive.html">306 historical event records</a></p>
+<!-- homepage-counts:end -->
+      <nav class="starting-points" aria-label="Explore the collection">
+        <a href="./browse/industry/academic-research-10gjgpn/" data-industry="Academic Research">Research &amp; Publications</a>
+        <a href="./browse/industry/futures-foresight-15lalka/" data-industry="Futures &amp; Foresight">Futures &amp; Foresight</a>
+        <a href="./atlas/">Design Disciplines</a>
+        <a href="./events/">Events &amp; Opportunities</a>
+      </nav>
     </section>
 <section class="search-section" aria-label="Search the collection">
-<div class="search-intro"><h2>Search the collection</h2><p>Browse research, educational, cultural and professional resources by industry, resource type and topic.</p></div>
-<div class="toolbar">
+<div class="search-intro"><h2 id="search-heading">Search the collection</h2><p><a href="./browse/">Browse the full collection by topic, industry or resource type</a></p></div>
+<div class="toolbar" id="filterControls" hidden>
         <label class="search">
           <span>Search</span>
           <input disabled id="search" type="search" placeholder="Any resource, topic or keyword…" autocomplete="off">
@@ -80,8 +89,8 @@
           <select disabled id="type"><option value="">All resource types</option><option value="Design Week">Design Week</option></select>
         </label>
         <label>
-          <span>Common topic</span>
-          <select disabled id="keyword"><option value="">All keywords</option></select>
+          <span>Topic</span>
+          <select disabled id="keyword"><option value="">All topics</option></select>
         </label>
       </div>
 </section>
@@ -90,8 +99,12 @@
       
 
       <div class="directory-head">
-        <p id="resultCount" role="status" aria-live="polite">Showing a selection of 702 indexed records. Loading interactive filters…</p>
-        <button disabled id="clear" type="button">Clear filters</button>
+        <p id="resultCount" role="status" aria-live="polite">Showing 1–12 of 702 resources and design weeks.</p>
+        <div class="result-options" id="resultOptions" hidden>
+          <label>Sort <select disabled id="sort"><option value="az">A–Z</option><option value="za">Z–A</option><option value="verified">Most recently verified</option></select></label>
+          <label>Per page <select disabled id="pageSize"><option>12</option><option>25</option><option>50</option><option>100</option></select></label>
+          <button disabled id="clear" type="button">Clear filters</button>
+        </div>
       </div>
 
       <div id="list" class="resource-list">
@@ -115,13 +128,26 @@
         <span id="pageInfo" aria-live="polite"></span>
         <button id="nextPage" type="button">Next page</button>
       </nav>
-      <p id="empty" class="empty" hidden>No resources match those filters. Try a different search or <a href="https://designreservoir.design/suggest/">suggest a missing resource</a>.</p><noscript><p>Search filters require JavaScript. <a href="./browse/">Browse the complete collection without JavaScript.</a></p></noscript>
+      <div id="empty" class="empty" hidden>
+        <h2>No matching resources</h2>
+        <p>Try removing a filter, searching for a shorter term, or exploring a related topic.</p>
+        <button id="clearEmpty" type="button">Clear all filters</button>
+        <div id="relatedTopics" hidden><p>Related topics:</p><ul></ul></div>
+        <p><a href="./browse/">Browse all topics</a> · <a href="./suggest/">Suggest a missing resource</a></p>
+      </div>
+      <p id="staticBrowse" class="static-browse"><a href="./browse/all/1/">Browse all records in order</a> · <a href="./browse/">Browse by topic or resource type</a></p>
+      <noscript><p>Search and filter controls require JavaScript. The browse links above work without it.</p></noscript>
     </section>
 
-    
+    <section class="featured-selection" aria-labelledby="featured-heading">
+      <h2 id="featured-heading">From the Reservoir</h2>
+      <!-- featured:start -->
+<ul><li><a href="https://designreservoir.design/browse/resources/21-21-design-sight-ho38qn/">21_21 DESIGN SIGHT</a><p>Explore exhibitions and experiments about design in everyday life.</p></li><li><a href="https://designreservoir.design/browse/resources/acm-sigchi-18jcocw/">ACM SIGCHI</a><p>Find research on human-computer interaction, from conferences to publications.</p></li><li><a href="https://designreservoir.design/browse/resources/academy-of-neuroscience-for-architecture-anfa-yzksa/">Academy of Neuroscience for Architecture (ANFA)</a><p>Explore how perception, cognition and human behavior relate to the built environment.</p></li></ul>
+<!-- featured:end -->
+    </section>
   </main>
 
-<footer class="reservoir-footer"><p>Design Reservoir is independently curated by Brandie Janow and built and maintained on GitHub as a versioned public resource.</p><nav aria-label="Footer navigation"><a class="suggest-resource-link" href="https://designreservoir.design/suggest/">Suggest a resource</a><a href="https://github.com/brandiejanow/design-reservoir" target="_blank" rel="noopener">GitHub</a><a href="https://www.brandiejanow.com/" target="_top">BrandieJanow.com</a><a href="#top" class="back-to-top">Back to top</a></nav></footer>
-  <script src="./app.js?v=20261128titles"></script>
+<footer class="reservoir-footer"><p>Design Reservoir is curated by Brandie Janow and maintained on GitHub, with a public record of changes.</p><nav aria-label="Footer navigation"><a class="suggest-resource-link" href="https://designreservoir.design/suggest/">Suggest a resource</a><a href="https://github.com/brandiejanow/design-reservoir" target="_blank" rel="noopener">GitHub</a><a href="https://www.brandiejanow.com/" target="_top">BrandieJanow.com</a><a href="#top" class="back-to-top">Back to top</a></nav></footer>
+  <script src="./app.js?v=20261220browse"></script>
 </body>
 </html>

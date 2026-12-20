@@ -18,7 +18,7 @@ function generate(data,today){
  for(const r of all){let related=gg.filter(g=>g.rows.includes(r)&&g.kind!=="topic").slice(0,8);let details=[["Resource type",r.resource_type],["Industries",r.industries],["Topics",r.keywords],["Location",[r.city,r.country].filter(Boolean).join(", ")],["Edition",r.edition],["Last recorded source check",r.last_checked||"Not recorded"],["Source",r.source]].filter(x=>x[1]).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");put(r.path,r.name,r.description||r.name,`<p><a href="${esc(safe(r.url))}" rel="noopener">Visit original source</a></p><div class="saved-actions"><button type="button" hidden data-record-path="${esc(r.path)}">Save resource</button> ${link("saved/","View saved resources")}</div><p role="status" id="saveStatus"></p><dl>${details}</dl><h2>Related collections</h2><ul>${related.map(g=>`<li>${link(g.path,g.label)}</li>`).join("")}</ul><p>${link("browse/","All resources")}</p><script src="${base}assets/saved.js" defer></script>`)}
  for(const g of gg)put(g.path,g.label,`${g.rows.length} indexed resources for ${g.label}. Browse source records and verification dates.`,list(g.rows));
  const labels={industry:"Industries",type:"Resource types",topic:"Topics",region:"Design weeks by region",collection:"Starter collections"};let sections=Object.keys(labels).map(k=>`<h2${k==="collection"?' id="collections"':""}>${labels[k]}</h2><ul class="static-links">${gg.filter(g=>g.kind===k).map(g=>`<li>${link(g.path,g.label)} (${g.rows.length})</li>`).join("")}</ul>`).join("");
- let pages=[];for(let i=0;i<all.length;i+=100){let n=i/100+1,path="browse/all/"+n+"/";pages.push(path);put(path,`All resources, page ${n}`,`Browse records ${i+1} to ${Math.min(i+100,all.length)} of ${all.length}.`,list(all.slice(i,i+100))+`<p>${link("browse/","Browse index")}</p>`)}
+ let pages=[];for(let i=0;i<all.length;i+=100){let n=i/100+1,path="browse/all/"+n+"/";pages.push(path);put(path,`All resources, page ${n}`,`Browse records ${i+1} to ${Math.min(i+100,all.length)} of ${all.length}.`,list(all.slice(i,i+100))+`<nav class="pagination" aria-label="Browse pages">${n>1?link("browse/all/"+(n-1)+"/","Previous page"):""}<span>Page ${n} of ${Math.ceil(all.length/100)}</span>${i+100<all.length?link("browse/all/"+(n+1)+"/","Next page"):""}</nav><p>${link("browse/","Browse index")}</p>`)}
  const active=ev.filter(r=>/^\d{4}-\d\d-\d\d$/.test(r.start_date)&&/^\d{4}-\d\d-\d\d$/.test(r.end_date)&&r.start_date<=r.end_date&&r.end_date>=today);
  const eventPath=r=>"browse/events/"+slug(r.name)+"-"+hash(r.url+"|"+r.start_date)+"/";
  const eventRecords=new Map();for(const r of [...archive,...ev])eventRecords.set(eventPath(r),r);
@@ -44,7 +44,22 @@ function generate(data,today){
  files["sitemap.xml"]='<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+Object.keys(categories).map(k=>`  <sitemap><loc>${base}sitemap-${k}.xml</loc></sitemap>`).join("\n")+"\n</sitemapindex>\n";
  files["data/browse-manifest.json"]=JSON.stringify({records:all.length,resources:rs.length,weeks:ws.length,groups:gg.length,events:active.length,sitemapUrls:urls.length,paths:all.map(r=>({name:r.name,url:r.url,path:r.path}))},null,2)+"\n";
  const fallback=all.slice(0,12).map(r=>`<article class="resource"><h2>${link(r.path,r.name)}</h2><p class="description">${esc(r.description)}</p><div class="taxonomy"><span><strong>${esc(r.resource_type)}</strong></span><span>${esc(r.industries)}</span><span>Last recorded source check: ${esc(r.last_checked||"Not recorded")}</span></div></article>`).join("\n");
- if(!data["index.html"].includes("<!-- static-fallback:start -->"))throw Error("Missing homepage fallback markers");files["index.html"]=data["index.html"].replace(/<!-- static-fallback:start -->[\s\S]*?<!-- static-fallback:end -->/,"<!-- static-fallback:start -->\n"+fallback+"\n<!-- static-fallback:end -->").replace(/Showing a selection of \d+ indexed records\./,`Showing a selection of ${all.length} indexed records.`);
+ // Homepage counts and selections are rebuilt from the same source records.
+ const overview=`<p class="index-counts collection-stats">${rs.length} resources <span aria-hidden="true">·</span> <a href="./design-weeks/">${ws.length} design weeks and festivals</a> <span aria-hidden="true">·</span> <a href="./events/">${active.length} current and upcoming events</a> <span aria-hidden="true">·</span> <a href="./events/archive.html">${archive.length} historical event records</a></p>`;
+ const picks=[
+   ["21_21 DESIGN SIGHT","Explore exhibitions and experiments about design in everyday life."],
+   ["ACM SIGCHI","Find research on human-computer interaction, from conferences to publications."],
+   ["Academy of Neuroscience for Architecture (ANFA)","Explore how perception, cognition and human behavior relate to the built environment."]
+ ];
+ const selected=picks.flatMap(([name,note])=>{const r=all.find(r=>r.name===name);return r?[`<li>${link(r.path,r.name)}<p>${esc(note)}</p></li>`]:[]});
+ const featured=selected.length?"<ul>"+selected.join("")+"</ul>":"<p>"+link("browse/","Explore all resources")+"</p>";
+ const replaceBlock=(html,key,value)=>{const re=new RegExp("<!-- "+key+":start -->[\\s\\S]*?<!-- "+key+":end -->");if(!re.test(html))throw Error("Missing homepage "+key+" markers");return html.replace(re,()=>`<!-- ${key}:start -->\n${value}\n<!-- ${key}:end -->`)};
+ let home=replaceBlock(data["index.html"],"static-fallback",fallback);
+ home=replaceBlock(home,"homepage-counts",overview);
+ home=replaceBlock(home,"featured",featured);
+ const countText=`Showing ${all.length?"1–"+Math.min(12,all.length):"0"} of ${all.length} resources and design weeks.`;
+ files["index.html"]=home.replace(/(<p id="resultCount"[^>]*>)[^<]*(<\/p>)/,(_,a,b)=>a+countText+b);
+
  if(data["README.md"]){const line="<!-- counts:start -->\n**"+all.length+" searchable records**: "+rs.length+" resources and "+ws.length+" recurring design weeks. "+active.length+" current or forthcoming dated events.\n<!-- counts:end -->";files["README.md"]=data["README.md"].includes("<!-- counts:start -->")?data["README.md"].replace(/<!-- counts:start -->[\s\S]*?<!-- counts:end -->/,line):data["README.md"].replace("## Reading the resource counts","## Reading the resource counts\n\n"+line);}
  return files
 }
