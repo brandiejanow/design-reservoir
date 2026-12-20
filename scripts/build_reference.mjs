@@ -44,19 +44,9 @@ function generate(data,today){
  files["sitemap.xml"]='<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+Object.keys(categories).map(k=>`  <sitemap><loc>${base}sitemap-${k}.xml</loc></sitemap>`).join("\n")+"\n</sitemapindex>\n";
  files["data/browse-manifest.json"]=JSON.stringify({records:all.length,resources:rs.length,weeks:ws.length,groups:gg.length,events:active.length,sitemapUrls:urls.length,paths:all.map(r=>({name:r.name,url:r.url,path:r.path}))},null,2)+"\n";
  const fallback=all.slice(0,12).map(r=>`<article class="resource"><h2>${link(r.path,r.name)}</h2><p class="description">${esc(r.description)}</p><div class="taxonomy"><span><strong>${esc(r.resource_type)}</strong></span><span>${esc(r.industries)}</span><span>Last recorded source check: ${esc(r.last_checked||"Not recorded")}</span></div></article>`).join("\n");
- // Homepage counts and selections are rebuilt from the same source records.
- const overview=`<p class="index-counts collection-stats">${rs.length} resources <span aria-hidden="true">·</span> <a href="./design-weeks/">${ws.length} design weeks and festivals</a> <span aria-hidden="true">·</span> <a href="./events/">${active.length} current and upcoming events</a> <span aria-hidden="true">·</span> <a href="./events/archive.html">${archive.length} historical event records</a></p>`;
- const picks=[
-   ["21_21 DESIGN SIGHT","Explore exhibitions and experiments about design in everyday life."],
-   ["ACM SIGCHI","Find research on human-computer interaction, from conferences to publications."],
-   ["Academy of Neuroscience for Architecture (ANFA)","Explore how perception, cognition and human behavior relate to the built environment."]
- ];
- const selected=picks.flatMap(([name,note])=>{const r=all.find(r=>r.name===name);return r?[`<li>${link(r.path,r.name)}<p>${esc(note)}</p></li>`]:[]});
- const featured=selected.length?"<ul>"+selected.join("")+"</ul>":"<p>"+link("browse/","Explore all resources")+"</p>";
+ // Rebuild the first page from the current source records.
  const replaceBlock=(html,key,value)=>{const re=new RegExp("<!-- "+key+":start -->[\\s\\S]*?<!-- "+key+":end -->");if(!re.test(html))throw Error("Missing homepage "+key+" markers");return html.replace(re,()=>`<!-- ${key}:start -->\n${value}\n<!-- ${key}:end -->`)};
  let home=replaceBlock(data["index.html"],"static-fallback",fallback);
- home=replaceBlock(home,"homepage-counts",overview);
- home=replaceBlock(home,"featured",featured);
  const countText=`Showing ${all.length?"1–"+Math.min(12,all.length):"0"} of ${all.length} resources and design weeks.`;
  files["index.html"]=home.replace(/(<p id="resultCount"[^>]*>)[^<]*(<\/p>)/,(_,a,b)=>a+countText+b);
 

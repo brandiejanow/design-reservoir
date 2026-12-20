@@ -68,10 +68,10 @@ Promise.allSettled([
   loadCsv("./data/resources.csv?v=20261128reference"),
   loadCsv("./data/design-weeks.csv?v=20261128reference")
 ]).then(([resourceResult,weekResult])=>{
-  if(resourceResult.status==="rejected"&&weekResult.status==="rejected"){els.count.textContent="Search could not load. The records below and the full browse index remain available.";return}
+  if(resourceResult.status==="rejected"&&weekResult.status==="rejected"){els.count.textContent="Search could not load. The records below and the full browse index above remain available.";return}
   const resourceRows=resourceResult.status==="fulfilled"?csvRecords(resourceResult.value):[],weekRows=weekResult.status==="fulfilled"?csvRecords(weekResult.value).map(weekToResource):[];
   if(resourceResult.status==="rejected"||weekResult.status==="rejected")loadWarning="Some records could not load; browse the full static index";
-  if(!resourceRows.length&&!weekRows.length){els.count.textContent="Search could not load. Browse the full collection using the links below.";return}
+  if(!resourceRows.length&&!weekRows.length){els.count.textContent="Search could not load. Browse the full collection using the browse link above.";return}
   rows=[...resourceRows,...weekRows].sort((a,b)=>a.name.localeCompare(b.name));
   populate();
   for(const [key,el] of [["industry",els.industry],["type",els.type],["keyword",els.keyword],["sort",els.sort],["size",els.pageSize]]){
@@ -83,14 +83,9 @@ Promise.allSettled([
   [els.search,els.industry,els.type,els.keyword,els.clear,els.sort,els.pageSize].forEach(el=>el.disabled=false);
   els.filterControls.hidden=false;els.resultOptions.hidden=false;render();
 
-}).catch(()=>{ready=false;els.filterControls.hidden=true;els.resultOptions.hidden=true;els.empty.hidden=true;els.count.textContent="Search could not load. Browse the collection using the links below.";});
+}).catch(()=>{ready=false;els.filterControls.hidden=true;els.resultOptions.hidden=true;els.empty.hidden=true;els.count.textContent="Search could not load. Browse the collection using the browse link above.";});
 [els.search,els.industry,els.type,els.keyword,els.sort,els.pageSize].forEach(el=>el.addEventListener("input",()=>{currentPage=1;render()}));
 function clearFilters(){els.search.value="";els.industry.value="";els.type.value="";els.keyword.value="";currentPage=1;render();els.search.focus()}
 els.clear.addEventListener("click",clearFilters);els.clearEmpty.addEventListener("click",clearFilters);
 function changePage(direction){currentPage+=direction;render();document.querySelector(".directory-head").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth",block:"start"})}
 els.prev.addEventListener("click",()=>changePage(-1));els.next.addEventListener("click",()=>changePage(1));
-for(const link of document.querySelectorAll("[data-industry]"))link.addEventListener("click",event=>{
-  if(!ready||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
-  const industry=link.dataset.industry;if(![...els.industry.options].some(o=>o.value===industry))return;
-  event.preventDefault();els.search.value="";els.type.value="";els.keyword.value="";els.industry.value=industry;currentPage=1;render();els.industry.focus();
-});
