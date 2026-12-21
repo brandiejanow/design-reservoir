@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-21",
+  "starting": {
+    "resources": 619,
+    "weeks": 83,
+    "events": 424,
+    "archive": 310
+  },
+  "ending": {
+    "resources": 622,
+    "weeks": 83,
+    "events": 427,
+    "archive": 310,
+    "searchable": 705
+  },
+  "additions": [
+    {
+      "name": "Our World of Futures Studies as a Mosaic (Parts 1 and 2)",
+      "url": "https://www.tutuseura.fi/11-our-world-as-a-mosaic-2/",
+      "evidence": "Publisher identifies Part 1 (ISBN 978-952-65481-0-4, 2024) and Part 2 (ISBN 978-952-65481-2-8, 2026); Part 2 includes twelve chapters and references Part 1. University of Turku confirms first volume editors and provenance. Part 2 copyright belongs to authors and society; no general reuse license or uniform peer review established. Link to publisher landing pages, not copied chapters. https://www.tutuseura.fi/10-our-world-as-a-mosaic/ ; https://www.utu.fi/en/news/news/new-open-access-book-on-futures-studies-our-world-of-futures-studies-as-a-mosaic"
+    },
+    {
+      "name": "ESA Teach with Space",
+      "url": "https://education.esa.int/teach-with-space/",
+      "evidence": "Agency collection and July 16, 2026 teacher conference report confirm continuing activity. Free web access does not establish unrestricted reuse: ESA general website terms retain copyright and restrict redistribution; consult resource-specific conditions. No lesson files or images copied. https://education.esa.int/bringing_space_into_the_classroom_highlights_from_the_esa_teach_with_space_online_conference_2026/ ; https://www.esa.int/terms-and-conditions/"
+    },
+    {
+      "name": "Material-Archiv",
+      "url": "https://materialarchiv.ch/de?type=all",
+      "evidence": "Network About page and ZHdK and FHNW institutional collection pages confirm educational scope and continuing availability; interactive database requires JavaScript and was not tested record by record. Terms dated January 28, 2025 require agreement for large-scale or systematic use, restrict commercial copying and specify image rights; not an openly licensed dataset. No data or images imported. https://www.zhdk.ch/en/miz/1387/material-archive-1774 ; https://www.fhnw.ch/de/die-fhnw/bibliothek-fhnw/standorte/bibliothek-muttenz/materialsammlung ; https://materialarchiv-data.s3.amazonaws.com/cms/2025-02-13-103145--2025-ma-agb.pdf"
+    }
+  ],
+  "design_week_updates": [
+    {
+      "name": "Dutch Design Week",
+      "dates": "23–31 October 2027",
+      "source": "Official homepage and FAQ https://ddw.nl/en/faq confirm October 23–31, 2027; verified 2026-12-21. 2027 detailed program not yet confirmed."
+    },
+    {
+      "name": "Helsinki Design Week",
+      "dates": "3–12 September 2027",
+      "source": "Organizer About and open call https://helsinkidesignweek.com/design-week/be-part-of-the-festival/?lang=en ; City of Helsinki https://design.hel.fi/en/events/helsinki-design-week/ ; verified 2026-12-21."
+    },
+    {
+      "name": "Paris Design Week",
+      "dates": "9–18 September 2027",
+      "source": "Maison&Objet official French and English festival pages https://www.maison-objet.com/paris-design-week ; header announces September 9–18, 2027 while body documents 2026. Verified 2026-12-21."
+    }
+  ],
+  "event_additions": [
+    "Dutch Design Week 2027",
+    "Helsinki Design Week 2027",
+    "Paris Design Week 2027"
+  ],
+  "active_event_corrections": [
+    "AfriCHI full paper deadline: homepage confirms December 22 extension, track page still lists December 20; source corrected.",
+    "CA²RE Ghent December 22 extension confirmed at organizer call and KU Leuven; existing record retained."
+  ],
+  "expired": [],
+  "exclusions": [
+    "Dsource and Finland Futures Research Centre already indexed."
+  ],
+  "review_cases": [
+    "Gee issues #5 and #6: publisher pages retrieved; actual browser execution, independent network inspection and licensing not established. Graphviz page technical explanation still describes SQL/JSON rather than DOT. Retain existing holds.",
+    "No organizer-wide cancellation review completed. No confirmed cancellations identified in targeted checks."
+  ],
+  "scope": {
+    "all_active_end_dates_checked": 424,
+    "existing_resource_inventory_rows_screened": 619,
+    "existing_design_week_inventory_rows_screened": 83,
+    "exact_duplicate_resource_urls": [],
+    "live_before": "Homepage 702 records accessible; calendar and design weeks HTML accessible; client-side filter execution not tested.",
+    "link_audit": "Repository snapshot is dated October 19, 2026; current artifact could not be retrieved from workflow endpoint. No full current reachability claim.",
+    "geographic": "No changes to geographic scope; no new Saudi events."
+  }
+}
