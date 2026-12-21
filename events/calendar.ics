@@ -1809,6 +1809,22 @@ URL:https://erq-conference.soc.unitn.it/2026/11/07/39-ethnography-meets-p
  articipatory-design-in-reworlding/
 END:VEVENT
 BEGIN:VEVENT
+UID:v1t2uk@design-reservoir
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Global Futures of Work: Reimagining Labor and Life Proposal Deadl
+ ine
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. University of Orego
+ n Center for Global Futures invites presentation proposals including a 2
+ 50–300-word abstract on labor\, AI\, creative production\, cultural ch
+ ange and alternative futures. Selected off-campus contributors receive a
+  USD 500 travel honorarium. Submission cutoff time not stated.
+URL:https://global.uoregon.edu/research/global-futures-work-reimagining-l
+ abor-and-life
+END:VEVENT
+BEGIN:VEVENT
 UID:pqimbu@design-reservoir
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -1965,6 +1981,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. MoMA exhibition in
  s from the collection. Public opening January 17\; member previews Janua
  ry 14–16. Check museum admission.
 URL:https://www.moma.org/calendar/exhibitions/5944
+END:VEVENT
+BEGIN:VEVENT
+UID:1ycrvkr@design-reservoir
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:CoFUTURES 2027: Abstract Submission Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Call for short conc
+ eptual contributions on AI\, speculative fiction\, foresight methods\, c
+ ounterfactual futures and emerging technologies. Selected abstracts will
+  be shared publicly\; presentation recordings are kept in secure storage
+  and not made public unless requested by presenters. Notification Januar
+ y 31\; fees and cutoff hour not stated.
+URL:https://conference.cofutures.org/2027-call-for-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:wzh34i@design-reservoir
@@ -2549,6 +2580,22 @@ DESCRIPTION:Announced dates\; confirm with organizer. International paid
 URL:https://insensedesign.com/award
 END:VEVENT
 BEGIN:VEVENT
+UID:vqywpb@design-reservoir
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Jurnal Desain Vol. 14 No. 3: Manuscript Submission Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Universitas Indrapr
+ asta PGRI journal invites original studies of typography\, digital media
+ \, spatial design\, materials and design history in English or Bahasa In
+ donesia. Submission free\; accepted articles IDR 1\,000\,000\, waived wh
+ en every author is affiliated outside Indonesia. Double-blind review\; p
+ ublication in March issue not guaranteed.
+URL:https://newjournal.lppmunindra.ac.id/index.php/jurnal_desain/announce
+ ment/view/38
+END:VEVENT
+BEGIN:VEVENT
 UID:f0y8b1@design-reservoir
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -3079,6 +3126,23 @@ DESCRIPTION:Announced dates\; confirm with organizer. Sixteenth DW! São
  itecture\, creative industry\, institutions\,education and urban develop
  ment.
 URL:https://dwsemanadedesign.com.br/
+END:VEVENT
+BEGIN:VEVENT
+UID:1s82gdt@design-reservoir
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Lebendige Sammlungskonzepte: Deutscher Museumsbund Call for Paper
+ s
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. German Museums Asso
+ ciation seeks museum case studies on participatory collection planning\,
+  public access\, AI and responsible deaccessioning. Submit a case descri
+ ption of up to 2\,000 characters and a presenter profile. Up to five exa
+ mples selected for a May 10 session in Leipzig\; travel and accommodatio
+ n covered for selected speakers.
+URL:https://www.museumsbund.de/call-for-papers-lebendige-sammlungskonzept
+ e/
 END:VEVENT
 BEGIN:VEVENT
 UID:1q3vzhq@design-reservoir
@@ -4217,6 +4281,21 @@ URL:https://vcaa.vic.edu.au/news-and-events/events-and-awards/season-exce
  llence/top-designs
 END:VEVENT
 BEGIN:VEVENT
+UID:1rjrl0l@design-reservoir
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270414
+SUMMARY:CoFUTURES 2027: AI Futures
+LOCATION:Oslo\, Norway
+DESCRIPTION:Announced dates\; confirm with organizer. Hybrid conference a
+ t Forum\, Forskningsparken Oslo\, with virtual attendance. Examines how 
+ creative inquiry\, speculative fiction and futures methods can inform re
+ search on AI technologies. General registration opens after January 31\;
+  fee not stated. Abstracts will be shared\; public recordings require pr
+ esenter request.
+URL:https://conference.cofutures.org/2027-call-for-papers/
+END:VEVENT
+BEGIN:VEVENT
 UID:1k2tt95@design-reservoir
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270412
@@ -4473,6 +4552,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. CIID offers two par
 URL:https://www.ciid.dk/pop-up-schools/costa-rica-pop-up-school
 END:VEVENT
 BEGIN:VEVENT
+UID:3j7buu@design-reservoir
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270501
+SUMMARY:African Geographies for a Sustainable Future Conference
+LOCATION:Embu\, Kenya
+DESCRIPTION:Announced dates\; confirm with organizer. University of Embu 
+ conference with tracks on African urban futures\, climate-resilient land
+ scapes\, geospatial tools and cultural heritage. Abstract deadline Novem
+ ber 30 has passed\; early registration by January 31 and regular registr
+ ation by March 31. Attendance fees and virtual access not confirmed.
+URL:https://agsf.embuni.ac.ke/
+END:VEVENT
+BEGIN:VEVENT
 UID:8yxbu6@design-reservoir
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270427
@@ -4484,6 +4577,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Cross-disciplinary
  te resilience and social equity\, organized by the International Living 
  Future Institute.
 URL:https://living-future.org/upcoming-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:nigzw4@design-reservoir
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270502
+SUMMARY:Global Futures of Work: Reimagining Labor and Life
+LOCATION:Eugene\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. University of Orego
+ n Center for Global Futures conference examining alternative futures of 
+ work\, cultural production\, AI\, automation and labor. Proposals due Ja
+ nuary 15. Travel support for selected off-campus presenters\; public reg
+ istration details and precise room not yet established.
+URL:https://global.uoregon.edu/research/global-futures-work-reimagining-l
+ abor-and-life
 END:VEVENT
 BEGIN:VEVENT
 UID:1dzerqs@design-reservoir
