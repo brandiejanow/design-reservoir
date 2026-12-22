@@ -1368,6 +1368,20 @@ URL:https://www.laburba.cl/post/convocatoria-tesistas-de-pregrado-y-mag%C
  3%ADster-proyecto-trans-housing
 END:VEVENT
 BEGIN:VEVENT
+UID:kaine8@design-reservoir
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:AfriCHI 2027: Workshop Proposal Deadline
+LOCATION:Online submission\, Online
+DESCRIPTION:Announced dates\; confirm with organizer. Workshop proposal d
+ eadline for the African human-computer interaction conference extended f
+ rom December 14\, 2026 to January 4\, 2027 at 11:59 p.m. Anywhere on Ear
+ th. Check the organizer's submission portal for detailed requirements\; 
+ workshop track page could not be retrieved during this review.
+URL:https://2027.africhi.africa/
+END:VEVENT
+BEGIN:VEVENT
 UID:jxtz48@design-reservoir
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270104
@@ -5524,10 +5538,10 @@ LOCATION:Lagos\, Nigeria
 DESCRIPTION:Announced dates\; confirm with organizer. Sixth biennial Afri
  can human-computer interaction conference at University of Lagos\, Akoka
  . Tracks examine interaction design\, AI\, participatory methods\, digit
- al inclusion and locally grounded futures. Workshop proposals due Decemb
- er 14 and full papers extended to December 22\, 2026 (Anywhere on Earth\
- ; track page still lists December 20)\; other tracks have later deadline
- s. Registration fees and remote access not established.
+ al inclusion and futures grounded in African contexts. Workshop proposal
+ s extended to January 4\, 2027\; full papers extended to December 22\, 2
+ 026\, both at 11:59 p.m. Anywhere on Earth. Registration fees and remote
+  access not established.
 URL:https://2027.africhi.africa/
 END:VEVENT
 BEGIN:VEVENT
