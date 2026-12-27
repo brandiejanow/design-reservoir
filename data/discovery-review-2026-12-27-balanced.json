@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-27",
+  "starting": {
+    "active": 484,
+    "archive": 319,
+    "weeks": 83,
+    "resources": 622,
+    "active_country_labels": 91,
+    "combined_country_labels": 150
+  },
+  "ending": {
+    "active": 495,
+    "archive": 319,
+    "weeks": 83,
+    "resources": 622,
+    "active_country_labels": 92,
+    "combined_country_labels": 150
+  },
+  "added": [
+    {
+      "name": "The End of an Era? Or Saved From the Brink of Disaster? Picking Up the Pieces After BAAJA, and Gearing Up for the Next Battle",
+      "start": "2027-01-11",
+      "end": "2027-01-11",
+      "source": "https://architecture.tulane.edu/events/lecture-series-elizabeth-betsy-merritt",
+      "evidence": "Tulane official dated lecture page, verified 2026-12-27; source links and original summary only."
+    },
+    {
+      "name": "Sir John Soane: The Poetry of Architecture (Opening Lecture)",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "source": "https://www.architecture.yale.edu/calendar/3006-sir-john-soane-the-poetry-of-architecture",
+      "evidence": "Yale official lecture page verified 2026-12-27. Separate from the existing exhibition record; original summary and links only."
+    },
+    {
+      "name": "Kaj Franck Retrospective - Timeless Finland Design",
+      "start": "2027-01-16",
+      "end": "2027-03-22",
+      "source": "https://www.operacity.jp/ag/exh306/j/visitus.php",
+      "evidence": "Official Japanese gallery dates, access and admission; introduction https://www.operacity.jp/ag/exh306/j/introduction.php ; verified 2026-12-27. Original summary and links only."
+    },
+    {
+      "name": "DesignTO Ideas Forum: On Circularity",
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "source": "https://designto.org/event/ideas-forum-on-circularity/",
+      "evidence": "Official festival-produced event page verified 2026-12-27. Separate from recurring festival; original summary and links only."
+    },
+    {
+      "name": "Designing Motherhood: Things That Make and Break Our Births",
+      "start": "2027-05-09",
+      "end": "2027-11-07",
+      "source": "https://designmuseumgent.be/en/programme/designing-motherhood-things-make-and-break-our-births",
+      "evidence": "Official English and Dutch museum exhibition pages verified 2026-12-27; no artwork or source text reproduced."
+    },
+    {
+      "name": "Beyond the Frame",
+      "start": "2027-10-15",
+      "end": "2028-04-23",
+      "source": "https://designmuseum.dk/en/exhibition/beyond-the-frame/",
+      "evidence": "Official museum dates and exhibition description; current admission https://designmuseum.dk/en/besog-os/opening-hours-admission-2/ ; verified 2026-12-27. Original summary and links only."
+    },
+    {
+      "name": "Island Studies International Conference 2027: Creative Archipelagos",
+      "start": "2027-11-09",
+      "end": "2027-11-12",
+      "source": "https://www.sicri.net/isic-call-2027",
+      "evidence": "SICRI official conference call and venue program verified 2026-12-27. Call opened December 15, 2026; detailed timeline tentative. Original summary and links only."
+    },
+    {
+      "name": "ACM DIS 2027: Interactivity & Arts Submission Deadline",
+      "start": "2027-02-19",
+      "end": "2027-02-19",
+      "source": "https://dis.acm.org/2027/interactivity-arts/",
+      "evidence": "ACM DIS official track call and contribution schedule verified 2026-12-27. Track deadline separately listed from existing paper and pictorial calls; original summary and links only."
+    },
+    {
+      "name": "YSS-EFMA 2027: Abstract Submission Deadline",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "source": "https://www.yssefma.com/",
+      "evidence": "Official symposium call and UQ registration information https://www.yssefma.com/registration ; verified 2026-12-27. Original summary and links only."
+    },
+    {
+      "name": "Young Scientists Symposium on Emerging Functional Materials and Applications 2027",
+      "start": "2027-02-10",
+      "end": "2027-02-12",
+      "source": "https://www.yssefma.com/",
+      "evidence": "Official organizing committee program and registration https://www.yssefma.com/registration ; verified 2026-12-27. Separate from abstract deadline; original summary and links only."
+    },
+    {
+      "name": "buildingSMART Kazakhstan Conference & Awards 2027",
+      "start": "2027-10-21",
+      "end": "2027-10-21",
+      "source": "https://buildingsmart.kz/en/conf2027",
+      "evidence": "Official Kazakhstan chapter event announcement and international chapter directory https://www.buildingsmart.org/community/chapter-directory/buildingSMART-kazakhstan/ ; verified 2026-12-27. Program development pending; original summary and links only."
+    }
+  ],
+  "updated": [
+    {
+      "name": "Advances in Architectural Geometry 2027",
+      "source": "https://aag2027.com/",
+      "change": "Corrected call opening to December 29 and added current abstract, full paper, workshop and ModelDemo dates; no separate date records while detailed call not yet open."
+    }
+  ],
+  "archived": [],
+  "duplicates": [],
+  "coverage": {
+    "established": "US: Yale Connecticut, Tulane Louisiana, Arizona CAPLA, UMass, Cooper Union, MIT, RISD. Canada: DesignTO and Concordia. UK: Design Museum, DRS, DHS, NTU. Continental Europe: Gent, Designmuseum Danmark, MAK, mudac, SID, EKA. Australia: NGV and UQ/UNSW symposium. Japan: Japanese SOMPO and Tokyo Opera City pages, AAG. Rolling US scan not exhaustive.",
+    "global": "Africa: KNUST Ghana, SA-SBE South Africa, Design Society Dakar. Latin America: Spanish Universidad de Palermo and Chilean university sources. Caribbean: UWI Jamaica. Pacific: SICRI New Zealand, Fiji search. Asia: Sri Lanka Moratuwa, Kazakhstan chapter, Cambodia search, Japan. Middle East: Canadian University Dubai; already listed. No new Saudi listings. No qualifying new Africa or Latin America or Caribbean-hosted events selected.",
+    "disciplinary": "Architecture and preservation, medical product design, design history, craft, circular materials, interactive arts, STEAM, cultural economies and futures. Existing recurring events retained; conference calls separated from event editions where actionable."
+  },
+  "held": [
+    {
+      "name": "Global Reggae Conference",
+      "reason": "UWI organizer and calendar say February 23–26; payment page says February 23–27. Conflicting dates remain.",
+      "sources": [
+        "https://www.mona.uwi.edu/humed/ics/9th-global-reggae-conference-february-23%E2%80%9326-2027",
+        "https://eservices.mona.uwi.edu/global-reggae-conference"
+      ]
+    },
+    {
+      "name": "Fiji Tali Magimagi",
+      "reason": "No current organizer confirmation retrieved."
+    },
+    {
+      "name": "Tulane Collective Energies",
+      "reason": "Individual event page states 2026 while series and calendar say 2027; hold conflicting date.",
+      "source": "https://architecture.tulane.edu/events/lecture-series-sheila-kennedy"
+    },
+    {
+      "name": "University of Arizona Porch Exhibition",
+      "reason": "Program lacks clear venue and public access details.",
+      "source": "https://capla.arizona.edu/events/school-architecture-lecture-series-porch-exhibition-panel-discussion-dust-rka-jones"
+    },
+    {
+      "name": "ReFashioning Futures",
+      "reason": "2027 dates listed but submission instructions retain 2026 references; monitor."
+    }
+  ],
+  "excluded": [
+    "KazBuild and AstanaBuild: trade-led; KazBuild program still displays 2022 sessions.",
+    "University admissions and career fairs.",
+    "Already indexed programs including UMass lectures, Yale exhibition, Tulane Actionable Prototypes, NGV Triennial, SOMPO Togo retrospective, SID, DHS and Design(ed) Visions of Tomorrow."
+  ],
+  "issues": [
+    {
+      "number": 5,
+      "decision": "hold",
+      "reason": "Official tool and privacy claims reviewed, but synthetic data query, masking, export and network behavior not independently tested."
+    },
+    {
+      "number": 6,
+      "decision": "hold",
+      "reason": "Official DOT editor page contains generic SQL/CSV technical details; rendering, export and network behavior not independently tested."
+    }
+  ],
+  "limitations": [
+    "No additional historical records or cancellations verified. No expired entries at start.",
+    "No third-party images or substantial source text copied; no blanket reuse license inferred.",
+    "Live deployment verification separate."
+  ]
+}
