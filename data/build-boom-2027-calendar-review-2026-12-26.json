@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-26",
+  "discovery_source": "Build Boom (@buildboom22), 2027 Middle East architecture, interior and art events, 20-slide post, published 2026-12-26. Discovery lead only; no social media material published in the event directory.",
+  "source_url": "https://www.instagram.com/p/DhbAN17iizo/",
+  "guide_entries": 21,
+  "added": [
+    {
+      "name": "AlUla Arts Festival 2027",
+      "start": "2027-01-15",
+      "end": "2027-02-06",
+      "source": "https://www.afalula.com/en/alula-arts-festival-2027-opens-15-january-under-the-rhythms-of-the-earth-theme-led-by-flagship-exhibition-athar-alathar/",
+      "evidence": "AFALULA official festival announcement"
+    },
+    {
+      "name": "Sharjah Biennial 17: What remains, sits restive",
+      "start": "2027-01-21",
+      "end": "2027-06-13",
+      "source": "https://www.sharjahart.org/en/press/details/sharjah-art-foundation-announces-details-of-sharjah-biennial-17",
+      "evidence": "Sharjah Art Foundation official edition announcement"
+    },
+    {
+      "name": "Art Basel Qatar 2027",
+      "start": "2027-01-28",
+      "end": "2027-01-30",
+      "source": "https://www.artbasel.com/qatar/",
+      "evidence": "Art Basel official Qatar edition"
+    },
+    {
+      "name": "Cityscape Global 2026 (rescheduled to 2027)",
+      "start": "2027-02-01",
+      "end": "2027-02-04",
+      "source": "https://cityscapeglobal.com/frequently-asked-questions",
+      "evidence": "Cityscape Global official FAQ confirms both edition dates"
+    },
+    {
+      "name": "SHARE Jeddah 2027 International Architecture Forum",
+      "start": "2027-02-03",
+      "end": "2027-02-04",
+      "source": "https://share-architects.com/events-2027/share-jeddah-forum/",
+      "evidence": "SHARE Architects official forum and schedule"
+    },
+    {
+      "name": "Art Dubai 2027",
+      "start": "2027-04-07",
+      "end": "2027-04-11",
+      "source": "https://www.artdubai.ae/visitor-information/",
+      "evidence": "Art Dubai official visitor information"
+    },
+    {
+      "name": "Oman Design & Build Week 2027",
+      "start": "2027-04-18",
+      "end": "2027-04-21",
+      "source": "https://omandesignandbuildweek.com/",
+      "evidence": "Oman Design & Build Week official site"
+    },
+    {
+      "name": "Project Qatar 2027",
+      "start": "2027-05-10",
+      "end": "2027-05-12",
+      "source": "https://projectqatar.com/about-project-qatar",
+      "evidence": "Project Qatar official edition overview"
+    },
+    {
+      "name": "INDEX Dubai 2027",
+      "start": "2027-06-01",
+      "end": "2027-06-03",
+      "source": "https://www.indexexhibition.com/",
+      "evidence": "INDEX Dubai official edition website"
+    },
+    {
+      "name": "Big 5 Construct Egypt 2027",
+      "start": "2027-06-14",
+      "end": "2027-06-16",
+      "source": "https://www.big5constructegypt.com/event-information/",
+      "evidence": "Big 5 Construct Egypt official event information; 2027 show dates section"
+    },
+    {
+      "name": "Project Lebanon 2027",
+      "start": "2027-06-22",
+      "end": "2027-06-25",
+      "source": "https://projectlebanon.com/faq",
+      "evidence": "Project Lebanon official event FAQ"
+    },
+    {
+      "name": "INDEX Saudi Arabia 2027",
+      "start": "2027-09-12",
+      "end": "2027-09-14",
+      "source": "https://www.index-saudi.com/",
+      "evidence": "INDEX Saudi Arabia official edition website"
+    },
+    {
+      "name": "19th Istanbul Biennial",
+      "start": "2027-09-18",
+      "end": "2027-11-14",
+      "source": "https://bienal.iksv.org/en/news/19th-istanbul-biennial-announces-main-venue-and-open-call",
+      "evidence": "Istanbul Foundation for Culture and Arts official venue and dates announcement"
+    },
+    {
+      "name": "Big 5 Construct Saudi 2027 (September edition)",
+      "start": "2027-09-19",
+      "end": "2027-09-22",
+      "source": "https://www.big5constructsaudi.com/event-info/",
+      "evidence": "Big 5 Construct Saudi official event information displays September 2027 dates alongside other editions"
+    },
+    {
+      "name": "Larnaca Biennale 2027",
+      "start": "2027-10-13",
+      "end": "2027-11-26",
+      "source": "https://biennalelarnaca.com/larnaca-biennale-announces-2027-theme-and-open-call-details/",
+      "evidence": "Larnaca Biennale official dates and open call"
+    },
+    {
+      "name": "Saudi Build 2027",
+      "start": "2027-11-01",
+      "end": "2027-11-04",
+      "source": "https://saudi-build.com/faqs/",
+      "evidence": "Saudi Build official event FAQ"
+    },
+    {
+      "name": "Islamic Arts Biennale 2027",
+      "start": "2027-11-01",
+      "end": "2028-03-01",
+      "source": "https://biennale.org.sa/en/press-releases/the-diriyah-biennale-foundation-announces-dates-and-expanded-ambition-for-the-islamic-arts-biennale-2027",
+      "evidence": "Diriyah Biennale Foundation official dates announcement"
+    },
+    {
+      "name": "Cityscape Global 2027",
+      "start": "2027-11-15",
+      "end": "2027-11-18",
+      "source": "https://cityscapeglobal.com/frequently-asked-questions",
+      "evidence": "Cityscape Global official FAQ confirms both edition dates"
+    }
+  ],
+  "already_indexed": [
+    {
+      "name": "Design Doha Biennial 2026",
+      "start": "2026-11-05",
+      "end": "2027-01-31",
+      "source": "https://designdoha.org.qa/en/biennial/",
+      "decision": "Existing dated event retained; no duplicate."
+    },
+    {
+      "name": "Cairo Design Week",
+      "source": "https://cairodesignweek.net/",
+      "decision": "Existing recurring record rechecked; 2027 dates not announced."
+    },
+    {
+      "name": "Dubai Design Week",
+      "source": "https://www.dubaidesignweek.ae/",
+      "decision": "Existing recurring record rechecked; 2027 dates not announced."
+    }
+  ],
+  "notes": "The guide includes two Cityscape editions and two separate Saudi construction events. Trade exhibitions identified as such; no inference of scholarly conference status. Egypt assigned Africa; Türkiye and Cyprus assigned Europe in accordance with existing geographic labels. All dates checked against organizer material; no third-party artwork or promotional text reproduced."
+}
