@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-28",
+  "starting": {
+    "active": 495,
+    "archive": 319,
+    "weeks": 83,
+    "resources": 622,
+    "countries": 150,
+    "active_countries": 92
+  },
+  "ending": {
+    "active": 506,
+    "archive": 319,
+    "weeks": 83,
+    "resources": 622,
+    "countries": 150,
+    "active_countries": 92
+  },
+  "added": [
+    {
+      "start_date": "2027-01-19",
+      "end_date": "2027-01-19",
+      "name": "What Lingers in the Artist’s Mind: January Symposium Panel",
+      "city": "Doha",
+      "country": "Qatar",
+      "region": "Middle East",
+      "category": "Arts & Cultural Heritage",
+      "description": "Mathaf and VCUarts Qatar co-organize a panel on the influence of the Baghdad Modern Art Group in Qatar, at Makan Auditorium, 10am. English and Arabic; free, no registration. The detailed January program gives no specific end time.",
+      "url": "https://mathaf.org.qa/en/calendar/what-lingers-in-the-artists-mind/",
+      "source": "Mathaf official detailed program and current calendar https://mathaf.org.qa/en/calendar/; December 8 session not included. Verified 2026-12-28. Original description and source link only; no reuse license inferred.",
+      "keywords": "Iraqi art history; archives; modernism; curators; Qatar; symposium"
+    },
+    {
+      "start_date": "2027-01-29",
+      "end_date": "2027-01-29",
+      "name": "Architecture SA: The Next Hundred Years Abstract Deadline",
+      "city": "Online submission",
+      "country": "Online",
+      "region": "Online",
+      "category": "Architecture & Built Environment",
+      "description": "South African Institute of Architects journal call for research articles, essays, reviews and projects on the past and future of architecture in South Africa. Abstracts of up to 500 words due at 17:00 local time. Publication is free for members; accepted non-member authors pay ZAR 5,000. Signed author agreement and cleared images required for final submission.",
+      "url": "https://www.saia.org.za/open-calls/architecture-sa-call-for-papers",
+      "source": "Official publisher call reopened December 9, 2026; full submission March 19, 2027; journal launch May 25. Rights agreement not inspected. Verified 2026-12-28. Original description and source link only; no reuse license inferred.",
+      "keywords": "South Africa; architecture; publishing; education; urban futures; abstract deadline"
+    },
+    {
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "name": "CIIP 27: Fabriquer les futurs Abstract Deadline",
+      "city": "Online submission",
+      "country": "Online",
+      "region": "Online",
+      "category": "Futures & Foresight",
+      "description": "Art’Com Sup Casablanca invites researchers and doctoral candidates to submit anonymized abstracts of 300–500 words in French, Arabic or English on design, communication, artificial intelligence and futures. Participation is free; remote presentations possible. Exact cutoff hour not stated.",
+      "url": "https://www.ecole-artcom.com/appel-a-communications-ciip-27-fabriquer-les-futurs-les-2-et-3-avril-2027-a-artcom-sup-casablanca/",
+      "source": "Official school announcement dated December 23, 2026; peer review and publication selection described, final rights not specified. Verified 2026-12-28. Original description and source link only; no reuse license inferred.",
+      "keywords": "Morocco; design research; foresight; AI; abstract deadline"
+    },
+    {
+      "start_date": "2027-02-11",
+      "end_date": "2027-02-11",
+      "name": "Bilarab Bin Haitham Award for Architectural Design: Reviving Hamasa Old Souq Stage One Deadline",
+      "city": "Al Buraimi",
+      "country": "Oman",
+      "region": "Middle East",
+      "category": "Architecture & Built Environment",
+      "description": "Two-stage competition on conserving and adapting Hamasa Old Souq. Applicants must be Omani nationals under 35 when registration opens, with a diploma or higher in architecture or a related field. Individuals or teams of up to three; each team must include an architect leading the design. Submissions in Arabic with technical explanations in English permitted. Online registration and first-stage submissions close February 11; exact hour not stated.",
+      "url": "https://bilarab.om/hamasa/?lang=en",
+      "source": "Official English and Arabic calls https://bilarab.om/hamasa/ confirm deadline and eligibility. Registration opened December 21, 2026. Entry terms apply; fees and full rights agreement not established. Verified 2026-12-28. Original description and source link only; no reuse license inferred.",
+      "keywords": "Oman; Al Buraimi; adaptive reuse; architectural conservation; competition; deadline"
+    },
+    {
+      "start_date": "2027-02-15",
+      "end_date": "2027-02-15",
+      "name": "Marie Lorenz: Visiting Artist Lecture Series",
+      "city": "Boulder",
+      "country": "United States",
+      "region": "North America",
+      "category": "Arts & Cultural Heritage",
+      "description": "University of Colorado Boulder lecture on urban waterways, artist-built boats and field observation of tidal landscapes through participatory projects. Visual Arts Complex auditorium 1B20, 4–5pm Mountain Time. Free; calendar lists university audiences, wider visitor access not confirmed.",
+      "url": "https://calendar.colorado.edu/event/marie-lorenz-visiting-artist-lecture-series",
+      "source": "Official university calendar and department program https://www.colorado.edu/artandarthistory/newsletter/newsletter/spring-2027-visiting-artist-scholar-program. Verified 2026-12-28. Original description and source link only; no reuse license inferred.",
+      "keywords": "Colorado; urban waterways; art; boat design; field research; ecology"
+    },
+    {
+      "start_date": "2027-02-28",
+      "end_date": "2027-02-28",
+      "name": "SA-SBE27 + 1SBE: Abstract Deadline",
+      "city": "Online submission",
+      "country": "Online",
+      "region": "Online",
+      "category": "Architecture & Built Environment",
+      "description": "Call for papers, posters and other presentation formats for the July sustainable built environments conference in Durbanville. Abstracts up to 300 words, with keywords and a short biography. Accepted abstracts are intended for electronic publication; papers planned for SAJAA. Exact cutoff hour and publication rights not stated.",
+      "url": "https://sustainablebuiltenvironments.co.za/index.php",
+      "source": "Official conference updated call for submissions; distinct from the closed November session facilitator call. Verified 2026-12-28. Original description and source link only; no reuse license inferred.",
+      "keywords": "South Africa; regenerative construction; architecture; abstract deadline; sustainability"
+    },
+    {
+      "start_date": "2027-03-22",
+      "end_date": "2027-03-22",
+      "name": "AI-HCD 2027: Full Paper Deadline",
+      "city": "Online submission",
+      "country": "Online",
+      "region": "Online",
+      "category": "Digital / UX / Product",
+      "description": "Full research papers on AI throughout human-centered design, including user research, prototyping, evaluation and ethics. Up to 10 pages excluding references; double-blind review. Submission deadline Anywhere on Earth. Organizer states no publication or attendance fees; accepted papers planned for the German Informatics Society library with DOI.",
+      "url": "https://ai-hcd.github.io/2027/index.html",
+      "source": "Official symposium call and named chairs from Fraunhofer, SAP, Bamberg and KIT; final copyright terms not specified. Verified 2026-12-28. Original description and source link only; no reuse license inferred.",
+      "keywords": "Germany; AI; human-centered design; HCI; full paper deadline"
+    },
+    {
+      "start_date": "2027-04-02",
+      "end_date": "2027-04-03",
+      "name": "CIIP 27: Fabriquer les futurs",
+      "city": "Casablanca",
+      "country": "Morocco",
+      "region": "Africa",
+      "category": "Futures & Foresight",
+      "description": "Art’Com Sup Casablanca hosts a scholarly meeting on artificial intelligence, design, communication, future skills, housing and cultural heritage. Free participation, with remote presentations available. French, Arabic and English submissions accepted; full program expected March 22.",
+      "url": "https://www.ecole-artcom.com/appel-a-communications-ciip-27-fabriquer-les-futurs-les-2-et-3-avril-2027-a-artcom-sup-casablanca/",
+      "source": "Official school announcement dated December 23, 2026 identifies host, dates and participation conditions. Verified 2026-12-28. Original description and source link only; no reuse license inferred.",
+      "keywords": "Morocco; Casablanca; foresight; design; AI; education; cultural heritage"
+    },
+    {
+      "start_date": "2027-07-30",
+      "end_date": "2027-11-21",
+      "name": "Niklaus Troxler—Graphic Improvisations",
+      "city": "Zurich",
+      "country": "Switzerland",
+      "region": "Europe",
+      "category": "Graphic & Communication Design",
+      "description": "Museum für Gestaltung Zürich presents posters, sketches and working materials from Niklaus Troxler’s donated body of graphic work, examining typography, color and the influence of jazz. Toni-Areal, Pfingstweidstrasse 96. Regular admission CHF 15, reduced CHF 10; free for under-20s and Thursdays after 5pm.",
+      "url": "https://museum-gestaltung.ch/en/exhibition/niklaus-troxler-graphic-improvisations",
+      "source": "Official museum exhibition and admission page. Verified 2026-12-28. Original description and source link only; no reuse license inferred.",
+      "keywords": "Swiss graphic design; typography; posters; jazz; archival collection"
+    },
+    {
+      "start_date": "2027-08-03",
+      "end_date": "2027-08-03",
+      "name": "AI-HCD 2027: Short and Demo Paper Deadline",
+      "city": "Online submission",
+      "country": "Online",
+      "region": "Online",
+      "category": "Digital / UX / Product",
+      "description": "Short papers and demonstrations on AI in human-centered design, up to four pages excluding references. Deadline Anywhere on Earth. Double-blind review except linked demo prototypes; no publication fee announced. Accepted work intended for the German Informatics Society library.",
+      "url": "https://ai-hcd.github.io/2027/index.html",
+      "source": "Official symposium submission instructions; final copyright terms not specified. Verified 2026-12-28. Original description and source link only; no reuse license inferred.",
+      "keywords": "Germany; AI; UX; HCI; demo paper; short paper deadline"
+    },
+    {
+      "start_date": "2027-12-09",
+      "end_date": "2027-12-10",
+      "name": "AI-HCD 2027: Symposium on Artificial Intelligence throughout the Human-Centered Design Process",
+      "city": "Garching",
+      "country": "Germany",
+      "region": "Europe",
+      "category": "Digital / UX / Product",
+      "description": "Second symposium at SAP Labs Munich in Garching, chaired by researchers from Fraunhofer, SAP and universities. Covers AI-assisted user research, prototypes, evaluation, human agency and ethical questions. No attendance or publication fees announced; program details pending.",
+      "url": "https://ai-hcd.github.io/2027/index.html",
+      "source": "Official symposium call lists venue, dates and committee; prior edition corroborated by Fraunhofer AISEC https://www.aisec.fraunhofer.de/en/media/events.html. Verified 2026-12-28. Original description and source link only; no reuse license inferred.",
+      "keywords": "AI; human-centered design; HCI; UX; Germany; design research"
+    }
+  ],
+  "updated": [
+    {
+      "name": "DigitalFUTURES CDRF 2027: Abstract Deadline",
+      "old": "2026-12-15",
+      "new": "2026-12-21",
+      "source": "https://www.ucl.ac.uk/bartlett/architecture/digitalfutures-cdrf-2027"
+    }
+  ],
+  "archived": [],
+  "coverage": {
+    "established": "US university sources in California, New York, Louisiana, Massachusetts, Colorado, Arizona, Utah, Michigan, Oregon and Texas searches; Canada DesignTO; UK UCL and UWE; continental Europe Zurich museum, German AI-HCD; Japan 21_21; Australia targeted search. Rolling state scan, not exhaustive.",
+    "global": "Morocco French-language Art’Com call, South Africa SAIA and STADIO, Ghana KNUST, Senegal SENCON and Design Society, Tanzania EPFL, Latin America Spanish sources in Argentina, Chile, Mexico and Peru, Jamaica UWI, Fiji Museum and festival lead, Oman Arabic/English, Qatar Mathaf; Asian university searches including Indonesia, Malaysia and Philippines.",
+    "disciplinary": "Design research, AI and UX, materials, built environment, graphic history, art archives, futures, STEAM, speculative design and cultural research; existing EKSIG, DESRIST, EMERGE, DigitalFUTURES, 21_21 Time, DesignTO and UCSD checked for overlap."
+  },
+  "held": [
+    {
+      "name": "Mathaf Lasting Impressions",
+      "reason": "January 11 is Monday, normal museum closure; workshop announced twice but access exception unconfirmed.",
+      "url": "https://mathaf.org.qa/en/calendar/lasting-impressions-in-collaboration-with-clay-encounters/"
+    },
+    {
+      "name": "Mathaf Baghdad Modern Art Group exhibition",
+      "reason": "Official pages disagree on February 1 versus February 6 closing date.",
+      "url": "https://mathaf.org.qa/en/calendar/baghdad-modern-art/"
+    },
+    {
+      "name": "Global Reggae Conference",
+      "reason": "Organizer February 23–26, payment page February 23–27.",
+      "url": "https://eservices.mona.uwi.edu/global-reggae-conference"
+    },
+    {
+      "name": "Tali Magimagi",
+      "reason": "Trade press October 8–9; organizer confirmation not established.",
+      "url": "https://www.indesignlive.com/articles/tali-magimagi-fiji-cta"
+    },
+    {
+      "name": "Collective Energies",
+      "reason": "Tulane calendar says 2027, individual page says 2026.",
+      "url": "https://architecture.tulane.edu/events/lecture-series-sheila-kennedy"
+    },
+    {
+      "name": "UNSAM Arte+Ciencia",
+      "reason": "Current university announcement October 18–20; earlier guide September 8–10. Requires reconciliation.",
+      "url": "https://noticias.unsam.edu.ar/2026/10/27/convocatoria-abierta-para-el-iv-congreso-internacional-de-arteciencia-energias/"
+    }
+  ],
+  "excluded": [
+    "SENCON broad commercial exhibition; summit agenda pending",
+    "IDS Toronto sales-focused fair; no separate qualifying session identified",
+    "University of Utah regular class and Utah Valley student-only portfolio workshop",
+    "CRAI Buenos Aires conference, scholarly provenance insufficient"
+  ],
+  "issues": [
+    {
+      "number": 5,
+      "decision": "hold",
+      "reason": "Indexed publisher description available; direct retrieval failed and synthetic data execution, export and network inspection unavailable."
+    },
+    {
+      "number": 6,
+      "decision": "hold",
+      "reason": "Publisher page indexed, but technical description concerns SQL and data parsing rather than DOT rendering; actual function, exports and network behavior not established."
+    }
+  ],
+  "limitations": [
+    "No Saudi additions or outreach; no structural changes. No historical event delivery independently established. Public live site retrieval failed; deployment needs separate check."
+  ]
+}
