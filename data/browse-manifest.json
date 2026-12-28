@@ -1,10 +1,10 @@
 {
-  "records": 705,
-  "resources": 622,
+  "records": 708,
+  "resources": 625,
   "weeks": 83,
-  "groups": 272,
-  "events": 506,
-  "sitemapUrls": 1824,
+  "groups": 274,
+  "events": 508,
+  "sitemapUrls": 1830,
   "paths": [
     {
       "name": "21_21 DESIGN SIGHT",
@@ -467,9 +467,9 @@
       "path": "browse/resources/black-architects-and-interior-designers-association-baida-xmi72r/"
     },
     {
-      "name": "Blick Art Materials",
-      "url": "https://www.dickblick.com/",
-      "path": "browse/resources/blick-art-materials-jhqw7x/"
+      "name": "Blick Art Materials: Lesson Plans",
+      "url": "https://www.dickblick.com/lesson-plans/",
+      "path": "browse/resources/blick-art-materials-lesson-plans-1e6fvox/"
     },
     {
       "name": "Board of Innovation",
@@ -1387,6 +1387,11 @@
       "path": "browse/resources/footprint-1iv06zg/"
     },
     {
+      "name": "Forecasting: Principles and Practice (3rd Edition)",
+      "url": "https://otexts.com/fpp3/",
+      "path": "browse/resources/forecasting-principles-and-practice-3rd-edition-ca7lid/"
+    },
+    {
       "name": "Foresight Directory (SOIF and IDRC)",
       "url": "https://foresight.directory/directory",
       "path": "browse/resources/foresight-directory-soif-and-idrc-12n9h9k/"
@@ -1852,6 +1857,11 @@
       "path": "browse/resources/jia-curated-1r1oagt/"
     },
     {
+      "name": "Journal of Design History",
+      "url": "https://academic.oup.com/jdh",
+      "path": "browse/resources/journal-of-design-history-1v2wbrh/"
+    },
+    {
       "name": "Journal of Futures Studies",
       "url": "https://jfsdigital.org/",
       "path": "browse/resources/journal-of-futures-studies-xf4yem/"
@@ -2018,8 +2028,8 @@
     },
     {
       "name": "Madrid Design Festival",
-      "url": "https://madriddesignfestival.lafabrica.com/",
-      "path": "browse/weeks/madrid-design-festival-76mh66/"
+      "url": "https://madriddesignfestival.lafabrica.com/conocenos/el-festival/",
+      "path": "browse/weeks/madrid-design-festival-1trcy37/"
     },
     {
       "name": "Mainstreaming Biodiversity Through Urban Nature Plans",
@@ -2535,6 +2545,11 @@
       "name": "Pennsylvania Horticultural Society (PHS): Landscape Programs and McLean Library",
       "url": "https://phsonline.org/",
       "path": "browse/resources/pennsylvania-horticultural-society-phs-landscape-programs-and-mclean-library-pr9dsl/"
+    },
+    {
+      "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+      "url": "https://phet.colorado.edu/",
+      "path": "browse/resources/phet-interactive-simulations-university-of-colorado-boulder-cvkkcv/"
     },
     {
       "name": "Pictoplasma",
