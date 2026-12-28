@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-28",
+  "before": {
+    "resources": 622,
+    "events": 506,
+    "archive": 319,
+    "weeks": 83
+  },
+  "after": {
+    "resources": 625,
+    "weeks": 83,
+    "events": 508,
+    "archive": 318,
+    "searchable": 708
+  },
+  "additions": [
+    {
+      "name": "Forecasting: Principles and Practice (3rd Edition)",
+      "url": "https://otexts.com/fpp3/",
+      "evidence": "OTexts third edition first published 2021; publisher page reports December 5, 2026 update. Chapter 5 documents forecast accuracy and prediction intervals; companion fpp3 package documentation identifies GPL-3 software license. Book is free to read; blanket republication license for text and individual data rights not established. Link and original description only. Sources: https://otexts.com/fpp3/ ; https://otexts.com/fpp3/toolbox.html ; https://pkg.robjhyndman.com/fpp3/"
+    },
+    {
+      "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+      "url": "https://phet.colorado.edu/",
+      "evidence": "University physics education research project listing and PhET research and licensing pages checked. Regular HTML simulation files are CC BY-NC 4.0 with attribution requirements; commercial use and PhET-iO are separately licensed. Teaching materials may have separate conditions. No simulations, screenshots or files copied. Sources: https://www.colorado.edu/per/research/projects ; https://phet.colorado.edu/en/research ; https://phet.colorado.edu/en/licensing"
+    },
+    {
+      "name": "Journal of Design History",
+      "url": "https://academic.oup.com/jdh",
+      "evidence": "Publisher lists volume 39 issue 4, December 2026; Design History Society confirms journal provenance. Standard and optional open-access licenses coexist; check article-specific rights and access. Distinct scholarly publication from already indexed parent society. Sources: https://academic.oup.com/jdh ; https://academic.oup.com/jdh/pages/why-submit ; https://academic.oup.com/jdh/pages/General_Instructions ; https://www.designhistorysociety.org/publications/journal"
+    }
+  ],
+  "corrections": [
+    {
+      "name": "Blick Art Materials: Lesson Plans",
+      "note": "Official lesson plan collection and example Assemblage Art reviewed. Free reading and downloadable plans established, not independent curriculum validation or unrestricted reuse. No blanket license established. Commercial catalog is not the indexed resource. Sources: https://www.dickblick.com/lesson-plans/ ; https://www.dickblick.com/lesson-plans/assemblage-art/"
+    },
+    {
+      "name": "Madrid Design Festival",
+      "note": "Organizer and university partner confirm dates. Sources: https://madriddesignfestival.lafabrica.com/conocenos/el-festival/ ; https://www.udit.es/udit-universidad-oficial-de-madrid-design-festival-2027/ ; https://www.madridcitytourism.com/agenda/madrid-design-festival"
+    },
+    {
+      "name": "EKSIG 2027: Workshop Proposal Deadline",
+      "note": "Official DRS EKSIG important dates reviewed 2026-12-28; organizer explicitly strikes out December 31 and replaces it with January 31, 2027. Cutoff time not established."
+    },
+    {
+      "name": "EKSIG 2027: Full Paper and Practice-Based Contribution Deadline",
+      "note": "Official DRS EKSIG important dates reviewed 2026-12-28; organizer explicitly strikes out December 12 and replaces it with January 12, 2027. Superseded archive row remains in Git history."
+    },
+    {
+      "name": "COLCA 2027: Research Contribution Submission Deadline",
+      "note": "Official congress website reconfirmed December 28, 2026: deadline December 31, 2026; congress April 12–16, 2027. Cutoff time not specified."
+    }
+  ],
+  "new_dated_event": "Madrid Design Festival 2027",
+  "restored_deadline": "EKSIG 2027: Full Paper and Practice-Based Contribution Deadline",
+  "removed_expired": [],
+  "confirmed_cancellations_found": [],
+  "exclusions": [
+    [
+      "DesignSafe Data Depot",
+      "Hold: primary-source retrieval restricted",
+      "The official domain blocked retrieval. Dataset provenance and item-level license could not be reviewed sufficiently.",
+      "https://www.designsafe-ci.org/",
+      "Recheck official repository and item licenses."
+    ],
+    [
+      "Gee Graphviz Online DOT Editor",
+      "Hold: technical verification incomplete",
+      "Current tool page still describes SQLite and generic JSON processing instead of a Graphviz rendering engine. Privacy, functionality and rights not independently established.",
+      "https://gee.app/tools/graphviz-online/",
+      "Keep issue #6 open; no sensitive material entered."
+    ],
+    [
+      "Gee Local CSV / JSON SQL Explorer & Privacy Masking",
+      "Hold: technical verification incomplete",
+      "Provider describes SQLite WASM and client-side processing, but no execution, network inspection or license verification was completed.",
+      "https://gee.app/tools/local-csv-sql-explorer/",
+      "Keep issue #5 open; no sensitive material entered."
+    ]
+  ],
+  "limitations": [
+    "All 506 existing calendar end dates checked; no elapsed dates. Targeted organizer checks only, not every event.",
+    "All 83 recurring records inspected for date/status fields; only Madrid independently updated. Vienna next edition not established.",
+    "October 19 URL audit snapshot is historical; no full new HTTP audit completed.",
+    "Custom domain homepage, events and design weeks fetched before edit; homepage showed cached 702 count; GitHub Pages alias retrieval failed; JS interaction and deployment not established.",
+    "Saudi events 2027 onward restriction unchanged. No content imported from providers."
+  ]
+}
