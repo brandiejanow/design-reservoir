@@ -14,13 +14,13 @@ The repository is the source of truth. The human-readable master table lives in 
 
 The homepage combines the master resource and recurring design-week datasets. Counts are calculated from the current CSV files; the generated browse manifest records the totals for the static reference pages. Counts refer to separate collections and are not evidence of readership or institutional use.
 
-## Calendar, festival comparison and monthly research notes
+## Calendar, design weeks, and monthly research notes
 
-The calendar has separate views for upcoming events, active exhibitions, and application deadlines. The active-exhibition view uses announced date ranges and program descriptions; venue hours and access are not inferred. Deadlines are identified from explicit call or deadline titles. Search accepts separate city, subject, month, and year terms; year filtering includes date ranges that cross January 1. Some recurring festival listings also have a separately dated calendar record. Counts refer to records rather than unique programs.
+The calendar separates upcoming events, current exhibitions, and application deadlines. Dates come from organizers. Check the venue for opening hours and admission. You can search by city, subject, month, or year. Events that span two years appear in searches for either year.
 
-The Design Weeks comparison uses existing source records rather than a second dataset. Program focus and descriptions are the evidence; participation cues describe the program, not observed demographics or attendance.
+The Design Weeks index compares programs using the organizers’ own descriptions. A recurring program can also have a calendar listing for a specific year.
 
-The [monthly research notes](https://designreservoir.design/research-notes/) cover the collection itself, not individually authored work from other projects. Each dated edition fixes its source snapshot and denominator, links original examples, distinguishes observations from interpretation, and identifies gaps in coverage. Add each new edition to `research-notes/index.html` and `research-notes/issues.json`; rebuild the reference pages so the sitemap includes it. Keep past editions fixed. The directory remains free; any future commissioned work is disclosed separately and must not influence listings.
+The [monthly research notes](https://designreservoir.design/research-notes/) explore questions about design through examples from the collection. Each edition explains how we chose those examples, names the sources in the text, and describes what the evidence can tell us. The directory is free to use. Funding for separate studies has no effect on the listings.
 
 ## Suggest a research resource
 

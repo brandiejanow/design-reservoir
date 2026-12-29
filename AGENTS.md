@@ -30,11 +30,19 @@ Do not delete museums, university programs, public lectures, professional associ
 Use original dated records and existing research workbooks. Clearly distinguish a proposal, a delivered activity, a coded observation, and a measured result. Explain the source, denominator, and method for charts. Do not invent response counts or use a category count as evidence of popularity or impact. Use appropriate charts, maps, timelines, relationship diagrams, and explanatory models when they clarify the subject. Follow each site's existing visual identity; KoD's colors and typography come from styles.css.
 
 ## Writing and release
-Write directly in natural American English. Avoid inflated claims, business jargon, repeated author names, stock praise, contractions, em dashes, and the verb "shape" in any form. Avoid words including empower, vibrant, fusion, synergy, foster, treasure, trove, tapestry, delve, dive, hub, innovative, innovation, catalyst, unlock, passion, meaningful, unleash, nurture, tailored, grow, rich, gem, and tangible. Describe actual people, decisions, locations, materials, institutions, and evidence instead.
+Write directly in natural American English. Avoid inflated claims, business jargon, repeated author names, stock praise, contractions, and em dashes. Avoid words including empower, vibrant, fusion, synergy, foster, treasure, trove, tapestry, delve, dive, hub, innovative, innovation, catalyst, unlock, passion, meaningful, unleash, nurture, tailored, grow, rich, gem, and tangible. Describe actual people, decisions, locations, materials, institutions, and evidence instead.
 
 Preserve approved site structures and previously published history. Make targeted edits rather than broad redesigns unless requested. Verify links, source boundaries, dates, and public claims before each release.
 
+## Research Notes
+
+Write for readers new to the subject. Use concrete examples to explain a method, the evidence it produced, and what it can tell us. Give each finding a clear, unnumbered heading. Describe technical terms in everyday language. Keep editorial planning, collection audits, and assignments out of public copy and metadata. Name primary sources in the text without links away from the findings. Keep the dated sources and previous editions available. Preserve the original text of past editions unless the curator requests a revision.
+
+Add new editions to `research-notes/index.html` and `research-notes/issues.json`, then rebuild the reference pages to include them in the sitemap.
+
 ## Editorial check before every publication
+
+Check the site’s own writing for all forms of the two restricted word families using the case-insensitive expression `\b(?:re)?(?:dr(?:aw(?:s|n|ings?|ers?)?|ew)|shap(?:e(?:s|d|rs?)?|ings?))\b`. Rewrite matches in plain English. Check page titles, summaries, captions, and search descriptions too.
 Read the complete affected page before and after editing, including headings, captions, alt text, navigation, figures, and the source data displayed by code. Also check linked pages for duplicated or contradictory summaries. Do not rewrite approved pages simply to standardize their style.
 
 Count noticeable repeated words within each section and across the page. Watch especially for institution, system, research, knowledge, community, practice, framework, and design. These are legitimate terms where they have specific meanings, but do not repeat them mechanically in adjacent sentences. When repetition is unnecessary, rewrite the sentence to name the actual actor or action: for example, university, museum, council, agency, client, maker, teacher, curator, contract, curriculum, supplier, or policy. Choose based on what the evidence actually says. Do not substitute fancy synonyms just to vary vocabulary.
