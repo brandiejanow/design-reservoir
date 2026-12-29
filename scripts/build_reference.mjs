@@ -34,7 +34,7 @@ function generate(data,today){
  files["events/calendar.ics"]=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Design Reservoir//Events//EN","CALSCALE:GREGORIAN","X-WR-CALNAME:Design Reservoir",...active.flatMap(r=>["BEGIN:VEVENT","UID:"+hash(r.name+"|"+r.url+"|"+r.start_date)+"@design-reservoir","DTSTAMP:"+date(today)+"T000000Z","DTSTART;VALUE=DATE:"+date(r.start_date),"DTEND;VALUE=DATE:"+end(r.end_date),"SUMMARY:"+ical(r.name),"LOCATION:"+ical([r.city,r.country].filter(Boolean).join(", ")),"DESCRIPTION:"+ical("Announced dates; confirm with organizer. "+r.description),"URL:"+safe(r.url),"END:VEVENT"]),"END:VCALENDAR"].map(fold).join("\r\n")+"\r\n";
  const eventFallback=active.slice().sort((a,b)=>a.start_date.localeCompare(b.start_date)||a.name.localeCompare(b.name)).slice(0,12).map(r=>`<article class="event-entry"><div class="event-day"><span>${esc(r.start_date)} to ${esc(r.end_date)}</span></div><div><h3 class="event-name">${link(eventPath(r),r.name)}</h3><p class="event-place">${esc([r.city,r.country].filter(Boolean).join(", "))}</p></div><div class="event-detail"><p class="event-type">${esc(r.category)}</p><p class="event-desc">${esc(r.description)}</p></div></article>`).join("\n");
  if(data["events/index.html"]){files["events/index.html"]=data["events/index.html"].replace(/<!-- event-fallback:start -->[\s\S]*?<!-- event-fallback:end -->/,"<!-- event-fallback:start -->\n"+eventFallback+"\n<!-- event-fallback:end -->");}
- const core=["","atlas/","design-weeks/","events/","events/archive.html","research-tools/","futures/","design-ecosystems/","suggest/"],urls=[...core,...Object.keys(files).filter(x=>x.endsWith("index.html")&&!x.startsWith("saved/")&&x!=="events/index.html").map(x=>x.slice(0,-10))];if(new Set(urls).size!==urls.length)throw Error("Duplicate sitemap URL");
+ const core=["","atlas/","design-weeks/","events/","events/archive.html","research-tools/","futures/","design-ecosystems/","suggest/","research-notes/",...JSON.parse(data["research-notes/issues.json"]||"[]").map(issue=>"research-notes/"+issue+"/")],urls=[...core,...Object.keys(files).filter(x=>x.endsWith("index.html")&&!x.startsWith("saved/")&&x!=="events/index.html").map(x=>x.slice(0,-10))];if(new Set(urls).size!==urls.length)throw Error("Duplicate sitemap URL");
  const dates=new Map();const validDate=d=>/^\d{4}-\d{2}-\d{2}$/.test(d||"")&&d<=today;for(const r of all)if(validDate(r.last_checked))dates.set(r.path,r.last_checked);
  const eventReviewDate=r=>{const m=String(r.source||"").match(/(?:verified|checked|reviewed)(?:\s+on)?\s+(\d{4}-\d{2}-\d{2})/i);return m&&validDate(m[1])?m[1]:""};
  for(const [p,r] of eventRecords){const d=eventReviewDate(r);if(d)dates.set(p,d);}
@@ -47,14 +47,14 @@ function generate(data,today){
  // Rebuild the first page from the current source records.
  const replaceBlock=(html,key,value)=>{const re=new RegExp("<!-- "+key+":start -->[\\s\\S]*?<!-- "+key+":end -->");if(!re.test(html))throw Error("Missing homepage "+key+" markers");return html.replace(re,()=>`<!-- ${key}:start -->\n${value}\n<!-- ${key}:end -->`)};
  let home=replaceBlock(data["index.html"],"static-fallback",fallback);
- const countText=`Showing ${all.length?"1–"+Math.min(12,all.length):"0"} of ${all.length} resources and design weeks.`;
+ const countText=`Showing ${all.length?"1–"+Math.min(12,all.length):"0"} of ${all.length} results`;
  files["index.html"]=home.replace(/(<p id="resultCount"[^>]*>)[^<]*(<\/p>)/,(_,a,b)=>a+countText+b);
 
  if(data["README.md"]){const line="<!-- counts:start -->\n**"+all.length+" searchable records**: "+rs.length+" resources and "+ws.length+" recurring design weeks. "+active.length+" current or forthcoming dated events.\n<!-- counts:end -->";files["README.md"]=data["README.md"].includes("<!-- counts:start -->")?data["README.md"].replace(/<!-- counts:start -->[\s\S]*?<!-- counts:end -->/,line):data["README.md"].replace("## Reading the resource counts","## Reading the resource counts\n\n"+line);}
  return files
 }
 /* GENERATOR_END */
-const inputs=Object.fromEntries(['data/resources.csv','data/design-weeks.csv','data/events.csv','data/events-archive.csv','index.html','README.md','events/index.html'].map(p=>[p,fs.readFileSync(p,'utf8')]));
+const inputs=Object.fromEntries(['data/resources.csv','data/design-weeks.csv','data/events.csv','data/events-archive.csv','index.html','README.md','events/index.html','research-notes/issues.json'].map(p=>[p,fs.readFileSync(p,'utf8')]));
 const outputs=generate(inputs,new Date().toISOString().slice(0,10));
 fs.rmSync('browse',{recursive:true,force:true});
 for(const [p,content] of Object.entries(outputs)){fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,content);}

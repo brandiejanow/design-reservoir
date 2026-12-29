@@ -14,6 +14,14 @@ The repository is the source of truth. The human-readable master table lives in 
 
 The homepage combines the master resource and recurring design-week datasets. Counts are calculated from the current CSV files; the generated browse manifest records the totals for the static reference pages. Counts refer to separate collections and are not evidence of readership or institutional use.
 
+## Calendar, festival comparison and monthly research notes
+
+The calendar has separate views for upcoming events, active exhibitions, and application deadlines. The active-exhibition view uses announced date ranges and program descriptions; venue hours and access are not inferred. Deadlines are identified from explicit call or deadline titles. Search accepts separate city, subject, month, and year terms; year filtering includes date ranges that cross January 1. Some recurring festival listings also have a separately dated calendar record. Counts refer to records rather than unique programs.
+
+The Design Weeks comparison uses existing source records rather than a second dataset. Program focus and descriptions are the evidence; participation cues describe the program, not observed demographics or attendance.
+
+The [monthly research notes](https://designreservoir.design/research-notes/) cover the collection itself, not individually authored work from other projects. Each dated edition fixes its source snapshot and denominator, links original examples, distinguishes observations from interpretation, and identifies gaps in coverage. Add each new edition to `research-notes/index.html` and `research-notes/issues.json`; rebuild the reference pages so the sitemap includes it. Keep past editions fixed. The directory remains free; any future commissioned work is disclosed separately and must not influence listings.
+
 ## Suggest a research resource
 
 Use the [Resource suggestion form](https://github.com/brandiejanow/design-reservoir/issues/new?template=suggest-resource.yml) to recommend an official scholarly source, institution, archive, educational resource, research tool, or relevant design platform. Submissions enter an editorial review process for relevance, provenance, currency and duplication. The Academic Research filter includes scholarly journals, universities, teaching collections and academic-facing research initiatives.

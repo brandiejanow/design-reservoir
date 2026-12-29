@@ -51,7 +51,7 @@ function render(){
   const first=(currentPage-1)*pageSize,visible=filtered.slice(first,first+pageSize);
   els.list.innerHTML=visible.map(r=>`<article class="resource"><h2${r.name==="Knowledge of Design"?' class="kod-title"':""}><a class="reference-title" href="${esc(resourcePath(r))}">${esc(r.name)}</a></h2><p class="description">${esc(r.description||"")}</p><div class="taxonomy"><span><strong>${esc(split(r.resource_type).join(" · "))}</strong></span><span>${esc(r.industries)}</span><span>Last recorded source check: ${esc(r.last_checked||"Not recorded")}</span></div></article>`).join("");
   const isFiltered=Boolean(s.q||s.industry||s.type||s.keyword);
-  els.count.textContent=filtered.length?`Showing ${first+1}–${Math.min(first+pageSize,filtered.length)} of ${filtered.length}${isFiltered?" matching":""} resources and design weeks`:"0 matching resources";
+  els.count.textContent=filtered.length?`Showing ${first+1}–${Math.min(first+pageSize,filtered.length)} of ${filtered.length} results`:"0 matching results";
   if(isFiltered)els.count.textContent+=` · ${rows.length} available in total`;
   if(loadWarning)els.count.textContent+=" · "+loadWarning;
   els.pageInfo.textContent=`Page ${currentPage} of ${totalPages}`;els.prev.disabled=currentPage<=1;els.next.disabled=currentPage>=totalPages;
