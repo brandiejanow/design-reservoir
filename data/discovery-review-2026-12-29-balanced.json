@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-29",
+  "starting": {
+    "events": 508,
+    "events-archive": 318,
+    "design-weeks": 83,
+    "resources": 625
+  },
+  "ending": {
+    "events": 517,
+    "events-archive": 319,
+    "design-weeks": 83,
+    "resources": 629,
+    "combined_country_labels": 150
+  },
+  "added": [
+    {
+      "name": "Sangmi Yoo: Tantalizing, Fleeting, Lingering",
+      "start": "2027-04-10",
+      "end": "2028-02-20",
+      "source": "https://crowmuseum.org/exhibition/sangmi-yoo-tantalizing-fleeting-lingering/"
+    },
+    {
+      "name": "Twisted, Plaited, Sculpted: Collection of the Carl & Marilynn Thoma Foundation",
+      "start": "2026-11-07",
+      "end": "2027-10-17",
+      "source": "https://crowmuseum.org/exhibition/twisted-plaited-sculpted-collection-of-the-carl-marilynn-thoma-foundation/"
+    },
+    {
+      "name": "Radical Clay: Contemporary Women Artists from Japan",
+      "start": "2026-11-15",
+      "end": "2027-10-31",
+      "source": "https://dma.org/art/exhibitions/radical-clay-contemporary-women-artists-japan"
+    },
+    {
+      "name": "Identita: The Story of Czech Graphic Design",
+      "start": "2026-10-16",
+      "end": "2027-03-07",
+      "source": "https://designmuseum.brussels/en/identita-the-story-of-czech-graphic-design/"
+    },
+    {
+      "name": "80s & 90s. Design, Graphics and Fashion in Belgium",
+      "start": "2027-04-07",
+      "end": "2027-09-12",
+      "source": "https://designmuseum.brussels/80s-90s-design-graphics-and-fashion-in-belgium/"
+    },
+    {
+      "name": "Designing Connections: Form, Material, Memory: 15 Acts of Making That Carry Their Essence into the Future",
+      "start": "2026-12-01",
+      "end": "2027-01-17",
+      "source": "https://www.designhub.jp/en/exhibitions/designingconnections"
+    },
+    {
+      "name": "Vacancy In Situ",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "source": "https://www.cca.qc.ca/en/events/106767/vacancy-in-situ"
+    },
+    {
+      "name": "ENSUS 2027: Research Submission Deadline",
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "source": "https://ensus2027.paginas.ufsc.br/cronograma/"
+    },
+    {
+      "name": "XV Encontro de Sustentabilidade em Projeto (ENSUS 2027)",
+      "start": "2027-05-24",
+      "end": "2027-05-26",
+      "source": "https://ensus2027.paginas.ufsc.br/"
+    }
+  ],
+  "historical": [
+    {
+      "name": "AI, Digital Systems, and Infrastructure",
+      "source": "https://epp.engineering.cmu.edu/news/2026/12/8-workshop.html",
+      "evidence": "University post-event account confirms workshop took place October 12–16, 2026. Added December 29 as historical research documentation; attendance fees and public access not established."
+    }
+  ],
+  "resources": [
+    {
+      "name": "Design Academy Eindhoven: Research & Debate",
+      "source": "https://www.designacademy.nl/page/5390/research-debate"
+    },
+    {
+      "name": "Carnegie Mellon University Africa: Research",
+      "source": "https://africa.engineering.cmu.edu/research/index.html"
+    },
+    {
+      "name": "University of the South Pacific: Oceania Centre for Arts, Culture and Pacific Studies",
+      "source": "https://www.usp.ac.fj/oceania-centre-for-arts-culture-and-pacific-studies/"
+    },
+    {
+      "name": "NCAD Strategic Plan 2026–2031",
+      "source": "https://strategy.ncad.ie/en"
+    }
+  ],
+  "expired": [],
+  "coverage": "US: Texas, Wisconsin, California, Michigan, New York, Massachusetts, Louisiana university and museum sources; Canada CCA and DesignTO; Europe Belgian, British, Dutch, Irish, German, Portuguese and Norwegian sources; Japan Tokyo Midtown and CCA; Australia NGV and Melbourne program; Brazil and Spanish-language Latin American calls; Ghana, Senegal, Tanzania and Rwanda; Qatar, Oman, Fiji and Jamaica. Rotating scan, not exhaustive. No new country labels.",
+  "held": [
+    "Jamaica Global Reggae conflicting dates",
+    "Fiji Tali Magimagi no organizer exact dates",
+    "Mathaf youth pottery workshop special Monday access unclear",
+    "CEPAL publication direct retrieval unavailable",
+    "Gee issues 5 and 6 functionality and data handling untested",
+    "Future Observatory exact closing day unconfirmed",
+    "UWM Curious Methods already recorded; conflicting time not changed",
+    "PIURN conference theme and design relevance pending"
+  ],
+  "rights": "Original descriptions and links only; no artwork reused.",
+  "publication": "Verify build and live deployment separately."
+}
