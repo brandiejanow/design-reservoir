@@ -1,10 +1,10 @@
 {
-  "records": 708,
-  "resources": 625,
+  "records": 712,
+  "resources": 629,
   "weeks": 83,
-  "groups": 274,
-  "events": 508,
-  "sitemapUrls": 1830,
+  "groups": 275,
+  "events": 517,
+  "sitemapUrls": 1845,
   "paths": [
     {
       "name": "21_21 DESIGN SIGHT",
@@ -557,6 +557,11 @@
       "path": "browse/weeks/caracas-design-week-a53b4b/"
     },
     {
+      "name": "Carnegie Mellon University Africa: Research",
+      "url": "https://africa.engineering.cmu.edu/research/index.html",
+      "path": "browse/resources/carnegie-mellon-university-africa-research-vvhvvk/"
+    },
+    {
       "name": "CASCA Archive",
       "url": "https://casca-archive.org/",
       "path": "browse/resources/casca-archive-1jlqge5/"
@@ -910,6 +915,11 @@
       "name": "Design & Technology Association",
       "url": "https://www.designtechnology.org.uk/",
       "path": "browse/resources/design-technology-association-1x650am/"
+    },
+    {
+      "name": "Design Academy Eindhoven: Research & Debate",
+      "url": "https://www.designacademy.nl/page/5390/research-debate",
+      "path": "browse/resources/design-academy-eindhoven-research-debate-9mckt/"
     },
     {
       "name": "Design Better",
@@ -2317,6 +2327,11 @@
       "path": "browse/resources/national-society-of-professional-engineers-nspe-mv2dti/"
     },
     {
+      "name": "NCAD Strategic Plan 2026–2031",
+      "url": "https://strategy.ncad.ie/en",
+      "path": "browse/resources/ncad-strategic-plan-2026-2031-ii1xvj/"
+    },
+    {
       "name": "NCARB Architectural Experience Program (AXP)",
       "url": "https://www.ncarb.org/gain-axp-experience",
       "path": "browse/resources/ncarb-architectural-experience-program-axp-10hvpty/"
@@ -3305,6 +3320,11 @@
       "name": "University of Brighton Design Archives",
       "url": "https://designarchives.brighton.ac.uk/",
       "path": "browse/resources/university-of-brighton-design-archives-1qvqzvv/"
+    },
+    {
+      "name": "University of the South Pacific: Oceania Centre for Arts, Culture and Pacific Studies",
+      "url": "https://www.usp.ac.fj/oceania-centre-for-arts-culture-and-pacific-studies/",
+      "path": "browse/resources/university-of-the-south-pacific-oceania-centre-for-arts-culture-and-pacific-studies-vgtow7/"
     },
     {
       "name": "University of Wyoming Ann Simpson Artmobile",
