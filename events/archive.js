@@ -44,7 +44,15 @@ import { isCall } from './listings.mjs';
       a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';
       title.append(a);
     }else title.textContent=r.name;
-    item.append(when,title,el('p',r.description));
+    item.append(when,title);
+    if(calls && r.focus && r.outcome){
+      const detail=el('div',null,'call-summary');
+      detail.append(el('strong',r.focus),el('p',r.outcome));
+      const info=el('details');
+      info.append(el('summary','Original submission details'),el('p',r.description));
+      detail.append(info);
+      item.append(detail);
+    }else item.append(el('p',r.description));
     return item;
   }
   function section(place,matches){
@@ -156,13 +164,30 @@ import { isCall } from './listings.mjs';
   }
   async function load(){
     if(calls){
-      $('intro').textContent='Past calls for papers, proposals and applications.';
+      $('intro').textContent='See what organizers asked for and where they planned to present or publish the work.';
       $('switchKind').href='archive.html';
       $('switchKind').textContent='Past events';
     }
     const response=await fetch('../data/events-archive.csv',{cache:'no-cache'});
     if(!response.ok)throw Error();
     rows=parseCSV(await response.text()).filter(r=>isCall(r)===calls).sort((a,b)=>b.end_date.localeCompare(a.end_date)||a.name.localeCompare(b.name));
+    if(calls){
+      // Keep the stated purpose when a call closes. A call alone does not confirm publication.
+      const readNotes=async file=>{
+        try{
+          const result=await fetch('../data/'+file+'.json',{cache:'no-cache'});
+          const values=result.ok?await result.json():[];
+          return Array.isArray(values)?values:[];
+        }catch{return []}
+      };
+      const [recent,archive]=await Promise.all([readNotes('call-details'),readNotes('past-call-details')]);
+      const details=new Map(recent.map(n=>[n.name,n]));
+      const dated=new Map(archive.map(n=>[n.name+'|'+n.end_date,n]));
+      for(const r of rows){
+        const note=dated.get(r.name+'|'+r.end_date)||details.get(r.name);
+        if(note){r.focus=note.focus;r.outcome=note.outcome}
+      }
+    }
     for(const r of rows){
       r.places=[country(r),...cities(r).map(c=>city(c,r))];
       r.months=[];
@@ -173,7 +198,7 @@ import { isCall } from './listings.mjs';
         d.setUTCMonth(d.getUTCMonth()+1);
       }
       const state=r.country==='United States'&&cities(r).some(c=>['Dallas','Fort Worth','Austin','Houston'].includes(c))?'Texas':'';
-      r.text=norm([r.name,r.city,r.country,state,r.region,r.category,r.description,r.keywords,...r.months,...months].join(' '));
+      r.text=norm([r.name,r.city,r.country,state,r.region,r.category,r.description,r.keywords,r.focus,r.outcome,...r.months,...months].join(' '));
     }
     // Preserve earlier links to cities, subjects, months and side-by-side comparisons.
     const place=id=>rows.some(r=>r.places.includes(params.get(id)))?params.get(id):'';

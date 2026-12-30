@@ -47,3 +47,8 @@
   #archiveList h3{margin-bottom:10px}
   #archiveList h2{padding-top:14px;border-top:1px solid}
 }
+
+#archiveList .call-summary strong{display:block;font-size:16px;color:#204ccf;font-weight:500;line-height:1.4;margin-bottom:7px}
+#archiveList .call-summary summary{cursor:pointer;font-size:13px;text-decoration:underline;text-underline-offset:3px;margin:12px 0}
+#archiveList .call-summary details p{font-size:14px}
+@media(min-width:801px){.archive-hero:has(#mapPanel[hidden]){grid-template-columns:minmax(240px,1fr) minmax(0,1fr)}.archive-hero:has(#mapPanel[hidden]) .intro{max-width:42ch}}
