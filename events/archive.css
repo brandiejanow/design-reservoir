@@ -1,16 +1,49 @@
-.archive-tools{grid-template-columns:1.4fr 1fr 1fr 1fr .55fr .7fr;gap:20px}
-.archive-tools label{min-width:0}
-#archiveList{border-top:1px solid;overflow-wrap:anywhere}
+.archive-hero{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,2fr);column-gap:6vw;row-gap:22px;align-content:center;padding:clamp(24px,3vw,46px) clamp(22px,5vw,74px)}
+.archive-intro{align-self:end}
+.archive-hero .archive-intro .intro{margin:8px 0 0;max-width:26ch}
+.archive-search{align-self:start}
+#mapPanel[hidden]+.archive-search{align-self:center}
+.archive-search label{display:block;font-size:13px}
+.archive-search input{padding:8px 0;font-size:16px;max-width:420px;display:block}
+.archive-search a,.archive-summary button,.show-more{display:inline-block;text-underline-offset:4px;text-decoration:underline;border:0;background:none;color:inherit;padding:10px 0;cursor:pointer;font:inherit;font-size:14px}
+.archive-search a{color:#555;margin-top:7px}
+.page-archive [hidden]{display:none}
+.page-archive :is(input,button,a):focus-visible{outline:2px solid #234ccc;outline-offset:4px}
+#mapPanel{grid-area:1/2/3/3;margin:0;align-self:center}
+#world{width:100%;height:auto;display:block;fill:#e3e4e8;stroke:var(--paper);stroke-width:1.9;stroke-linejoin:round}
+#world [role="presentation"]{pointer-events:none}
+#world [role="button"]{fill:#aabff7;cursor:pointer}
+#world [role="button"]:is(:hover,:focus-visible,[aria-pressed=true]){fill:#244fea}
+#world [role="button"]:focus-visible{stroke:#111;stroke-width:4;outline:none}
+#mapCaption{font-size:13px;line-height:1.4;color:#474747;text-align:center;margin-top:8px}
+.page-archive .directory{padding-top:10px}
+.archive-summary{display:flex;align-items:center;gap:2px 18px;flex-wrap:wrap;padding:5px 0}
+.archive-summary p{margin:0 auto 0 0;padding:10px 0;font-size:15px}
+#archiveList{border-top:1px solid var(--ink);overflow-wrap:anywhere}
 #archiveList section{min-width:0}
-#archiveList article{display:grid;grid-template-columns:minmax(180px,1fr) 3fr;gap:30px;padding:26px 0;border-bottom:1px solid var(--line)}
+#archiveList article{display:grid;grid-template-columns:minmax(165px,1fr) minmax(0,1.55fr) minmax(0,2.5fr);gap:clamp(18px,3vw,42px);padding:24px 0;border-bottom:1px solid var(--line)}
 #archiveList h2{font-size:clamp(19px,2vw,26px);font-weight:500;margin:24px 0 0;color:#234ccc}
-#archiveList h3{font-size:clamp(19px,1.7vw,24px);line-height:1.22;font-weight:500;margin:0}
+#archiveList h3{font-size:clamp(18px,1.5vw,23px);line-height:1.25;font-weight:500;margin:0}
 #archiveList a{text-underline-offset:4px;text-decoration-thickness:1px}
-#archiveList p{max-width:76ch;margin:10px 0 12px;font-size:15px;line-height:1.55;color:#333}
-#archiveList small,#archiveList details{font-size:13px;color:#555}
-#archiveList details{margin-top:10px}#archiveList summary{cursor:pointer}
-.when{font-size:14px;line-height:1.5;display:flex;flex-direction:column;gap:4px}.when strong{font-weight:500;color:#234ccc}
+#archiveList a:hover,.archive-search a:hover,.archive-summary button:hover,.show-more:hover{color:#234ccc}
+#archiveList p{max-width:75ch;margin:0;font-size:15px;line-height:1.54;color:#333}
+#archiveList .no-results{padding:28px 0}
+.show-more{margin:14px auto 0;display:block;font-size:16px}
+.when{font-size:14px;line-height:1.5;display:flex;flex-direction:column;gap:4px}
+.when strong{font-weight:500;color:#234ccc}
 #archiveList.pair{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
-#archiveList.pair article{display:block}.pair .when{margin-bottom:12px}
-@media(max-width:1050px){.archive-tools{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:720px){.archive-tools{grid-template-columns:1fr 1fr;gap:18px 12px}#archiveList article,#archiveList.pair{display:block}.when{margin-bottom:10px}#archiveList h2{padding-top:14px;border-top:1px solid}.archive-tools label:first-child,.archive-tools label:nth-child(4){grid-column:1/-1}}
+#archiveList.pair article{display:block}
+.pair .when{margin-bottom:10px}
+#archiveList.pair h3{margin-bottom:10px}
+@media(max-width:800px){
+  .archive-hero{display:flex;flex-direction:column;gap:18px}
+  .archive-intro,.archive-search{align-self:stretch}
+  .archive-hero .archive-intro .intro,.archive-search input{max-width:none}
+  #mapPanel{width:100%}
+  #mapPanel[hidden]+.archive-search{align-self:stretch}
+  #world{stroke-width:3.5}
+  #archiveList article,#archiveList.pair{display:block}
+  .when{margin-bottom:10px}
+  #archiveList h3{margin-bottom:10px}
+  #archiveList h2{padding-top:14px;border-top:1px solid}
+}

@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Design Events Archive | Past Programs | Design Reservoir</title><meta name="description" content="Explore past design events by city, country, subject, and date. Compare two places side by side.">
-<link rel="canonical" href="https://designreservoir.design/events/archive.html"><link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../styles.css?v=20261128titles"><link rel="stylesheet" href="./archive.css?v=20261230places">  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Design Events Archive","url":"https://designreservoir.design/events/archive.html","description":"Explore past design events by city, country, subject, and date. Compare two places side by side.","isPartOf":{"@type":"WebSite","name":"Design Reservoir","url":"https://designreservoir.design/"},"inLanguage":"en"}</script>
-<meta property="og:type" content="website"><meta property="og:title" content="Design Events Archive | Past Programs | Design Reservoir"><meta property="og:description" content="Explore past design events by city, country, subject, and date. Compare two places side by side."><meta property="og:url" content="https://designreservoir.design/events/archive.html"><meta property="og:image" content="https://designreservoir.design/assets/social-preview.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Design Events Archive | Past Programs | Design Reservoir"><meta name="twitter:description" content="Explore past design events by city, country, subject, and date. Compare two places side by side."><meta name="twitter:image" content="https://designreservoir.design/assets/social-preview.png"></head><body class="page-archive">  <header id="top" class="site-nav">
+<title>Design Events Archive | Past Programs | Design Reservoir</title><meta name="description" content="Find past design events on the map or search by place, topic or date.">
+<link rel="canonical" href="https://designreservoir.design/events/archive.html"><link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../styles.css?v=20261128titles"><link rel="stylesheet" href="./archive.css?v=20261230map">  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Design Events Archive","url":"https://designreservoir.design/events/archive.html","description":"Find past design events on the map or search by place, topic or date.","isPartOf":{"@type":"WebSite","name":"Design Reservoir","url":"https://designreservoir.design/"},"inLanguage":"en"}</script>
+<meta property="og:type" content="website"><meta property="og:title" content="Design Events Archive | Past Programs | Design Reservoir"><meta property="og:description" content="Find past design events on the map or search by place, topic or date."><meta property="og:url" content="https://designreservoir.design/events/archive.html"><meta property="og:image" content="https://designreservoir.design/assets/social-preview.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Design Events Archive | Past Programs | Design Reservoir"><meta name="twitter:description" content="Find past design events on the map or search by place, topic or date."><meta name="twitter:image" content="https://designreservoir.design/assets/social-preview.png"></head><body class="page-archive">  <header id="top" class="site-nav">
     <a class="site-home" href="../">Design Reservoir</a>
     <nav class="desktop-nav" aria-label="Sections">
 
       <a href="../atlas/">Design Atlas</a>
       <a href="../design-weeks/">Design Weeks</a>
       <a href="../events/">Events Calendar</a>
+      <a href="../calls/">Calls &amp; Deadlines</a>
       <a href="../events/archive.html" class="active" aria-current="page">Archive</a>
     </nav>
     <details class="mobile-nav">
@@ -19,6 +20,7 @@
         <a href="../atlas/">Design Atlas</a>
         <a href="../design-weeks/">Design Weeks</a>
         <a href="../events/">Events Calendar</a>
+        <a href="../calls/">Calls &amp; Deadlines</a>
         <a href="../events/archive.html" class="active" aria-current="page">Archive</a>
       </nav>
     </details>
@@ -26,19 +28,28 @@
   </header>
 
 <main>
-<section class="hero compact-hero"><h1>Archive</h1>
-<p class="intro">Explore past design events by place and date. Choose two cities or countries to compare their programs.</p></section>
-<section class="directory" aria-label="Past events">
-<div class="toolbar archive-tools">
-<label><span>Search</span><input type="search" id="search" placeholder="Event, city, or subject"></label>
-<label><span>City or country</span><select id="place"><option value="">All places</option></select></label>
-<label><span>Compare with</span><select id="other" disabled><option value="">Choose a second place</option></select></label>
-<label><span>Subject</span><select id="discipline"><option value="">All subjects</option></select></label>
-<label><span>Year</span><select id="year"><option value="">All years</option></select></label>
-<label><span>Month</span><select id="month"><option value="">All months</option></select></label>
-</div>
-<div class="directory-head"><p id="count" role="status">Loading past events…</p><button id="clear" type="button">Clear filters</button></div>
-<div id="archiveList"></div>
-</section>
+  <section class="hero compact-hero archive-hero">
+    <div class="archive-intro">
+      <h1>Archive</h1>
+      <p class="intro" id="intro">Explore past events around the world.</p>
+    </div>
+    <figure id="mapPanel" hidden>
+      <svg id="world" role="group" aria-label="Places with listings. Use arrow keys to move between countries, then press Enter."></svg>
+      <figcaption id="mapCaption"></figcaption>
+    </figure>
+    <div class="archive-search">
+      <label for="search">Search the archive</label>
+      <input type="search" id="search" placeholder="Place, topic or date" autocomplete="off" disabled>
+      <a id="switchKind" href="?kind=calls">Past calls &amp; deadlines</a>
+    </div>
+  </section>
+  <section class="directory" aria-label="Archive results">
+    <div class="archive-summary">
+      <p id="count" role="status">Loading the archive…</p>
+      <button type="button" id="compare" hidden>Compare places</button>
+      <button type="button" id="clear" hidden>Clear</button>
+    </div>
+    <div id="archiveList"></div>
+  </section>
 </main><footer class="reservoir-footer"><p>Curated by Brandie Janow</p><nav aria-label="Footer navigation"><a href="https://www.brandiejanow.com/" target="_top">BrandieJanow.com</a><a href="#top" class="back-to-top">Back to top</a></nav></footer>
-<script src="./archive.js?v=20261230places"></script></body></html>
+<script type="module" src="./archive.js?v=20261230map"></script></body></html>

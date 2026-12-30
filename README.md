@@ -9,14 +9,14 @@ The repository is the source of truth. The human-readable master table lives in 
 ## Reading the resource counts
 
 <!-- counts:start -->
-**712 searchable records**: 629 resources and 83 recurring design weeks. 531 current or forthcoming dated events.
+**712 searchable records**: 629 resources and 83 recurring design weeks. 437 current or forthcoming events and 97 calls for submissions.
 <!-- counts:end -->
 
 The homepage combines the master resource and recurring design-week datasets. Counts are calculated from the current CSV files; the generated browse manifest records the totals for the static reference pages. Counts refer to separate collections and are not evidence of readership or institutional use.
 
 ## Calendar, design weeks, and monthly research notes
 
-The calendar separates upcoming events, current exhibitions, and application deadlines. Dates come from organizers. Check the venue for opening hours and admission. You can search by city, subject, month, or year. Events that span two years appear in searches for either year.
+The [calendar](events/) shows programs people can attend, including exhibitions. [Calls & Deadlines](calls/) lists papers, proposals and applications in order of their due dates. Each title opens the source directly. Old bookmarks automatically forward to the source. Dates come from organizers. Check the venue for opening hours and admission. You can search by city, subject, month, or year. Events that span two years appear in searches for either year.
 
 The Design Weeks index compares programs using the organizers’ own descriptions. A recurring program can also have a calendar listing for a specific year.
 
@@ -106,7 +106,8 @@ Design Reservoir is an academic-facing knowledge resource spanning **futures / f
 - [`research-tools/index.html`](research-tools/index.html): dedicated research-tool directory filtered by scholarly workflow
 - [`data/design-atlas.csv`](data/design-atlas.csv): the design-discipline Design Atlas
 - [`data/design-weeks.csv`](data/design-weeks.csv): separate Design Weeks dataset
-- [`data/events.csv`](data/events.csv): dated global events for the calendar
+- [`data/events.csv`](data/events.csv): dated listings. Give standalone calls a clear deadline or application title. Keep conference dates separate.
+- [`data/call-details.json`](data/call-details.json): the subject of each call and what selection means, matched by exact listing name. Check the organizer’s terms before describing a publication or payment.
 - [`data/editorial-review.csv`](data/editorial-review.csv): excluded or retired entries and explicit reasons
 - [`data/link-audit-latest.json`](data/link-audit-latest.json): last committed URL audit snapshot; current reports are in the GitHub Actions artifacts
 - [`data/almanac-import-manifest.csv`](data/almanac-import-manifest.csv): what from the Almanac went where

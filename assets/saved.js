@@ -1,1 +1,172 @@
-(()=>{const BASE="/",KEY="design-reservoir-saved-v1",valid=p=>typeof p==="string"&&/^browse\/(resources|weeks)\/[a-z0-9-]+\/$/.test(p);let storageOK=true;function read(){try{return JSON.parse(localStorage.getItem(KEY)||"[]").filter(valid)}catch(e){storageOK=false;return []}}function write(a){try{localStorage.setItem(KEY,JSON.stringify([...new Set(a.filter(valid))]));return true}catch(e){return false}}const status=(id,msg)=>{const e=document.getElementById(id);if(e)e.textContent=msg};const button=document.querySelector("[data-record-path]");if(button){const p=button.dataset.recordPath;button.hidden=false;function update(){button.textContent=read().includes(p)?"Remove saved resource":"Save resource"}update();button.addEventListener("click",()=>{const old=read(),next=old.includes(p)?old.filter(x=>x!==p):[...old,p];if(!write(next)){status("saveStatus","This browser does not allow saving.");return}update();status("saveStatus",next.includes(p)?"Resource saved on this browser.":"Resource removed.")})}const controls=document.getElementById("savedControls");if(!controls)return;controls.hidden=false;const params=new URLSearchParams(location.search),shared=params.has("list"),incoming=(params.get("list")||"").split(",").filter(valid);let current=shared?[...new Set(incoming)]:read();const list=document.getElementById("savedList"),share=document.getElementById("shareSaved"),clear=document.getElementById("clearSaved");clear.textContent=shared?"Save shared list to my browser":"Clear my list";async function render(){list.replaceChildren();if(!current.length){status("savedStatus",storageOK?"No saved resources yet.":"Local storage is unavailable.");return}let names=new Map();try{const r=await fetch(BASE+"data/browse-manifest.json");if(r.ok){const j=await r.json();names=new Map(j.paths.map(x=>[x.path,x.name]))}}catch(e){}for(const p of current){const li=document.createElement("li"),a=document.createElement("a");a.href=BASE+p;a.textContent=names.get(p)||p.split("/")[2];li.append(a);if(!shared){const b=document.createElement("button");b.type="button";b.textContent="Remove";b.addEventListener("click",()=>{const n=current.filter(x=>x!==p);if(write(n)){current=n;render()}else status("savedStatus","Could not update saved list.")});li.append(" ",b)}list.append(li)}status("savedStatus",current.length+" "+(shared?"shared":"saved")+" resources.")}share.addEventListener("click",async()=>{const u=new URL(location.origin+BASE+"saved/");u.searchParams.set("list",current.join(","));if(u.href.length>7000){status("savedStatus","This selection is too large for one share link. Share a smaller list.");return}try{await navigator.clipboard.writeText(u.href);status("savedStatus","Share link copied.")}catch(e){document.getElementById("shareFallback").hidden=false;const input=document.getElementById("shareUrl");input.value=u.href;input.select();status("savedStatus","Copy the share link below.")}});clear.addEventListener("click",()=>{if(shared){if(write([...read(),...current]))status("savedStatus","Shared resources saved to your browser.");else status("savedStatus","Could not save this list.")}else if(confirm("Clear the saved list on this browser?")){if(write([])){current=[];render()}}});render()})();
+(() => {
+  const key = "design-reservoir-saved-v1";
+  // Old bookmarks and shared lists use these paths as IDs. Only the directory
+  // manifest can supply a destination, never a URL from a shared list.
+  const valid = path => typeof path === "string" && /^browse\/(resources|weeks)\/[a-z0-9-]+\/$/.test(path);
+  const unique = ids => [...new Set(ids.filter(valid))];
+  const byId = id => document.getElementById(id);
+  const status = (id, message) => {
+    const node = byId(id);
+    if (node) node.textContent = message;
+  };
+  const storageError = "This browser could not save your changes.";
+
+  function read() {
+    try {
+      return unique(JSON.parse(localStorage.getItem(key) || "[]"));
+    } catch {
+      return null;
+    }
+  }
+
+  function write(ids) {
+    try {
+      localStorage.setItem(key, JSON.stringify(unique(ids)));
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  function updateButtons() {
+    const saved = new Set(read() || []);
+    for (const link of document.querySelectorAll("[data-saved-link]")) link.hidden = !saved.size;
+    for (const button of document.querySelectorAll("button[data-record-path]")) {
+      const {recordPath, recordName} = button.dataset;
+      if (!valid(recordPath)) continue;
+      const active = saved.has(recordPath);
+      button.setAttribute("aria-pressed", String(active));
+      button.setAttribute("aria-label", "Save " + (recordName || "resource"));
+      button.textContent = active ? "Saved" : "Save";
+      button.hidden = false;
+    }
+  }
+
+  const controls = byId("savedControls");
+  if (!controls) {
+    document.addEventListener("click", event => {
+      const button = event.target.closest("button[data-record-path]");
+      if (!button) return;
+      const {recordPath, recordName} = button.dataset;
+      if (!valid(recordPath)) return;
+      const ids = read();
+      if (!ids) return status("saveStatus", storageError);
+      const remove = ids.includes(recordPath);
+      if (!write(remove ? ids.filter(id => id !== recordPath) : [...ids, recordPath])) {
+        return status("saveStatus", storageError);
+      }
+      updateButtons();
+      status("saveStatus", (recordName || "Resource") + (remove ? " removed from your list." : " saved on this browser."));
+    });
+
+    // The homepage replaces the first static cards on load and after each
+    // search, filter or page change. Observe just the cards, not their labels.
+    const directory = byId("list");
+    if (directory) new MutationObserver(updateButtons).observe(directory, {childList: true});
+    window.addEventListener("storage", updateButtons);
+    window.addEventListener("pageshow", updateButtons);
+    updateButtons();
+    return;
+  }
+
+  const params = new URLSearchParams(location.search);
+  const shared = params.has("list");
+  const incoming = unique((params.get("list") || "").split(","));
+  const list = byId("savedList"), share = byId("shareSaved"), clear = byId("clearSaved");
+  const message = text => status("savedStatus", text);
+  const fallback = byId("shareFallback");
+  controls.hidden = false;
+  clear.textContent = shared ? "Save shared list to my browser" : "Clear my list";
+  let records;
+  let current = [];
+
+  function render() {
+    const ids = shared ? incoming : read();
+    current = ids || [];
+    list.replaceChildren();
+    fallback.hidden = true;
+    share.disabled = clear.disabled = !current.length;
+    if (!ids) return message("This browser could not open your saved list.");
+    if (!current.length) return message(shared ? "This shared list is empty." : "No saved resources yet.");
+    if (!records) return message("Loading resources…");
+
+    let unavailable = 0;
+    for (const id of current) {
+      const row = records.get(id);
+      const name = row?.name || id.split("/")[2].replace(/-[a-z0-9]+$/, "").replace(/-/g, " ");
+      const item = document.createElement("li");
+      if (/^https?:\/\//i.test(row?.url || "")) {
+        const a = document.createElement("a");
+        a.href = row.url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = name;
+        item.append(a);
+      } else {
+        item.append(name + " (link unavailable)");
+        unavailable++;
+      }
+      if (!shared) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = "Remove";
+        button.setAttribute("aria-label", "Remove " + name);
+        button.addEventListener("click", () => {
+          const latest = read();
+          if (!latest || !write(latest.filter(path => path !== id))) return message(storageError);
+          render();
+        });
+        item.append(" ", button);
+      }
+      if (row?.description) {
+        const p = document.createElement("p");
+        p.className = "description";
+        p.textContent = row.description;
+        item.append(p);
+      }
+      list.append(item);
+    }
+    const count = current.length;
+    message(count + (shared ? " shared" : " saved") + (count === 1 ? " resource." : " resources.") +
+      (unavailable ? " Some links are unavailable. Refresh to try again." : ""));
+  }
+
+  share.addEventListener("click", async () => {
+    const url = new URL("/saved/", location.origin);
+    url.searchParams.set("list", current.join(","));
+    if (url.href.length > 7000) return message("This list is too long to share in one link.");
+    try {
+      await navigator.clipboard.writeText(url.href);
+      message("Share link copied.");
+    } catch {
+      fallback.hidden = false;
+      const input = byId("shareUrl");
+      input.value = url.href;
+      input.select();
+      message("Copy the link below.");
+    }
+  });
+
+  clear.addEventListener("click", () => {
+    if (shared) {
+      const ids = read();
+      return message(ids && write([...ids, ...current]) ? "Shared resources saved to your browser." : storageError);
+    }
+    if (confirm("Clear the saved list on this browser?")) {
+      if (!write([])) return message(storageError);
+      render();
+    }
+  });
+
+  window.addEventListener("storage", render);
+  window.addEventListener("pageshow", render);
+  render();
+  fetch("/data/browse-manifest.json", {cache: "no-cache"})
+    .then(response => {
+      if (!response.ok) throw Error();
+      return response.json();
+    })
+    .then(data => { records = new Map(data.paths.map(row => [row.path, row])); })
+    .catch(() => { records = new Map(); })
+    .then(render);
+})();

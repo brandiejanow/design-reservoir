@@ -1,3 +1,4 @@
+import { isCall } from "../events/listings.mjs";
 const params=new URLSearchParams(location.search);if(params.get("embed")==="1")document.body.classList.add("embed");
 const els={search:document.querySelector("#search"),family:document.querySelector("#family"),groups:document.querySelector("#groups"),count:document.querySelector("#resultCount"),empty:document.querySelector("#empty"),clear:document.querySelector("#clear"),total:document.querySelector("#total"),familyCount:document.querySelector("#familyCount"),disciplineCount:document.querySelector("#disciplineCount")};let rows=[],resourceRows=[],eventRows=[];
 function parseCSV(text){const out=[];let row=[],cell="",q=false;for(let i=0;i<text.length;i++){const c=text[i],n=text[i+1];if(q){if(c==='"'&&n==='"'){cell+='"';i++}else if(c==='"'){q=false}else cell+=c}else{if(c==='"')q=true;else if(c===','){row.push(cell);cell=""}else if(c==='\n'){row.push(cell);out.push(row);row=[];cell=""}else if(c!=='\r')cell+=c}}if(cell.length||row.length){row.push(cell);out.push(row)}return out}
@@ -42,7 +43,7 @@ fetch("../data/design-atlas.csv",{cache:"no-store"}).then(r=>{if(!r.ok)throw Err
  if(files[0].status==="fulfilled")resourceRows=csvRecords(files[0].value).map(r=>({search:[r.name,r.description,r.keywords].join(" ").toLowerCase()}));
  if(files[1].status==="fulfilled"){
   const now=new Date(),today=[now.getFullYear(),String(now.getMonth()+1).padStart(2,"0"),String(now.getDate()).padStart(2,"0")].join("-");
-  eventRows=csvRecords(files[1].value).filter(r=>(r.end_date||r.start_date)>=today).map(r=>({search:[r.name,r.description,r.keywords].join(" ").toLowerCase(),category:r.category}));
+  eventRows=csvRecords(files[1].value).filter(r=>!isCall(r)&&(r.end_date||r.start_date)>=today).map(r=>({search:[r.name,r.description,r.keywords].join(" ").toLowerCase(),category:r.category}));
  }
  populate();
  render();

@@ -177,3 +177,13 @@ body.embed .site-nav,body.embed footer{display:none}body.embed .hero{padding-top
 #relatedTopics button{background:none;border:0;padding:4px 0;font:inherit;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .page-directory :is(button,a,select,input):focus-visible{outline:2px solid #2F5CFF;outline-offset:3px}
 @media(max-width:700px){.page-directory .name img{width:36px;height:36px}.page-directory .directory-head{align-items:flex-start}.result-options{width:100%;gap:12px}.result-options select{max-width:100%}}
+
+/* Keep bookmarking distinct from the title that opens the source. */
+button[data-record-path]{font:inherit;font-size:13px;background:transparent;color:var(--ink);border:0;text-decoration:underline;text-underline-offset:3px;padding:5px 0;align-self:flex-start;cursor:pointer}
+button[data-record-path][aria-pressed=true]{color:#204ccf}
+.saved-access{font-size:14px;text-underline-offset:3px}
+#saveStatus{font-size:13px;margin:8px 0}
+#saveStatus:empty{margin:0}
+.static-records .reference-title{font-size:19px;line-height:1.35}
+.static-records .program-focus{font-size:17px;font-weight:500;color:#204ccf}
+.saved-list p{line-height:1.55}

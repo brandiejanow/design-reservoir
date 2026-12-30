@@ -1,10 +1,10 @@
-/* Archive explorer: no external dependencies; all views derive from the same CSV. */
+import { isCall } from './listings.mjs';
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
   const el = (tag, text, cls) => { const n = document.createElement(tag); if (text != null) n.textContent = text; if (cls) n.className = cls; return n; };
   
-  const PAGE_SIZE = 15;
+  const PAGE_SIZE = 8;
   function parseCSV(text) {
     const rows = []; let row = [], cell = '', quote = false;
     for (let i=0;i<text.length;i++) {
@@ -20,95 +20,181 @@
     if(!headers.includes('name')||!headers.includes('end_date')) throw new Error('Missing archive columns');
     return rows.map(r=>Object.fromEntries(headers.map((h,i)=>[h,(r[i]||'').trim()]))).filter(r=>r.name);
   }
-  let rows=[], pages=[0,0];
-  const controls=['search','place','other','discipline','year','month'];
-  const val=id=>$(id).value;
+  const params=new URLSearchParams(location.search);
+  const calls=params.get('kind')==='calls';
+  const noun=calls?'call':'event';
+  let rows=[],first='',other='',extra={},comparing=false;
+  const panels=new Map();
+  let buttons=[];
+  const search=$('search');
+  const label=key=>key.replace(/^(Country|City): /,'');
+  const count=n=>n+' '+noun+(n===1?'':'s');
   const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const fmt=new Intl.DateTimeFormat('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
   const dates=r=>fmt.formatRange(new Date(r.start_date),new Date(r.end_date));
   const cities=r=>r.city.replace(/, Texas$/,'').replace('Lambaréné, Koula-Moutou, Mouila and Oyem','Lambaréné / Koula-Moutou / Mouila / Oyem').split(/\s+[&/]\s+/).filter(c=>c && !/^(online|nationwide|across .*|ukraine)$/i.test(c));
   const country=r=>'Country: '+r.country;
   const city=(c,r)=>'City: '+c+', '+r.country;
-  function options(id,arr,label){
-    const target=label?el('optgroup'):$(id);
-    if(label){target.label=label;$(id).append(target)}
-    for(const v of new Set(arr))target.append(new Option(v.replace(/^(Country|City): /,''),v));
-  }
   function entry(r){
-    const item=el('article'),meta=el('div',null,'when'),body=el('div'),title=el('h3');
-    meta.append(el('strong',dates(r)),el('span',[...new Set([r.city,r.country].filter(Boolean))].join(', ')));
+    const item=el('article'),when=el('div',null,'when'),title=el('h3');
+    const location=[...new Set([r.city,r.country].filter(Boolean))].join(', ');
+    when.append(el('strong',dates(r)),el('span',location));
     if(/^https?:\/\//i.test(r.url)){
-      const a=el('a',r.name);a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';title.append(a);
+      const a=el('a',r.name);
+      a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';
+      title.append(a);
     }else title.textContent=r.name;
-    body.append(title,el('p',r.description),el('small',r.category));
-    if(r.source||r.archive_url){
-      const details=el('details');details.append(el('summary','Source'));
-      if(r.source)details.append(el('p',r.source));
-      if(/^https?:\/\//i.test(r.archive_url)){const a=el('a','Listing history');a.href=r.archive_url;details.append(a)}
-      body.append(details);
-    }
-    item.append(meta,body);return item;
+    item.append(when,title,el('p',r.description));
+    return item;
   }
-  function render(){
-    const first=val('place');
-    if(!first||first===val('other'))$('other').value='';
-    $('other').disabled=!first;
-    for(const o of $('other').options)o.disabled=!!first&&first===o.value;
-    const places=val('other')?[first,val('other')]:[first];
-    const tokens=norm(val('search').trim()).split(/\s+/);
-    const filtered=rows.filter(r=>tokens.every(t=>r.text.includes(t))&&(!val('discipline')||r.category===val('discipline'))&&r.months.some(m=>(!val('year')||m.startsWith(val('year')))&&(!val('month')||m.endsWith(val('month')))));
-    const list=$('archiveList');list.replaceChildren();list.classList.toggle('pair',places.length===2);
-    const counts=[];
-    places.forEach((place,i)=>{
-      const matches=filtered.filter(r=>!place||r.places.includes(place));
-      const block=el('section'),name=place.replace(/^(Country|City): /,'');
-      const count=matches.length+' '+(matches.length===1?'listing':'listings');
-      counts.push((name?name+' · ':'')+count);
-      if(places.length===2)block.append(el('h2',name+' · '+count));
-      block.tabIndex=-1;
-      const start=pages[i]*PAGE_SIZE;
-      if(!matches.length)block.append(el('p','No listings match these filters.'));
-      matches.slice(start,start+PAGE_SIZE).forEach(r=>block.append(entry(r)));
-      if(matches.length>PAGE_SIZE){
-        const nav=el('nav',null,'pagination');nav.setAttribute('aria-label',name||'Archive pages');
-        const step=(text,delta,disabled)=>{const b=el('button',text);b.disabled=disabled;b.onclick=()=>{pages[i]+=delta;render();list.children[i].focus();list.children[i].scrollIntoView()};return b};
-        nav.append(step('Previous',-1,!start),el('span',(pages[i]+1)+' / '+Math.ceil(matches.length/PAGE_SIZE)),step('Next',1,start+PAGE_SIZE>=matches.length));block.append(nav);
-      }
-      list.append(block);
-    });
-    $('count').textContent=places.length===1?counts[0]:'Comparing two places';
+  function section(place,matches){
+    const block=el('section'),more=el('button','Show more','show-more');
+    if(other)block.append(el('h2',label(place)+' · '+count(matches.length)));
+    if(!matches.length)block.append(el('p','No matches. Try another place or a shorter search.','no-results'));
+    let shown=0;
+    function append(){
+      const next=matches.slice(shown,shown+PAGE_SIZE);
+      more.remove();
+      const start=shown;
+      for(const r of next)block.append(entry(r));
+      shown+=next.length;
+      if(shown<matches.length)block.append(more);
+      if(start)block.querySelectorAll('h3 a')[start]?.focus({preventScroll:true});
+    }
+    more.onclick=append;
+    append();
+    return block;
+  }
+  function updateURL(){
     const url=new URL(location.href);
-    for(const id of controls){const key=id==='search'?'q':id;if(val(id))url.searchParams.set(key,val(id));else url.searchParams.delete(key)}
+    for(const [key,val] of Object.entries({q:search.value.trim(),place:first,other,year:'',month:'',discipline:'',...extra})){
+      if(val)url.searchParams.set(key,val);else url.searchParams.delete(key);
+    }
     history.replaceState(null,'',url);
   }
-  function reset(){pages=[0,0];render()}
+  function caption(){
+    $('mapCaption').textContent=!buttons.length?'No places match this search.':comparing?'Select another country in blue.':'Select a country in blue to see its past events.';
+  }
+  function select(key){
+    if(comparing&&first!==key)other=key;
+    else if(first===key&&comparing)return;
+    else{first=first===key?'':key;other=''}
+    comparing=false;
+    render();
+  }
+  // One tab stop for the map, with alphabetical navigation for small countries.
+  function initMap(world){
+    const svg=$('world');
+    svg.setAttribute('viewBox',world.viewBox);
+
+    for(const [name,d] of Object.entries(world.places)){
+      const point=Array.isArray(d);
+      const part=document.createElementNS('http://www.w3.org/2000/svg',point?'circle':'path');
+      const attrs=point?{cx:d[0],cy:d[1],r:8}:{d};
+      for(const [attribute,value] of Object.entries(attrs))part.setAttribute(attribute,value);
+      svg.append(part);
+      const key='Country: '+name;
+      if(!rows.some(r=>r.country===name))continue;
+      panels.set(key,part);
+      part.onmouseenter=part.onfocus=()=>{$('mapCaption').textContent=(comparing?'Compare with ':'')+part.getAttribute('aria-label')};
+      part.onmouseleave=part.onblur=caption;
+      part.onclick=()=>select(key);
+      part.onkeydown=e=>{
+        const i=buttons.indexOf(part);
+        if(e.key==='Enter'||e.key===' '){e.preventDefault();select(key);return}
+        const step={ArrowLeft:-1,ArrowUp:-1,ArrowRight:1,ArrowDown:1}[e.key];
+        if(!step)return;
+        e.preventDefault();
+        const next=buttons[(i+step+buttons.length)%buttons.length];
+        part.setAttribute('tabindex','-1');next.setAttribute('tabindex','0');next.focus();
+      };
+    }
+    $('mapPanel').hidden=!panels.size;
+    render();
+  }
+  function updateMap(filtered){
+    const counts=new Map();
+    for(const row of filtered)counts.set(country(row),(counts.get(country(row))||0)+1);
+    buttons=[];
+    for(const [key,part] of panels){
+      const matches=counts.get(key)||0;
+      const active=key===first||key===other;
+      part.setAttribute('aria-label',label(key)+' · '+count(matches));
+      part.setAttribute('aria-pressed',String(active));
+      part.setAttribute('tabindex','-1');
+      if(!matches&&!active){
+        part.setAttribute('role','presentation');
+        continue;
+      }
+      part.setAttribute('role','button');
+      buttons.push(part);
+    }
+    buttons.sort((a,b)=>a.getAttribute('aria-label').localeCompare(b.getAttribute('aria-label')));
+    const current=buttons.includes(document.activeElement)?document.activeElement:buttons[0];
+    current?.setAttribute('tabindex','0');
+    if(buttons.length<2)comparing=false;
+    caption();
+  }
+  function render(){
+    const tokens=norm(search.value.trim()).split(/\s+/);
+    const filtered=rows.filter(r=>tokens.every(t=>r.text.includes(t))&&(!extra.discipline||r.category===extra.discipline)
+      &&r.months.some(m=>(!extra.year||m.startsWith(extra.year))&&(!extra.month||m.endsWith(extra.month))));
+    const list=$('archiveList');list.replaceChildren();list.classList.toggle('pair',Boolean(other));
+    const counts=[];
+    for(const place of other?[first,other]:[first]){
+      const matches=filtered.filter(r=>!place||r.places.includes(place));
+      counts.push([label(place),count(matches.length)].filter(Boolean).join(' · '));
+      list.append(section(place,matches));
+    }
+    const summary=other?'Comparing two places':counts[0];
+    $('count').textContent=[summary,extra.discipline,[extra.year,extra.month].filter(Boolean).join('-')].filter(Boolean).join(' · ');
+    $('clear').hidden=!first&&!search.value&&!Object.keys(extra).length;
+    updateMap(filtered);
+    $('compare').hidden=!other&&(!first||buttons.length<2);
+    $('compare').textContent=other?'End comparison':comparing?'Cancel comparison':'Compare places';
+    updateURL();
+  }
   async function load(){
+    if(calls){
+      $('intro').textContent='Past calls for papers, proposals and applications.';
+      $('switchKind').href='archive.html';
+      $('switchKind').textContent='Past events';
+    }
     const response=await fetch('../data/events-archive.csv',{cache:'no-cache'});
     if(!response.ok)throw Error();
-    rows=parseCSV(await response.text()).sort((a,b)=>b.start_date.localeCompare(a.start_date)||a.name.localeCompare(b.name));
+    rows=parseCSV(await response.text()).filter(r=>isCall(r)===calls).sort((a,b)=>b.end_date.localeCompare(a.end_date)||a.name.localeCompare(b.name));
     for(const r of rows){
       r.places=[country(r),...cities(r).map(c=>city(c,r))];
       r.months=[];
-      const d=new Date(r.start_date.slice(0,7)+'-01T00:00:00Z');
-      while(d<=new Date(r.end_date)){r.months.push(d.toISOString().slice(0,7));d.setUTCMonth(d.getUTCMonth()+1)}
+      const d=new Date(r.start_date.slice(0,7)+'-01T00:00:00Z'),months=[];
+      while(d<=new Date(r.end_date)){
+        r.months.push(d.toISOString().slice(0,7));
+        months.push(d.toLocaleString('en-US',{month:'long',timeZone:'UTC'}));
+        d.setUTCMonth(d.getUTCMonth()+1);
+      }
       const state=r.country==='United States'&&cities(r).some(c=>['Dallas','Fort Worth','Austin','Houston'].includes(c))?'Texas':'';
-      r.text=norm([r.name,r.city,r.country,state,r.region,r.category,r.description,r.keywords,r.months.join(' ')].join(' '));
+      r.text=norm([r.name,r.city,r.country,state,r.region,r.category,r.description,r.keywords,...r.months,...months].join(' '));
     }
-    for(const id of ['place','other']){
-      options(id,rows.map(country).sort((a,b)=>a.localeCompare(b)),'Countries and territories');
-      options(id,rows.flatMap(r=>r.places.slice(1)).sort((a,b)=>a.localeCompare(b)),'Cities');
-    }
-    options('discipline',rows.map(r=>r.category).sort());
-    options('year',rows.flatMap(r=>r.months.map(m=>m.slice(0,4))).sort().reverse());
-    for(let m=0;m<12;m++)$('month').append(new Option(new Date(2026,m,1).toLocaleString('en-US',{month:'long'}),String(m+1).padStart(2,'0')));
-    const params=new URLSearchParams(location.search);
-    for(const id of controls){
-      const value=params.get(id==='search'?'q':id);
-      if(value&&(id==='search'||[...$(id).options].some(o=>o.value===value)))$(id).value=value;
-      $(id).addEventListener(id==='search'?'input':'change',reset);
-    }
-    $('clear').onclick=()=>{controls.forEach(id=>$(id).value='');reset();$('search').focus()};
+    // Preserve earlier links to cities, subjects, months and side-by-side comparisons.
+    const place=id=>rows.some(r=>r.places.includes(params.get(id)))?params.get(id):'';
+    first=place('place');other=first&&first!==place('other')?place('other'):'';
+    for(const id of ['discipline','year','month'])if(params.get(id))extra[id]=params.get(id);
+    search.value=params.get('q')||'';
+    search.disabled=false;
+    search.oninput=render;
+    $('compare').onclick=()=>{
+      if(other)other='';
+      else comparing=!comparing;
+      render();
+      if(comparing){
+        $('mapPanel').scrollIntoView({block:'nearest'});
+        buttons.find(b=>b.getAttribute('aria-pressed')==='false')?.focus({preventScroll:true});
+      }
+    };
+    $('clear').onclick=()=>{search.value=first=other='';extra={};comparing=false;render();search.focus()};
     render();
+    // Search and direct source links remain available even if the map fails.
+    if(!calls)fetch('./world.json').then(r=>r.json()).then(initMap).catch(()=>{$('mapPanel').hidden=true});
   }
-  load().catch(()=>{$('count').textContent='Unable to load past events. Please reload the page.'});
+  load().catch(()=>{$('count').textContent='Unable to load the archive. Please reload the page.'});
 })();
