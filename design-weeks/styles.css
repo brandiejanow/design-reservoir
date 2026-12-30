@@ -1,6 +1,4 @@
 .hero h1{line-height:1.02}.week-place{margin:0;color:#393939;font-size:14px;line-height:1.5}.week-edition{font-size:11px;color:var(--muted);margin-top:8px}.week-description{margin:0;color:#393939;font-size:14px;line-height:1.55}.week-meta{display:flex;flex-direction:column;gap:7px;font-size:11px;color:var(--muted)}.week-row{grid-template-columns:minmax(200px,1.05fr) minmax(320px,1.8fr) minmax(180px,.8fr) 48px}@media(max-width:1050px){.week-row{grid-template-columns:1fr 1.7fr 42px}.week-meta{grid-column:1/3;flex-direction:row;flex-wrap:wrap;gap:6px 18px}}@media(max-width:700px){.week-row{grid-template-columns:1fr 40px}.week-description{grid-column:1/3}.week-meta{grid-column:1/3}}
-/* The Knowledge of Design title uses a different text color, with identical row layout. */
-.week-row.kod-row h2{color:#2F5CFF}
 
 /* Filter all design-week records by their verified disciplinary coverage. */
 .weeks-toolbar{grid-template-columns:minmax(200px,1.6fr) repeat(4,minmax(125px,1fr))}
@@ -9,34 +7,14 @@
 
 /* Individual program descriptions and pagination. */
 .week-about{min-width:0}
-.week-focus{margin-top:14px;padding-top:11px;border-top:1px solid var(--line)}
-.week-focus .focus-label{display:block;color:#6f6f6f;font-size:10px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
-.week-focus p{margin:0;color:#111;font-size:13px;line-height:1.5}
+.week-focus{margin:0 0 12px}
+.week-focus .focus-label{display:block;color:#264bc9;font-size:11px;font-weight:600;letter-spacing:.075em;text-transform:uppercase;margin-bottom:5px}
+.week-focus p{margin:0;font-size:clamp(19px,1.6vw,24px);line-height:1.25;letter-spacing:-.018em;font-weight:500;text-wrap:pretty}
 #weekPager{padding-top:24px}
 #weekPager #weekNext{background:#2F5CFF;border-color:#2F5CFF;color:#fff}
 #weekPager #weekNext:hover:not(:disabled){background:#0C1A3B;border-color:#0C1A3B}
 #weekPager #weekNext:disabled{background:#e7e7e7;border-color:#d8d8d8;color:#6f6f6f}
-@media(max-width:700px){.week-about{grid-column:1/3}.week-focus{margin-top:12px}}
+@media(max-width:700px){.week-about{grid-column:1}}
 
 .week-row{grid-template-columns:minmax(0,1.05fr) minmax(0,1.8fr) minmax(0,.8fr)}@media(max-width:1050px){.week-row{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}}@media(max-width:700px){.week-row{grid-template-columns:minmax(0,1fr)}.week-meta,.week-description{grid-column:1}}
 
-.week-comparison{border-bottom:1px solid var(--line);padding:18px 0 30px;margin-bottom:22px}
-.week-comparison h2{font-size:clamp(22px,3vw,32px);font-weight:400;margin:0 0 10px}
-.week-comparison>p{font-size:14px;line-height:1.55;color:#444;margin:0 0 18px;max-width:850px}
-.compare-selects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:20px}
-.compare-selects label{font-size:12px;display:grid;gap:8px;min-width:0}
-.compare-selects select{width:100%;font:inherit}
-.compare-grid{display:grid;grid-template-columns:repeat(var(--compare-columns,3),minmax(0,1fr));gap:24px}
-.compare-card{border-top:2px solid #2F5CFF;padding:14px 0;min-width:0;overflow-wrap:anywhere}
-.compare-card h3{font-size:clamp(17px,2vw,22px);font-weight:400;line-height:1.25;min-height:2.6em;margin:0 0 12px}
-.compare-card dl{margin:0}
-.compare-card dt{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.07em;margin-top:12px}
-.compare-card dd{font-size:13px;line-height:1.55;margin:4px 0 0}
-.week-comparison .compare-note{color:var(--muted);font-size:12px;margin-top:18px}
-.compare-empty{grid-column:1/-1;color:var(--muted)}
-@media(max-width:760px){.compare-selects,.compare-grid{grid-template-columns:1fr;gap:12px}.compare-card h3{min-height:0}.compare-card dl{display:grid;grid-template-columns:minmax(80px,.65fr) minmax(0,1.35fr);gap:8px 12px}.compare-card dt,.compare-card dd{margin:0}}
-.week-comparison summary{font-size:clamp(20px,2.5vw,29px);cursor:pointer;line-height:1.4}
-.week-comparison summary span{font-size:12px;font-weight:400;color:var(--muted);margin-left:9px}
-.week-comparison[open] summary{margin-bottom:16px}
-.week-comparison:not([open]){padding-bottom:20px}
-@media(max-width:700px){.week-comparison summary span{display:block;margin-left:22px}}
