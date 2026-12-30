@@ -1,11 +1,12 @@
 {
-  "records": 712,
-  "resources": 629,
+  "records": 751,
+  "resources": 668,
   "weeks": 83,
-  "groups": 275,
+  "memberships": 44,
+  "groups": 281,
   "events": 437,
-  "calls": 97,
-  "sitemapUrls": 300,
+  "calls": 99,
+  "sitemapUrls": 307,
   "paths": [
     {
       "name": "21_21 DESIGN SIGHT",
@@ -86,6 +87,12 @@
       "path": "browse/resources/advanced-design-18usbom/"
     },
     {
+      "name": "African Women in Mathematics Association (AWMA)",
+      "url": "https://africanwomeninmath.org/about-us/membership",
+      "description": "Mathematics education and research in Africa. Members receive news of association activities. Ordinary members can vote.",
+      "path": "browse/resources/african-women-in-mathematics-association-awma-rx91kv/"
+    },
+    {
       "name": "Aga Khan Documentation Center at MIT",
       "url": "https://libraries.mit.edu/akdc/",
       "description": "MIT Libraries research center and collections for the architecture, urbanism, landscape design and visual culture of Muslim societies, including archival drawings and historical records.",
@@ -112,7 +119,7 @@
     {
       "name": "AIGA",
       "url": "https://www.aiga.org/",
-      "description": "U.S. professional association for design founded in 1914, with regional chapters, education programs, professional standards, advocacy, awards and historical design collections.",
+      "description": "Graphic design and visual communication. Members can search design jobs, join a local chapter and take part in workshops and portfolio reviews.",
       "path": "browse/resources/aiga-eieskk/"
     },
     {
@@ -172,7 +179,7 @@
     {
       "name": "American Institute of Architects (AIA)",
       "url": "https://www.aia.org/",
-      "description": "We advocate for the value of architecture and give architects the resources they need to do their best work. Our work drives positive change through the power of design.",
+      "description": "Architectural practice, licensing and continuing education. AIA tracks continuing education credits. Associate members can use free practice exams for architectural licensing.",
       "path": "browse/resources/american-institute-of-architects-aia-ag98rb/"
     },
     {
@@ -272,6 +279,12 @@
       "path": "browse/resources/architecture-2030-educational-resources-qubl0n/"
     },
     {
+      "name": "Archives and Records Association (ARA)",
+      "url": "https://www.archives.org.uk/membership-categories",
+      "description": "Archive conservation and management of documents. Members can join specialist groups and apply for conference funding, training support and research grants.",
+      "path": "browse/resources/archives-and-records-association-ara-5xippk/"
+    },
+    {
       "name": "Archivo Gráfico Venezuela",
       "url": "https://archivografico.org/",
       "description": "Research-oriented digital archive founded by Ricardo Báez documenting Venezuelan graphic design, initially focusing on 1950–2000, with archival materials and bibliography for design history research.",
@@ -300,6 +313,12 @@
       "url": "https://www.artic.edu/collection",
       "description": "Art Institute of Chicago searchable artworks, photographs, prints and decorative arts collection records.",
       "path": "browse/resources/art-institute-of-chicago-open-collection-t2gval/"
+    },
+    {
+      "name": "Art Libraries Society UK & Ireland (ARLIS)",
+      "url": "https://arlis.net/membership/",
+      "description": "Art libraries and visual research. Members receive discounts on training and can apply for research and travel grants.",
+      "path": "browse/resources/art-libraries-society-uk-ireland-arlis-zwqs18/"
     },
     {
       "name": "Arts at CERN",
@@ -338,10 +357,46 @@
       "path": "browse/resources/asknature-biomimicry-knowledge-base-39q8el/"
     },
     {
+      "name": "Asociación de Bibliotecarios Graduados de la República Argentina (ABGRA)",
+      "url": "https://abgra.org.ar/servicios/asociarse/",
+      "description": "Library careers and professional training in Argentina. Members receive job notices, course discounts and lower prices on specialist books.",
+      "path": "browse/resources/asociacion-de-bibliotecarios-graduados-de-la-republica-argentina-abgra-1qh65s/"
+    },
+    {
       "name": "Assemblage",
       "url": "https://assemblage.rocks/",
       "description": "Search across museum and library image archives, with a collage editor for arranging found images and combining them with personal photographs. The service identifies its archive imagery as public domain and offers artist-inspired styles and free screen-size downloads.",
       "path": "browse/resources/assemblage-oq5vov/"
+    },
+    {
+      "name": "Associação Brasileira de Designers de Interiores (ABD)",
+      "url": "https://abd.org.br/associe-se",
+      "description": "Interior design fees, contracts and business practice. Members can estimate project fees with a pricing app, use sample contracts and consult legal and accounting specialists.",
+      "path": "browse/resources/associacao-brasileira-de-designers-de-interiores-abd-1gv1jbs/"
+    },
+    {
+      "name": "Associação de Arquivistas de São Paulo (ARQ-SP)",
+      "url": "https://arqsp.org.br/associe-se/",
+      "description": "Archival training and technical publications in Brazil. Members pay lower fees at events organized by the association and other groups in Brazil’s national network of archivists.",
+      "path": "browse/resources/associacao-de-arquivistas-de-sao-paulo-arq-sp-ej3exd/"
+    },
+    {
+      "name": "Association for Computing Machinery (ACM)",
+      "url": "https://www.acm.org/membership/join-acm",
+      "description": "Computer science and software development. Members can read Communications of the ACM, use a jobs board and pay less to attend conferences.",
+      "path": "browse/resources/association-for-computing-machinery-acm-zr7fg/"
+    },
+    {
+      "name": "Association of Academic Museums and Galleries (AAMG)",
+      "url": "https://www.aamg-us.org/membership/",
+      "description": "College and university exhibitions and collections. Members can apply for scholarships, propose conference presentations and share traveling exhibitions.",
+      "path": "browse/resources/association-of-academic-museums-and-galleries-aamg-cz160/"
+    },
+    {
+      "name": "Association of Designers of India (ADI)",
+      "url": "https://adi.org.in/membership",
+      "description": "Design education, professional practice and starting a studio. Members can ask experienced designers to review their work and consult resources on legal and business questions.",
+      "path": "browse/resources/association-of-designers-of-india-adi-ygozxc/"
     },
     {
       "name": "Association of Illustrators",
@@ -356,10 +411,22 @@
       "path": "browse/resources/association-of-professional-futurists-k7h9y6/"
     },
     {
+      "name": "Association of Registered Graphic Designers (RGD)",
+      "url": "https://rgd.ca/membership/membership-categories",
+      "description": "Graphic design and professional certification. Members receive a directory listing and reduced rates for portfolio reviews, local workshops and award entries.",
+      "path": "browse/resources/association-of-registered-graphic-designers-rgd-1fu4k44/"
+    },
+    {
       "name": "ASTM International",
       "url": "https://www.astm.org/",
       "description": "International standards organization developing consensus specifications and test methods for materials, products, systems and services. Its technical committees and publications support construction and industrial design practice.",
       "path": "browse/resources/astm-international-lf4h1b/"
+    },
+    {
+      "name": "Astronomical Society of Southern Africa (ASSA)",
+      "url": "https://assa.saao.ac.za/about/membership/",
+      "description": "Observing the southern sky. Members who join from a distance receive the annual Sky Guide by mail.",
+      "path": "browse/resources/astronomical-society-of-southern-africa-assa-16z6v9l/"
     },
     {
       "name": "Atlanta Design Festival",
@@ -404,6 +471,12 @@
       "path": "browse/resources/austin-forum-on-technology-society-public-programs-and-archive-v27sd3/"
     },
     {
+      "name": "Australian Computer Society (ACS)",
+      "url": "https://www.acs.org.au/join-acs.html",
+      "description": "Software and information technology careers. Members can take practice tests for technical qualifications and use workspaces in Sydney, Melbourne and Brisbane.",
+      "path": "browse/resources/australian-computer-society-acs-1pcos72/"
+    },
+    {
       "name": "Australian Institute of Architects",
       "url": "https://www.architecture.com.au/",
       "description": "Australia's national professional body for architects, supporting advocacy, professional development, awards, education, mentoring and pathways into practice.",
@@ -414,6 +487,18 @@
       "url": "https://www.architecture.com.au/cpd/national-mentoring-program",
       "description": "National mentoring program connecting architecture students and early-career professionals with experienced architects in Australia.",
       "path": "browse/resources/australian-institute-of-architects-national-mentoring-program-1pmq41n/"
+    },
+    {
+      "name": "Australian Institute of Physics (AIP)",
+      "url": "https://www.aip.org.au/membership",
+      "description": "Physics research and teaching. Paying members get lower rates at the AIP Congress and summer meetings.",
+      "path": "browse/resources/australian-institute-of-physics-aip-17ia88o/"
+    },
+    {
+      "name": "Australian Society of Archivists (ASA)",
+      "url": "https://www.archivists.org.au/Web/Web/Membership/Memberships---Individual.aspx?hkey=54dc2adc-e8b2-41e7-8493-de6e4fa077cf",
+      "description": "Archival collections and professional training. Members can find a mentor, use the jobs board and consult the handbook Keeping Archives 3 online.",
+      "path": "browse/resources/australian-society-of-archivists-asa-z60rsf/"
     },
     {
       "name": "Autodesk: State of Design & Make Research",
@@ -468,6 +553,12 @@
       "url": "https://www.bauhaus.de/en/",
       "description": "Berlin institution devoted to the history and influence of the Bauhaus, with collections, research and exhibitions.",
       "path": "browse/resources/bauhaus-archiv-museum-fur-gestaltung-aocga2/"
+    },
+    {
+      "name": "BCS, The Chartered Institute for IT",
+      "url": "https://www.bcs.org/membership-and-registrations/become-a-member/",
+      "description": "Computing careers and ethics. Members get three courses a year, including one on ethics, plus talks and online workshops.",
+      "path": "browse/resources/bcs-the-chartered-institute-for-it-1ecr9zd/"
     },
     {
       "name": "BEDA: Bureau of European Design Associations",
@@ -654,6 +745,12 @@
       "url": "https://praha.camp/",
       "description": "Prague-based platform for public discussion, exhibitions and education on architecture, urban development and metropolitan planning.",
       "path": "browse/resources/camp-center-for-architecture-and-metropolitan-planning-1vvudg4/"
+    },
+    {
+      "name": "Canadian Artists’ Representation / Le Front des artistes canadiens (CARFAC)",
+      "url": "https://www.carfac.ca/en/join",
+      "description": "Fees and rights for visual artists. Artists can consult guides to copyright, taxes, fees and grants.",
+      "path": "browse/resources/canadian-artists-representation-le-front-des-artistes-canadiens-carfac-1xgmu5m/"
     },
     {
       "name": "Canadian Centre for Architecture",
@@ -1166,6 +1263,12 @@
       "path": "browse/resources/design-indaba-archive-qd8rss/"
     },
     {
+      "name": "Design Institute of Australia (DIA)",
+      "url": "https://www.design.org.au/membership",
+      "description": "Design practice and professional accreditation. General members get the institute’s practice guides and can attend its own online and in-person events at no extra charge.",
+      "path": "browse/resources/design-institute-of-australia-dia-gz5lna/"
+    },
+    {
       "name": "Design Issues (MIT Press)",
       "url": "https://direct.mit.edu/desi",
       "description": "Peer-reviewed MIT Press journal on design history, theory and criticism, publishing research articles and reviews across design disciplines.",
@@ -1526,6 +1629,18 @@
       "path": "browse/resources/elicit-ejcr32/"
     },
     {
+      "name": "Engage, the National Association for Gallery Education",
+      "url": "https://engage.org/membership/",
+      "description": "Teaching with art in galleries. Members can use a library of teaching case studies and receive job, freelance and internship notices.",
+      "path": "browse/resources/engage-the-national-association-for-gallery-education-4hwoqb/"
+    },
+    {
+      "name": "Engineering New Zealand (Engineering NZ)",
+      "url": "https://www.engineeringnz.org/join-us/student/",
+      "description": "Student membership in engineering and engineering geology. Student members can join local events, volunteer and use technical guides.",
+      "path": "browse/resources/engineering-new-zealand-engineering-nz-u1ee39/"
+    },
+    {
       "name": "ESA Teach with Space",
       "url": "https://education.esa.int/teach-with-space/",
       "description": "European Space Agency and ESERO teaching collection using space missions to teach science, technology, engineering and mathematics. Filterable classroom guides and student activities address topics including computing, optics, Earth observation, materials and mathematics for ages 6 to 19. This is a STEM teaching collection rather than evidence that the activities improve learning outcomes.",
@@ -1566,6 +1681,12 @@
       "url": "https://link.springer.com/journal/40309",
       "description": "Peer-reviewed open-access journal publishing empirical, theoretical and methodological research across futures studies and foresight, including European and international comparative work.",
       "path": "browse/resources/european-journal-of-futures-research-1ajthnw/"
+    },
+    {
+      "name": "European Mathematical Society (EMS)",
+      "url": "https://euromathsoc.org/individual-members",
+      "description": "Mathematics research and writing. Members receive a quarterly digital magazine and a guide to writing mathematics in English.",
+      "path": "browse/resources/european-mathematical-society-ems-4zfr9g/"
     },
     {
       "name": "European Partnership for Resilient Cultural Heritage (RCH)",
@@ -1964,6 +2085,12 @@
       "path": "browse/resources/homo-faber-biennial-u3548j/"
     },
     {
+      "name": "Hong Kong Library Association (HKLA)",
+      "url": "https://hkla.org/membership-application/",
+      "description": "Library careers and information services. Members receive job alerts, priority registration and free or reduced admission to association events.",
+      "path": "browse/resources/hong-kong-library-association-hkla-1de4gsr/"
+    },
+    {
       "name": "Hugging Face",
       "url": "https://huggingface.co/",
       "description": "Open ecosystem for hosting and discovering datasets, models, demos and reproducible AI workflows; especially relevant to interdisciplinary machine learning, scientific computing and STEAM research.",
@@ -2042,6 +2169,12 @@
       "path": "browse/weeks/indy-design-week-1k47j8l/"
     },
     {
+      "name": "Information Processing Society of Japan (IPSJ)",
+      "url": "https://www.ipsj.or.jp/english/joinipsj.html",
+      "description": "Computing research and software. Members receive the monthly Japanese magazine Joho Shori and discounts on conferences and workshops.",
+      "path": "browse/resources/information-processing-society-of-japan-ipsj-100i2rb/"
+    },
+    {
       "name": "Information+ Conference",
       "url": "https://informationplusconference.com/",
       "description": "Biennial international conference bringing together universities, researchers and designers to examine information design and data visualization through presentations, workshops, exhibitions and published research. Next confirmed edition: June 7–9, 2027, Politecnico di Milano.",
@@ -2052,6 +2185,12 @@
       "url": "https://www.classicist.org/",
       "description": "Educational nonprofit advancing classical architecture, urbanism and allied arts through courses, publications, awards and chapters.",
       "path": "browse/resources/institute-of-classical-architecture-art-icaa-18mn0mq/"
+    },
+    {
+      "name": "Institution of Engineering and Technology (IET)",
+      "url": "https://www.theiet.org/membership/become-a-member",
+      "description": "Engineering practice and professional qualifications. Members can get advice on professional registration and apply for awards and scholarships.",
+      "path": "browse/resources/institution-of-engineering-and-technology-iet-1btnxzc/"
     },
     {
       "name": "Instituto Moreira Salles Archives",
@@ -2104,8 +2243,14 @@
     {
       "name": "International Council of Museums (ICOM)",
       "url": "https://icom.museum/",
-      "description": "Global museum organization developing professional standards, ethics, networks and knowledge for museums and museum professionals.",
+      "description": "Museum ethics, collections and training. Members can use museum standards and training materials and receive discounts at partner events.",
       "path": "browse/resources/international-council-of-museums-icom-kga24h/"
+    },
+    {
+      "name": "International Council on Archives (ICA)",
+      "url": "https://www.ica.org/join-ica-and-connect-with-the-global-archives-community/",
+      "description": "Digital preservation and care of archival collections. Members pay reduced fees for courses in digital preservation and collection care and can read the journal Comma online.",
+      "path": "browse/resources/international-council-on-archives-ica-ekzyby/"
     },
     {
       "name": "International Day of Education",
@@ -2126,6 +2271,12 @@
       "path": "browse/resources/international-federation-of-interior-architects-designers-ifi-1eb3321/"
     },
     {
+      "name": "International Federation of Library Associations and Institutions (IFLA)",
+      "url": "https://www.ifla.org/individuals/",
+      "description": "Library services, research and standards. Individual affiliates can join one specialist group at no extra cost and receive discounts on publications and congress registration.",
+      "path": "browse/resources/international-federation-of-library-associations-and-institutions-ifla-jdppvf/"
+    },
+    {
       "name": "International Interior Design Association (IIDA)",
       "url": "https://iida.org/",
       "description": "A professional networking and educational association around the world committed to enhancing the quality of life through excellence in interior design and advancing interior design through knowledge.",
@@ -2142,6 +2293,12 @@
       "url": "https://icom.museum/en/international-museum-day-2/",
       "description": "ICOM's annual 18 May observance highlighting museums as institutions for cultural exchange, learning and public understanding.",
       "path": "browse/resources/international-museum-day-1rygy6t/"
+    },
+    {
+      "name": "International Society for Music Education (ISME)",
+      "url": "https://www.isme.org/membership",
+      "description": "Teaching and studying music. Members can read music education journals, attend specialist seminars and get discounts on events.",
+      "path": "browse/resources/international-society-for-music-education-isme-f9jt00/"
     },
     {
       "name": "International Union of Architects (UIA)",
@@ -2220,6 +2377,12 @@
       "url": "https://www.janvaneyck.nl/",
       "description": "Multidisciplinary post-academic institute offering residencies, studios, laboratories and research for artists and designers.",
       "path": "browse/resources/jan-van-eyck-academie-4rssiu/"
+    },
+    {
+      "name": "Japan Graphic Designers Association (JAGDA)",
+      "url": "https://www.jagda.or.jp/en/about/join/category/",
+      "description": "Graphic design, digital media and motion graphics. Professional members can submit work for exhibitions and for the annual book Graphic Design in Japan.",
+      "path": "browse/resources/japan-graphic-designers-association-jagda-1x9o2qo/"
     },
     {
       "name": "Japan Institute of Design Promotion (JDP)",
@@ -2336,6 +2499,12 @@
       "path": "browse/resources/letterform-archive-16ziidz/"
     },
     {
+      "name": "Library Association of Singapore (LAS)",
+      "url": "https://las.org.sg/membership/",
+      "description": "Library services and staff training. Members get early registration and lower fees for selected courses and conferences and can apply for grants.",
+      "path": "browse/resources/library-association-of-singapore-las-cte76k/"
+    },
+    {
       "name": "Library of Congress Prints and Photographs",
       "url": "https://www.loc.gov/research-centers/prints-and-photographs/researcher-resources/prints-and-photographs-online-catalog/",
       "description": "U.S. Library of Congress catalog of photographs, posters, drawings, architecture and historical visual records.",
@@ -2430,6 +2599,12 @@
       "url": "https://www.londonfestivalofarchitecture.org/",
       "description": "Annual citywide architecture festival with exhibitions, talks, tours, installations and public participation across London.",
       "path": "browse/resources/london-festival-of-architecture-11jf9ya/"
+    },
+    {
+      "name": "London Mathematical Society (LMS)",
+      "url": "https://www.lms.ac.uk/membership/how-join",
+      "description": "Mathematical research and publishing. Members can read the society’s Bulletin, Journal and Proceedings online.",
+      "path": "browse/resources/london-mathematical-society-lms-u13gjs/"
     },
     {
       "name": "M+",
@@ -2706,6 +2881,18 @@
       "url": "https://www.museumnext.com/blog/",
       "description": "Continuing museum-sector publication and conference platform sharing practitioner accounts of exhibitions, learning, digital collections, accessibility, audience engagement and organizational decisions. Its public articles and case discussions are distinct from paid conferences and restricted recording access. These are professional references, not a uniformly peer-reviewed research collection or evidence that every reported intervention has been independently evaluated.",
       "path": "browse/resources/museumnext-museum-practice-and-conference-resources-wny5p9/"
+    },
+    {
+      "name": "Museums Aotearoa",
+      "url": "https://museumsaotearoa.org.nz/membership",
+      "description": "Museum and gallery work in New Zealand. Members can join professional discussions on Mīharo, attend private events and review findings from sector surveys.",
+      "path": "browse/resources/museums-aotearoa-syl3bo/"
+    },
+    {
+      "name": "Museums Association",
+      "url": "https://www.museumsassociation.org/join/individual-membership/",
+      "description": "Museum careers and exhibition access. Members can read Museums Journal online, take Museum Essentials courses and visit participating museums free of charge.",
+      "path": "browse/resources/museums-association-5m3ogw/"
     },
     {
       "name": "Nairobi Design Week",
@@ -3140,6 +3327,12 @@
       "path": "browse/resources/public-design-atlas-jpw73l/"
     },
     {
+      "name": "Public Galleries Association of Victoria (PGAV)",
+      "url": "https://pgav.org.au/Become-a-Supporter~730",
+      "description": "Public galleries and curatorial work in Victoria. Supporters receive research reports, invitations to meet curators and gallery directors, and discounts on training.",
+      "path": "browse/resources/public-galleries-association-of-victoria-pgav-1flgzp3/"
+    },
+    {
       "name": "Q08 Design Store",
       "url": "https://q08design.com/",
       "description": "Dakar-based design platform presenting contemporary African design and creative production.",
@@ -3280,8 +3473,20 @@
     {
       "name": "Royal Institute of British Architects (RIBA)",
       "url": "https://www.riba.org/",
-      "description": "A global professional membership body driving excellence in architecture.",
+      "description": "Architectural practice and professional standards. Chartered members receive digital access to the RIBA Journal and can enter the institute’s UK regional and national awards.",
       "path": "browse/resources/royal-institute-of-british-architects-riba-1k02miq/"
+    },
+    {
+      "name": "Royal Photographic Society (RPS)",
+      "url": "https://rps.org/membership/join-the-rps/",
+      "description": "Photography. Members receive the society’s photography journal and newsletters.",
+      "path": "browse/resources/royal-photographic-society-rps-1u0cr70/"
+    },
+    {
+      "name": "Royal Society of Chemistry (RSC)",
+      "url": "https://www.rsc.org/membership/membership-categories/affiliate-member",
+      "description": "Chemistry and its applications. Affiliates can read Chemistry World, use the online library and get career advice.",
+      "path": "browse/resources/royal-society-of-chemistry-rsc-df70x1/"
     },
     {
       "name": "RPDC Design Week",
@@ -3494,6 +3699,12 @@
       "path": "browse/resources/social-workers-who-design-jdbxjm/"
     },
     {
+      "name": "Sociedade Brasileira de Matemática (SBM)",
+      "url": "https://sbm.org.br/como-se-associar/",
+      "description": "Mathematics teaching and research. Full members get a digital teaching journal and discounts on books, courses and events.",
+      "path": "browse/resources/sociedade-brasileira-de-matematica-sbm-pkaykh/"
+    },
+    {
       "name": "Società Italiana di Design (SID)",
       "url": "https://www.societaitalianadesign.it/en/association/italian-design-society/",
       "description": "Italian scholarly society supporting design research and education across universities. Its digital library provides conference proceedings and reports on academic work, while thematic groups and observatories document doctoral education and collaborative projects. Annual conferences connect the national academic network with international contributors.",
@@ -3508,7 +3719,7 @@
     {
       "name": "Society for Design Administration (SDA)",
       "url": "https://www.sdanational.org/",
-      "description": "Professional association for people administering design firms, with resources on finance, human resources, operations and management. Provides continuing education, member exchange and practice-oriented publications.",
+      "description": "Running architecture, engineering and construction firms. Members can compare their firm’s performance with industry data, consult other office managers and search job listings.",
       "path": "browse/resources/society-for-design-administration-sda-e5w0ik/"
     },
     {
@@ -3558,6 +3769,24 @@
       "url": "https://sothebysinstitute.com/continuing-education/online/",
       "description": "Sotheby's Institute of Art provides instructor-led online courses and self-paced certificates covering art history, curating, collecting, art business, contemporary art and the international art market. Course lengths and completion credentials vary by program.",
       "path": "browse/resources/sotheby-s-institute-of-art-online-continuing-education-1kw7y38/"
+    },
+    {
+      "name": "South African Institute of Architects (SAIA)",
+      "url": "https://saia.glueup.com/org/saia/memberships/individual/",
+      "description": "Architectural practice in South Africa. Regional institutes represent members locally. In Gauteng, members can attend professional workshops and receive monthly job listings.",
+      "path": "browse/resources/south-african-institute-of-architects-saia-1yxbep2/"
+    },
+    {
+      "name": "South African Institute of Electrical Engineers (SAIEE)",
+      "url": "https://saiee.org.za/joining-saiee",
+      "description": "Electrical engineering and electronics. Members can find mentors and read the Africa Research Journal.",
+      "path": "browse/resources/south-african-institute-of-electrical-engineers-saiee-3hv9q9/"
+    },
+    {
+      "name": "South African Museums Association (SAMA)",
+      "url": "https://samuseums.co.za/join-sama/",
+      "description": "Museum careers and regional training. Members receive museum job notices and lower fees at national conferences and regional workshops.",
+      "path": "browse/resources/south-african-museums-association-sama-1efs4tj/"
     },
     {
       "name": "Speculative Futures / Design Futures Initiative (DFI)",
@@ -4002,6 +4231,12 @@
       "url": "https://unstable.design/",
       "description": "University research lab connecting weaving, craft knowledge, computational design, interactive textiles and engineering. Publishes project documentation and scholarly references alongside AdaCAD weave-drafting software, experimental-textiles curricula, an open textbook, sample catalogs and fabrication resources. Design Bookkeeping examines how small working decisions and practical know-how are documented and shared. The continuing Experimental Weaving Residency supports exchange between artists, craftspeople and technical researchers; application notices are listed separately.",
       "path": "browse/resources/unstable-design-lab-university-of-colorado-boulder-1cjgez/"
+    },
+    {
+      "name": "Urban Association (جمعية العمران)",
+      "url": "https://alomranassociation.org/",
+      "description": "Urban planning, architecture and landscape design. Members can join association activities and consult its documents. Full members can also vote at general meetings.",
+      "path": "browse/resources/urban-association-1ezu8z4/"
     },
     {
       "name": "Urban Design for the Public Good: Dutch Urbanism",
