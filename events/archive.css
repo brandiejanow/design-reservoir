@@ -52,3 +52,6 @@
 #archiveList .call-summary summary{cursor:pointer;font-size:13px;text-decoration:underline;text-underline-offset:3px;margin:12px 0}
 #archiveList .call-summary details p{font-size:14px}
 @media(min-width:801px){.archive-hero:has(#mapPanel[hidden]){grid-template-columns:minmax(240px,1fr) minmax(0,1fr)}.archive-hero:has(#mapPanel[hidden]) .intro{max-width:42ch}}
+
+.eligibility em { font-style:italic; }
+.eligibility + p { margin-top:.65em; }

@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - data/resources.csv
+      - data/memberships.json
+      - memberships/directory.mjs
+      - memberships/index.html
       - data/design-weeks.csv
       - data/events.csv
       - data/events-archive.csv
@@ -32,8 +35,9 @@ jobs:
       - name: Generate and validate reference pages
         run: |
           node --check app.js
+          node --check memberships/app.js
           node --check events/app.js
-          node --check assets/saved.js
+          node --check events/archive.js
           node scripts/build_reference.mjs
           python - <<'PY'
           import json, pathlib, xml.etree.ElementTree as ET
@@ -41,6 +45,8 @@ jobs:
           assert len({r['path'] for r in m['paths']})==m['records']
           assert all(r['url'].startswith(('https://','http://')) for r in m['paths'])
           assert pathlib.Path('calls/index.html').read_text().count('class="call-entry"')==m['calls']
+          assert pathlib.Path('calls/index.html').read_text().count('class="eligibility"')==m['calls']
+          assert pathlib.Path('memberships/index.html').read_text().count('class="membership"')==m['memberships']
           root=ET.parse('sitemap.xml').getroot()
           base='https://designreservoir.design/'
           urls=[]
@@ -61,7 +67,7 @@ jobs:
       - name: Commit regenerated pages
         id: commit
         run: |
-          git add -A browse saved events/calendar.ics data/browse-manifest.json sitemap*.xml index.html events/index.html calls/index.html README.md
+          git add -A browse events/calendar.ics data/browse-manifest.json sitemap*.xml index.html events/index.html calls/index.html memberships/index.html README.md
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

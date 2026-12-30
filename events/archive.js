@@ -1,4 +1,4 @@
-import { isCall } from './listings.mjs';
+import { isCall, eligibilityText } from './listings.mjs?v=20261230eligibility';
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
@@ -41,15 +41,19 @@ import { isCall } from './listings.mjs';
     when.append(el('strong',dates(r)),el('span',location));
     if(/^https?:\/\//i.test(r.url)){
       const a=el('a',r.name);
-      a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';
+      a.href=r.submission_url || r.url;a.target='_blank';a.rel='noopener noreferrer';
       title.append(a);
     }else title.textContent=r.name;
     item.append(when,title);
-    if(calls && r.focus && r.outcome){
+    if(calls){
       const detail=el('div',null,'call-summary');
-      detail.append(el('strong',r.focus),el('p',r.outcome));
+      if(r.focus)detail.append(el('strong',r.focus));
+      if(r.outcome)detail.append(el('p',r.outcome));
       const info=el('details');
-      info.append(el('summary','Original submission details'),el('p',r.description));
+      const line=el('p',null,'eligibility'), emphasis=el('em');
+      emphasis.append(el('b','Who could apply'),el('span',' · '+eligibilityText(r,true)));
+      line.append(emphasis);
+      info.append(el('summary','Original submission details'),line,el('p',r.submission || r.description));
       detail.append(info);
       item.append(detail);
     }else item.append(el('p',r.description));
@@ -185,7 +189,7 @@ import { isCall } from './listings.mjs';
       const dated=new Map(archive.map(n=>[n.name+'|'+n.end_date,n]));
       for(const r of rows){
         const note=dated.get(r.name+'|'+r.end_date)||details.get(r.name);
-        if(note){r.focus=note.focus;r.outcome=note.outcome}
+        if(note){Object.assign(r,note)}
       }
     }
     for(const r of rows){
@@ -198,7 +202,7 @@ import { isCall } from './listings.mjs';
         d.setUTCMonth(d.getUTCMonth()+1);
       }
       const state=r.country==='United States'&&cities(r).some(c=>['Dallas','Fort Worth','Austin','Houston'].includes(c))?'Texas':'';
-      r.text=norm([r.name,r.city,r.country,state,r.region,r.category,r.description,r.keywords,r.focus,r.outcome,...r.months,...months].join(' '));
+      r.text=norm([r.name,r.city,r.country,state,r.region,r.category,r.description,r.keywords,r.focus,r.outcome,r.eligibility,...r.months,...months].join(' '));
     }
     // Preserve earlier links to cities, subjects, months and side-by-side comparisons.
     const place=id=>rows.some(r=>r.places.includes(params.get(id)))?params.get(id):'';

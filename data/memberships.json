@@ -1,0 +1,669 @@
+[
+  {
+    "name": "African Women in Mathematics Association",
+    "short": "AWMA",
+    "country": "International",
+    "field": "Mathematics",
+    "focus": "Mathematics education and research in Africa",
+    "benefits": "Members receive news of association activities. Ordinary members can vote.",
+    "eligibility": "Women working in or for Africa who support the association’s aims can join as ordinary members. Women and men can join as supporting members.",
+    "url": "https://africanwomeninmath.org/about-us/membership",
+    "sources": [
+      "https://africanwomeninmath.org/about-us/membership",
+      "https://africanwomeninmath.org/resources/faq"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "American Institute of Architects",
+    "short": "AIA",
+    "country": "United States",
+    "field": "Architecture",
+    "focus": "Architectural practice, licensing and continuing education",
+    "benefits": "AIA tracks continuing education credits. Associate members can use free practice exams for architectural licensing.",
+    "eligibility": "Architects licensed in the United States can join as Architect members. Those licensed only abroad can join as International Associates. Some graduates, educators and people working under an architect qualify as Associates.",
+    "url": "https://www.aia.org/membership",
+    "sources": [
+      "https://www.aia.org/membership",
+      "https://www.aia.org/faq",
+      "https://www.aia.org/member-benefits"
+    ],
+    "resource_url": "https://www.aia.org/",
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "American Institute of Graphic Arts",
+    "short": "AIGA",
+    "country": "United States",
+    "field": "Design",
+    "focus": "Graphic design and visual communication",
+    "benefits": "Members can search design jobs, join a local chapter and take part in workshops and portfolio reviews.",
+    "eligibility": "Design professionals and studio owners can join at several career stages. Separate options serve full-time students and educators in design and related fields.",
+    "url": "https://www.aiga.org/membership-community/aiga-membership",
+    "sources": [
+      "https://www.aiga.org/membership-community/aiga-membership",
+      "https://kc.aiga.org/become-a-member/",
+      "https://dallas.aiga.org/membership-benefits/"
+    ],
+    "resource_url": "https://www.aiga.org/",
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Archives and Records Association",
+    "short": "ARA",
+    "country": "United Kingdom and Ireland",
+    "field": "Archives",
+    "focus": "Archive conservation and management of documents",
+    "benefits": "Members can join specialist groups and apply for conference funding, training support and research grants.",
+    "eligibility": "Professionals working outside the UK and Ireland can join as international members. Other options cover local professionals, students and volunteers.",
+    "url": "https://www.archives.org.uk/membership-categories",
+    "sources": [
+      "https://www.archives.org.uk/membership-categories",
+      "https://www.archives.org.uk/membership"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Art Libraries Society UK & Ireland",
+    "short": "ARLIS",
+    "country": "United Kingdom and Ireland",
+    "field": "Libraries",
+    "focus": "Art libraries and visual research",
+    "benefits": "Members receive discounts on training and can apply for research and travel grants.",
+    "eligibility": "Art librarians and others interested in art libraries can join.",
+    "url": "https://arlis.net/membership/",
+    "sources": [
+      "https://arlis.net/membership/",
+      "https://arlis.net/about-us/",
+      "https://arlis.net/membership/individual/"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Asociación de Bibliotecarios Graduados de la República Argentina",
+    "short": "ABGRA",
+    "country": "Argentina",
+    "field": "Libraries",
+    "focus": "Library careers and professional training in Argentina",
+    "benefits": "Members receive job notices, course discounts and lower prices on specialist books.",
+    "eligibility": "Full membership requires a library qualification officially recognized in Argentina. Students and library assistants can join as associates.",
+    "url": "https://abgra.org.ar/servicios/asociarse/",
+    "sources": [
+      "https://abgra.org.ar/servicios/asociarse/"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Association for Computing Machinery",
+    "short": "ACM",
+    "country": "International",
+    "field": "Technology",
+    "focus": "Computer science and software development",
+    "benefits": "Members can read Communications of the ACM, use a jobs board and pay less to attend conferences.",
+    "eligibility": "Professional members need a bachelor’s degree, equivalent education or two years of full-time work in information technology. Students can join separately.",
+    "url": "https://www.acm.org/membership/join-acm",
+    "sources": [
+      "https://www.acm.org/membership/join-acm",
+      "https://acm-trivandrum.acm.org/member.html",
+      "https://www.acm.org/binaries/content/assets/membership/professional/profmemapp.pdf",
+      "https://www.acm.org/binaries/content/assets/membership/student/stumemapp.pdf",
+      "https://vrsacm24.acm.org/index.html"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Association of Academic Museums and Galleries",
+    "short": "AAMG",
+    "country": "United States",
+    "field": "Galleries",
+    "focus": "College and university exhibitions and collections",
+    "benefits": "Members can apply for scholarships, propose conference presentations and share traveling exhibitions.",
+    "eligibility": "People working with campus galleries and museums can join. Students preparing for this work can join free with a valid student ID and a .edu email address.",
+    "url": "https://www.aamg-us.org/membership/",
+    "sources": [
+      "https://www.aamg-us.org/membership/"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Association of Designers of India",
+    "short": "ADI",
+    "country": "India",
+    "field": "Design",
+    "focus": "Design education, professional practice and starting a studio",
+    "benefits": "Members can ask experienced designers to review their work and consult resources on legal and business questions.",
+    "eligibility": "Membership options include design students, working designers, business owners and educators.",
+    "url": "https://adi.org.in/membership",
+    "sources": [
+      "https://adi.org.in/membership"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Association of Registered Graphic Designers",
+    "short": "RGD",
+    "country": "Canada",
+    "field": "Design",
+    "focus": "Graphic design and professional certification",
+    "benefits": "Members receive a directory listing and reduced rates for portfolio reviews, local workshops and award entries.",
+    "eligibility": "Design students and working designers can join. The affiliate category also accepts professionals in related communication fields.",
+    "url": "https://rgd.ca/membership/membership-categories",
+    "sources": [
+      "https://rgd.ca/membership/membership-categories",
+      "https://rgd.ca/membership/membership-categories/affiliate-membership"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Associação Brasileira de Designers de Interiores",
+    "short": "ABD",
+    "country": "Brazil",
+    "field": "Design",
+    "focus": "Interior design fees, contracts and business practice",
+    "benefits": "Members can estimate project fees with a pricing app, use sample contracts and consult legal and accounting specialists.",
+    "eligibility": "Interior design or architecture graduates, interior design students and teachers can apply. Registration generally requires a Brazilian tax ID and proof of address.",
+    "url": "https://abd.org.br/associe-se",
+    "sources": [
+      "https://abd.org.br/associe-se",
+      "https://abd.org.br/beneficios"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Associação de Arquivistas de São Paulo",
+    "short": "ARQ-SP",
+    "country": "Brazil",
+    "field": "Archives",
+    "focus": "Archival training and technical publications in Brazil",
+    "benefits": "Members pay lower fees at events organized by the association and other groups in Brazil’s national network of archivists.",
+    "eligibility": "People who support the association’s work can join from anywhere in the world. Students need current proof of enrollment.",
+    "url": "https://arqsp.org.br/associe-se/",
+    "sources": [
+      "https://arqsp.org.br/associe-se/"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Astronomical Society of Southern Africa",
+    "short": "ASSA",
+    "country": "South Africa",
+    "field": "Science",
+    "focus": "Observing the southern sky",
+    "benefits": "Members who join from a distance receive the annual Sky Guide by mail.",
+    "eligibility": "Beginners, amateur observers and professional astronomers can join a local center. A separate membership is available for people who live far from one.",
+    "url": "https://assa.saao.ac.za/about/membership/",
+    "sources": [
+      "https://assa.saao.ac.za/about/membership/"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Australian Computer Society",
+    "short": "ACS",
+    "country": "Australia",
+    "field": "Technology",
+    "focus": "Software and information technology careers",
+    "benefits": "Members can take practice tests for technical qualifications and use workspaces in Sydney, Melbourne and Brisbane.",
+    "eligibility": "Technology professionals in Australia and abroad can join. All members must follow the society’s code of ethics.",
+    "url": "https://www.acs.org.au/join-acs.html",
+    "sources": [
+      "https://www.acs.org.au/join-acs.html"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Australian Institute of Physics",
+    "short": "AIP",
+    "country": "Australia",
+    "field": "Science",
+    "focus": "Physics research and teaching",
+    "benefits": "Paying members get lower rates at the AIP Congress and summer meetings.",
+    "eligibility": "Anyone interested in physics can join as an associate. Free online memberships are available to Australian university physics students and teachers working in Australian schools.",
+    "url": "https://www.aip.org.au/membership",
+    "sources": [
+      "https://www.aip.org.au/membership",
+      "https://www.aip.org.au/Benefits-and-Services"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Australian Society of Archivists",
+    "short": "ASA",
+    "country": "Australia",
+    "field": "Archives",
+    "focus": "Archival collections and professional training",
+    "benefits": "Members can find a mentor, use the jobs board and consult the handbook Keeping Archives 3 online.",
+    "eligibility": "Archivists, people in related professions and others who support the society’s aims can join.",
+    "url": "https://www.archivists.org.au/Web/Web/Membership/Memberships---Individual.aspx?hkey=54dc2adc-e8b2-41e7-8493-de6e4fa077cf",
+    "sources": [
+      "https://www.archivists.org.au/Web/Web/Membership/Memberships---Individual.aspx?hkey=54dc2adc-e8b2-41e7-8493-de6e4fa077cf"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "BCS, The Chartered Institute for IT",
+    "short": "BCS",
+    "country": "United Kingdom",
+    "field": "Technology",
+    "focus": "Computing careers and ethics",
+    "benefits": "Members get three courses a year, including one on ethics, plus talks and online workshops.",
+    "eligibility": "Individual membership is for technology professionals at any career stage.",
+    "url": "https://www.bcs.org/membership-and-registrations/become-a-member/",
+    "sources": [
+      "https://www.bcs.org/membership-and-registrations/become-a-member/",
+      "https://www.bcs.org/individual-membership-faqs/"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Canadian Artists’ Representation / Le Front des artistes canadiens",
+    "short": "CARFAC",
+    "country": "Canada",
+    "field": "Arts",
+    "focus": "Fees and rights for visual artists",
+    "benefits": "Artists can consult guides to copyright, taxes, fees and grants.",
+    "eligibility": "Professional visual artists can vote. Students and others interested in art can join as associates. Apply through your province or the national office for the territories.",
+    "url": "https://www.carfac.ca/en/join",
+    "sources": [
+      "https://www.carfac.ca/en/join",
+      "https://www.carfac.ca/en/membership-benefits",
+      "https://www.carfac.ca/en/who-can-join"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Design Institute of Australia",
+    "short": "DIA",
+    "country": "Australia",
+    "field": "Design",
+    "focus": "Design practice and professional accreditation",
+    "benefits": "General members get the institute’s practice guides and can attend its own online and in-person events at no extra charge.",
+    "eligibility": "General membership is open to anyone interested in Australian design. Professional accreditation has separate education and experience requirements.",
+    "url": "https://www.design.org.au/membership",
+    "sources": [
+      "https://www.design.org.au/membership"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Engage, the National Association for Gallery Education",
+    "short": "Engage",
+    "country": "United Kingdom",
+    "field": "Galleries",
+    "focus": "Teaching with art in galleries",
+    "benefits": "Members can use a library of teaching case studies and receive job, freelance and internship notices.",
+    "eligibility": "Artists, educators and students aged 18 or older can join from the UK or abroad.",
+    "url": "https://engage.org/membership/",
+    "sources": [
+      "https://engage.org/membership/",
+      "https://engage.org/membership/personal-membership/",
+      "https://engage.org/our-members/",
+      "https://engage.org/terms-and-conditions/"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Engineering New Zealand",
+    "short": "Engineering NZ",
+    "country": "New Zealand",
+    "field": "Engineering",
+    "focus": "Student membership in engineering and engineering geology",
+    "benefits": "Student members can join local events, volunteer and use technical guides.",
+    "eligibility": "Free student membership is for students in recognized engineering or engineering geology courses in New Zealand.",
+    "url": "https://www.engineeringnz.org/join-us/student/",
+    "sources": [
+      "https://www.engineeringnz.org/join-us/student/"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "European Mathematical Society",
+    "short": "EMS",
+    "country": "International",
+    "field": "Mathematics",
+    "focus": "Mathematics research and writing",
+    "benefits": "Members receive a quarterly digital magazine and a guide to writing mathematics in English.",
+    "eligibility": "Individuals can join with or without membership in a local society. Students through doctoral level get their first three years free.",
+    "url": "https://euromathsoc.org/individual-members",
+    "sources": [
+      "https://euromathsoc.org/individual-members"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Hong Kong Library Association",
+    "short": "HKLA",
+    "country": "Hong Kong SAR China",
+    "field": "Libraries",
+    "focus": "Library careers and information services",
+    "benefits": "Members receive job alerts, priority registration and free or reduced admission to association events.",
+    "eligibility": "Library staff and students in library or information studies can join. Formerly eligible members who leave Hong Kong can apply for corresponding membership.",
+    "url": "https://hkla.org/membership-application/",
+    "sources": [
+      "https://hkla.org/membership-application/",
+      "https://hkla.org/membership/membership-categories/",
+      "https://hkla.org/membership/benefits/"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Information Processing Society of Japan",
+    "short": "IPSJ",
+    "country": "Japan",
+    "field": "Technology",
+    "focus": "Computing research and software",
+    "benefits": "Members receive the monthly Japanese magazine Joho Shori and discounts on conferences and workshops.",
+    "eligibility": "Individuals can join as regular members. Student membership extends through doctoral study.",
+    "url": "https://www.ipsj.or.jp/english/joinipsj.html",
+    "sources": [
+      "https://www.ipsj.or.jp/english/joinipsj.html",
+      "https://www.ipsj.or.jp/english/faq/kaiinfaq_e.html"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Institution of Engineering and Technology",
+    "short": "IET",
+    "country": "United Kingdom",
+    "field": "Engineering",
+    "focus": "Engineering practice and professional qualifications",
+    "benefits": "Members can get advice on professional registration and apply for awards and scholarships.",
+    "eligibility": "Anyone interested in engineering can join as an associate. Students, apprentices, technicians and engineers have separate options.",
+    "url": "https://www.theiet.org/membership/become-a-member",
+    "sources": [
+      "https://www.theiet.org/membership/become-a-member"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "International Council of Museums",
+    "short": "ICOM",
+    "country": "International",
+    "field": "Museums",
+    "focus": "Museum ethics, collections and training",
+    "benefits": "Members can use museum standards and training materials and receive discounts at partner events.",
+    "eligibility": "Museum professionals, retirees, specialists working mainly for museums and museum studies students can apply through the committee where they live or the central office if there is no local committee.",
+    "url": "https://icom.museum/en/get-involved/become-a-member/",
+    "sources": [
+      "https://icom.museum/en/get-involved/become-a-member/"
+    ],
+    "resource_url": "https://icom.museum/",
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "International Council on Archives",
+    "short": "ICA",
+    "country": "International",
+    "field": "Archives",
+    "focus": "Digital preservation and care of archival collections",
+    "benefits": "Members pay reduced fees for courses in digital preservation and collection care and can read the journal Comma online.",
+    "eligibility": "Individuals can join in the standard or digital category. Students, retirees and people without paid work qualify for a reduced digital rate.",
+    "url": "https://www.ica.org/join-ica-and-connect-with-the-global-archives-community/",
+    "sources": [
+      "https://www.ica.org/join-ica-and-connect-with-the-global-archives-community/",
+      "https://www.ica.org/join-ica-and-connect-with-the-global-archives-community/become-an-ica-member/",
+      "https://www.ica.org/join-ica-and-connect-with-the-global-archives-community/become-an-ica-member/category-d/"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "International Federation of Library Associations and Institutions",
+    "short": "IFLA",
+    "country": "International",
+    "field": "Libraries",
+    "focus": "Library services, research and standards",
+    "benefits": "Individual affiliates can join one specialist group at no extra cost and receive discounts on publications and congress registration.",
+    "eligibility": "People who support the federation’s work can join. Separate rates cover qualifying students, recent library science graduates and people without paid work.",
+    "url": "https://www.ifla.org/individuals/",
+    "sources": [
+      "https://www.ifla.org/individuals/",
+      "https://www.ifla.org/membership-categories/"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "International Society for Music Education",
+    "short": "ISME",
+    "country": "International",
+    "field": "Arts",
+    "focus": "Teaching and studying music",
+    "benefits": "Members can read music education journals, attend specialist seminars and get discounts on events.",
+    "eligibility": "Anyone interested in music education can join, including teachers, researchers, performers and students.",
+    "url": "https://www.isme.org/membership",
+    "sources": [
+      "https://www.isme.org/membership",
+      "https://www.isme.org/about-us/faq"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Japan Graphic Designers Association",
+    "short": "JAGDA",
+    "country": "Japan",
+    "field": "Design",
+    "focus": "Graphic design, digital media and motion graphics",
+    "benefits": "Professional members can submit work for exhibitions and for the annual book Graphic Design in Japan.",
+    "eligibility": "Designers working in Japan or abroad can apply with professional or teaching experience in graphic design, or equivalent qualifications. Students can join Friends of JAGDA.",
+    "url": "https://www.jagda.or.jp/en/about/join/category/",
+    "sources": [
+      "https://www.jagda.or.jp/en/about/join/category/",
+      "https://www.jagda.or.jp/about/join/regular/"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Library Association of Singapore",
+    "short": "LAS",
+    "country": "Singapore",
+    "field": "Libraries",
+    "focus": "Library services and staff training",
+    "benefits": "Members get early registration and lower fees for selected courses and conferences and can apply for grants.",
+    "eligibility": "Qualified librarians, library workers and full-time library students can join. People outside the profession can apply as affiliates.",
+    "url": "https://las.org.sg/membership/",
+    "sources": [
+      "https://las.org.sg/membership/"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "London Mathematical Society",
+    "short": "LMS",
+    "country": "United Kingdom",
+    "field": "Mathematics",
+    "focus": "Mathematical research and publishing",
+    "benefits": "Members can read the society’s Bulletin, Journal and Proceedings online.",
+    "eligibility": "Students, researchers, teachers and anyone else interested in mathematics can apply.",
+    "url": "https://www.lms.ac.uk/membership/how-join",
+    "sources": [
+      "https://www.lms.ac.uk/membership/how-join",
+      "https://www.lms.ac.uk/membership/member-benefits"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Museums Aotearoa",
+    "short": "",
+    "country": "New Zealand",
+    "field": "Museums",
+    "focus": "Museum and gallery work in New Zealand",
+    "benefits": "Members can join professional discussions on Mīharo, attend private events and review findings from sector surveys.",
+    "eligibility": "Professionals based in New Zealand working in galleries, libraries, archives or museums can apply. The board approves applications.",
+    "url": "https://museumsaotearoa.org.nz/membership",
+    "sources": [
+      "https://museumsaotearoa.org.nz/membership",
+      "https://museumsaotearoa.org.nz/join"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Museums Association",
+    "short": "",
+    "country": "United Kingdom",
+    "field": "Museums",
+    "focus": "Museum careers and exhibition access",
+    "benefits": "Members can read Museums Journal online, take Museum Essentials courses and visit participating museums free of charge.",
+    "eligibility": "Museum workers, volunteers, trustees, students and people pursuing a museum career can join. International applicants can choose Essential or Full membership.",
+    "url": "https://www.museumsassociation.org/join/individual-membership/",
+    "sources": [
+      "https://www.museumsassociation.org/join/individual-membership/"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Public Galleries Association of Victoria",
+    "short": "PGAV",
+    "country": "Australia",
+    "field": "Galleries",
+    "focus": "Public galleries and curatorial work in Victoria",
+    "benefits": "Supporters receive research reports, invitations to meet curators and gallery directors, and discounts on training.",
+    "eligibility": "Individuals based anywhere in Australia can join as Supporters.",
+    "url": "https://pgav.org.au/Become-a-Supporter~730",
+    "sources": [
+      "https://pgav.org.au/Become-a-Supporter~730",
+      "https://pgav.org.au/Become-a-Member~729"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Royal Institute of British Architects",
+    "short": "RIBA",
+    "country": "United Kingdom",
+    "field": "Architecture",
+    "focus": "Architectural practice and professional standards",
+    "benefits": "Chartered members receive digital access to the RIBA Journal and can enter the institute’s UK regional and national awards.",
+    "eligibility": "Qualified architects in the UK and abroad can apply for chartered status. Students on recognized architecture courses and people in related professions have separate options.",
+    "url": "https://www.riba.org/work/join-us/",
+    "sources": [
+      "https://www.riba.org/work/join-us/",
+      "https://www.riba.org/work/join-us/riba-chartered-membership/",
+      "https://www.riba.org/work/member-benefits/chartered-member/"
+    ],
+    "resource_url": "https://www.riba.org/",
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Royal Photographic Society",
+    "short": "RPS",
+    "country": "United Kingdom",
+    "field": "Arts",
+    "focus": "Photography",
+    "benefits": "Members receive the society’s photography journal and newsletters.",
+    "eligibility": "Anyone can join, with separate options for people in the UK and abroad.",
+    "url": "https://rps.org/membership/join-the-rps/",
+    "sources": [
+      "https://rps.org/membership/join-the-rps/",
+      "https://rps.org/membership"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Royal Society of Chemistry",
+    "short": "RSC",
+    "country": "United Kingdom",
+    "field": "Science",
+    "focus": "Chemistry and its applications",
+    "benefits": "Affiliates can read Chemistry World, use the online library and get career advice.",
+    "eligibility": "Anyone interested in chemistry can apply for affiliate membership, including people outside the UK. Applicants need a reference from someone who knows them personally.",
+    "url": "https://www.rsc.org/membership/membership-categories/affiliate-member",
+    "sources": [
+      "https://www.rsc.org/membership/membership-categories/affiliate-member"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Sociedade Brasileira de Matemática",
+    "short": "SBM",
+    "country": "Brazil",
+    "field": "Mathematics",
+    "focus": "Mathematics teaching and research",
+    "benefits": "Full members get a digital teaching journal and discounts on books, courses and events.",
+    "eligibility": "Full membership requires a degree in mathematics or a related field. University students and mathematics Olympiad prizewinners can join in a separate category.",
+    "url": "https://sbm.org.br/como-se-associar/",
+    "sources": [
+      "https://sbm.org.br/como-se-associar/",
+      "https://sbm.org.br/associacao/"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Society for Design Administration",
+    "short": "SDA",
+    "country": "United States",
+    "field": "Architecture",
+    "focus": "Running architecture, engineering and construction firms",
+    "benefits": "Members can compare their firm’s performance with industry data, consult other office managers and search job listings.",
+    "eligibility": "People who manage design firms or work in administration can join. Consultants, suppliers and full-time students in related programs have separate options. You can join without a local chapter.",
+    "url": "https://www.sdanational.org/membership",
+    "sources": [
+      "https://www.sdanational.org/membership",
+      "https://www.sdanational.org/page/349"
+    ],
+    "resource_url": "https://www.sdanational.org/",
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "South African Institute of Architects",
+    "short": "SAIA",
+    "country": "South Africa",
+    "field": "Architecture",
+    "focus": "Architectural practice in South Africa",
+    "benefits": "Regional institutes represent members locally. In Gauteng, members can attend professional workshops and receive monthly job listings.",
+    "eligibility": "Architects and candidates apply through regional institutes. Some regions also offer student and teaching memberships.",
+    "url": "https://saia.glueup.com/org/saia/memberships/individual/",
+    "sources": [
+      "https://saia.glueup.com/org/saia/memberships/individual/",
+      "https://www.saia.org.za/join-saia",
+      "https://www.gifa.org.za/whyjoin"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "South African Institute of Electrical Engineers",
+    "short": "SAIEE",
+    "country": "South Africa",
+    "field": "Engineering",
+    "focus": "Electrical engineering and electronics",
+    "benefits": "Members can find mentors and read the Africa Research Journal.",
+    "eligibility": "Engineers, technologists, technicians and artisans can join. Students must complete one year of electrical engineering at a university or university of technology.",
+    "url": "https://saiee.org.za/joining-saiee",
+    "sources": [
+      "https://saiee.org.za/joining-saiee",
+      "https://saiee.org.za/saiee-membership-grades-and-types",
+      "https://saiee.org.za/students"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "South African Museums Association",
+    "short": "SAMA",
+    "country": "South Africa",
+    "field": "Museums",
+    "focus": "Museum careers and regional training",
+    "benefits": "Members receive museum job notices and lower fees at national conferences and regional workshops.",
+    "eligibility": "People with an interest in museum work can apply. Volunteers, students and retirees qualify for a reduced rate.",
+    "url": "https://samuseums.co.za/join-sama/",
+    "sources": [
+      "https://samuseums.co.za/join-sama/",
+      "https://samuseums.co.za/wp-content/uploads/2023/08/sama-constitution-10-february-2021.pdf",
+      "https://samuseums.co.za/wp-content/uploads/2026/01/SAMA-Membership-Form2026.pdf"
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "name": "Urban Association",
+    "short": "جمعية العمران",
+    "country": "Saudi Arabia",
+    "field": "Architecture",
+    "focus": "Urban planning, architecture and landscape design",
+    "benefits": "Members can join association activities and consult its documents. Full members can also vote at general meetings.",
+    "eligibility": "Full members must be Saudi citizens aged 18 or older. People of any nationality interested in urban development who do not meet the full membership rules can join as participating members.",
+    "url": "https://alomranassociation.org/",
+    "sources": [
+      "https://alomranassociation.org/members/?type=1",
+      "https://alomranassociation.org/",
+      "https://alomranassociation.org/members/?type=0",
+      "https://alomranassociation.org/about"
+    ],
+    "last_checked": "2026-12-30"
+  }
+]

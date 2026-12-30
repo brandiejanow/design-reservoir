@@ -9,10 +9,14 @@ The repository is the source of truth. The human-readable master table lives in 
 ## Reading the resource counts
 
 <!-- counts:start -->
-**712 searchable records**: 629 resources and 83 recurring design weeks. 437 current or forthcoming events and 97 calls for submissions.
+**751 searchable records**: 668 resources and 83 recurring design weeks. The directory includes 44 memberships. 437 current or forthcoming events and 99 calls for submissions.
 <!-- counts:end -->
 
-The homepage combines the master resource and recurring design-week datasets. Counts are calculated from the current CSV files; the generated browse manifest records the totals for the static reference pages. Counts refer to separate collections and are not evidence of readership or institutional use.
+The homepage combines resources, memberships and recurring design weeks. An association already in the directory counts once. Counts come from the current data files; the generated browse manifest records the totals for the static reference pages. Counts refer to separate collections and are not evidence of readership or institutional use.
+
+## Memberships
+
+[Memberships](memberships/) lists professional associations that individuals can join. The location filter refers to the organization. Check the italic line for applicant requirements. Use [data/memberships.json](data/memberships.json) for the subject, benefits, eligibility, official membership link, sources and date checked. Include `resource_url` when the organization already has an entry in the master CSV. Use the same URL as that entry to keep it searchable once. Check both student and international options before adding a group.
 
 ## Calendar, design weeks, and monthly research notes
 
@@ -107,6 +111,7 @@ Design Reservoir is an academic-facing knowledge resource spanning **futures / f
 - [`data/design-atlas.csv`](data/design-atlas.csv): the design-discipline Design Atlas
 - [`data/design-weeks.csv`](data/design-weeks.csv): separate Design Weeks dataset
 - [`data/events.csv`](data/events.csv): dated listings. Give standalone calls a clear deadline or application title. Keep conference dates separate.
+- In each call, put the applicant requirements in `eligibility` and list the official pages in `eligibility_sources`. Use `scope` to distinguish confirmed international invitations (`worldwide`), limits on location or affiliation (`restricted`), and unconfirmed country rules (`unspecified`). Never infer citizenship from the venue. Use `submission` for shorter instructions when the description repeats these terms. Keep the original deadline with each past call.
 - [`data/call-details.json`](data/call-details.json): the subject of each call and what selection means, matched by exact listing name. Check the organizer’s terms before describing a publication or payment.
 - [`data/editorial-review.csv`](data/editorial-review.csv): excluded or retired entries and explicit reasons
 - [`data/link-audit-latest.json`](data/link-audit-latest.json): last committed URL audit snapshot; current reports are in the GitHub Actions artifacts

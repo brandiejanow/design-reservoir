@@ -42,12 +42,21 @@ export function sourceLink(r) {
 export function formatDate(d) {
   return new Date(d+"T12:00:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric",timeZone:"UTC"});
 }
+export function eligibilityText(r, past = false) {
+  const rules = r.eligibility || "";
+  const location = r.scope === "unspecified" || !rules || !r.scope
+    ? (past ? "Citizenship and residency rules were unconfirmed." : "Check with the organizer about citizenship and residency.")
+    : "";
+  return [rules, location].filter(Boolean).join(" ");
+}
 export function callEntry(r) {
   const dates=r.start_date!==r.end_date?`<span>Opens ${formatDate(r.start_date)}</span>`:"";
   const focus=r.focus?`<p class="call-focus"><span>Focus</span>${esc(r.focus)}</p>`:"";
   const outcome=r.outcome?`<div class="call-outcome"><h4>What happens if selected</h4><p>${esc(r.outcome)}</p></div>`:"";
   return `<article class="call-entry">
-    <div><p class="call-due">Due <time datetime="${esc(r.end_date)}">${formatDate(r.end_date)}</time>${dates}</p><h3>${sourceLink(r)}</h3></div>
-    <div>${focus}${outcome}<details><summary>Submission details</summary><p>${esc(r.description)}</p></details></div>
+    <div><p class="call-due">Due <time datetime="${esc(r.end_date)}">${formatDate(r.end_date)}</time>${dates}</p><h3>${sourceLink(r.submission_url ? {...r,url:r.submission_url} : r)}</h3></div>
+    <div>${focus}${outcome}<details><summary>Submission details</summary>
+      <p class="eligibility"><em><b>Who can apply</b> · ${esc(eligibilityText(r))}</em></p>
+      <p>${esc(r.submission || r.description)}</p></details></div>
   </article>`;
 }

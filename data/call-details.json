@@ -2,486 +2,1041 @@
   {
     "name": "COLCA 2027: Research Contribution Submission Deadline",
     "focus": "Disputes over land, climate and environmental justice in Latin America",
-    "outcome": "The COLCA committee considers papers, posters, audiovisual presentations and group sessions for its April congress in Panama City."
+    "outcome": "The COLCA committee considers papers, posters, audiovisual presentations and group sessions for its April congress in Panama City.",
+    "eligibility": "The congress invites researchers, students, professionals, community groups and social organizations from across Latin America.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://colcavipanama.com/"
+    ]
   },
   {
     "name": "EMERGE 2027: Product Design Research Paper Deadline",
     "focus": "Product design in a changing world",
-    "outcome": "Reviewers select full papers and posters for presentation at IIT Bombay in Mumbai. Only full papers enter the published conference proceedings."
+    "outcome": "Reviewers select full papers and posters for presentation at IIT Bombay in Mumbai. Only full papers enter the published conference proceedings.",
+    "eligibility": "Product design researchers, educators, students and professionals can submit. Presenters under 35 qualify for a registration waiver and may receive travel support.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://emergeconf.org/",
+      "https://emergeconf.org/submissions"
+    ]
   },
   {
     "name": "ICAnD 2027: Abstract Submission Deadline",
     "focus": "What designers can learn from nature, craft and technology",
-    "outcome": "The Egypt-Japan University of Science and Technology selects talks and posters. It publishes accepted paper summaries in a conference book, with separate journal review for selected full papers."
+    "outcome": "The Egypt-Japan University of Science and Technology selects talks and posters. It publishes accepted paper summaries in a conference book, with separate journal review for selected full papers.",
+    "eligibility": "Academics, researchers, graduate students and professionals in Egypt and abroad can submit. Only the separate student competition requires enrollment at an Egyptian university.",
+    "scope": "worldwide",
+    "eligibility_sources": [
+      "https://icand.ejust.edu.eg/"
+    ]
   },
   {
     "name": "ICP Conference 2027 on SolarEV City: Paper Deadline",
     "focus": "Solar power and electric vehicles in cities",
-    "outcome": "Tohoku University’s conference committee assigns talks and posters in Sendai. It may recommend papers to Sustainable Cities and Society for independent review."
+    "outcome": "Tohoku University’s conference committee assigns talks and posters in Sendai. It may recommend papers to Sustainable Cities and Society for independent review.",
+    "eligibility": "Researchers and professionals in energy, transportation, planning or public policy can submit original papers in English.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://icp.kankyo.tohoku.ac.jp/icp2027/"
+    ]
   },
   {
     "name": "IDCIII 2027: Abstract Submission Deadline",
     "focus": "Local culture, digital tools and design education",
-    "outcome": "YunTech’s Graduate School of Creative Design considers abstracts for its March symposium in Taiwan."
+    "outcome": "YunTech’s Graduate School of Creative Design considers abstracts for its March symposium in Taiwan.",
+    "eligibility": "Students and professionals in Taiwan and abroad can submit research in one of the six design fields.",
+    "scope": "worldwide",
+    "eligibility_sources": [
+      "https://2027yuntechcd.wixsite.com/wixsite",
+      "https://2027yuntechcd.wixsite.com/wixsite/%E6%8A%95%E7%A8%BF%E8%B3%87%E8%A8%8A"
+    ]
   },
   {
     "name": "Ming Chuan University: Innovating the Future × Sustainable Design manuscript deadline",
     "focus": "AI in product design, visual communication and architecture",
-    "outcome": "Ming Chuan University’s design reviewers select papers for in-person presentation at its Taoyuan campus."
+    "outcome": "Ming Chuan University’s design reviewers select papers for in-person presentation at its Taoyuan campus.",
+    "eligibility": "Design faculty, graduate students and professionals in related fields can submit. Authors must present in person in Taoyuan.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://sdsymposia.mcu.edu.tw/zh-hant/node/1398"
+    ]
   },
   {
     "name": "Trans-housing: Undergraduate and Master's Thesis Application Deadline",
     "focus": "How people build and adapt their own homes in Chile",
-    "outcome": "Selected students develop their 2027 theses with the Trans-housing research team from the University of Chile and the University of Concepción."
+    "outcome": "Selected students develop their 2027 theses with the Trans-housing research team from the University of Chile and the University of Concepción.",
+    "eligibility": "Undergraduate and master’s students planning a 2027 thesis on housing in Chile can apply. Fields include architecture, design, geography, urban studies, the humanities and social sciences.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.laburba.cl/post/convocatoria-tesistas-de-pregrado-y-mag%C3%ADster-proyecto-trans-housing"
+    ]
   },
   {
     "name": "YSS-EFMA 2027: Abstract Submission Deadline",
     "focus": "Materials for solar cells and electronics, from discovery to disposal",
-    "outcome": "The symposium committee assigns each eligible submission a talk or poster at the University of Queensland in Brisbane."
+    "outcome": "The symposium committee assigns each eligible submission a talk or poster at the University of Queensland in Brisbane.",
+    "eligibility": "Students and researchers in the early or middle stages of their careers can propose a talk or poster.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.yssefma.com/",
+      "https://www.yssefma.com/call-for-abstracts/"
+    ]
   },
   {
     "name": "AfriCHI 2027: Workshop Proposal Deadline",
     "focus": "How people in Africa use and design digital technology",
-    "outcome": "Selected organizers lead workshops at the University of Lagos. AfriCHI publishes accepted proposals in its proceedings through the ACM Digital Library."
+    "outcome": "Selected organizers lead workshops at the University of Lagos. AfriCHI publishes accepted proposals in its proceedings through the ACM Digital Library.",
+    "eligibility": "Researchers, teachers, designers, industry and government staff, and community groups can apply. Proposals must address African perspectives and at least one organizer must attend in Lagos.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://2027.africhi.africa/tracks/workshops"
+    ]
   },
   {
     "name": "Goldsmiths' Fair 2027 Intervention: Expression of Interest Deadline",
     "focus": "Interactive metalwork in a historic London building",
-    "outcome": "Goldsmiths’ Fair pays shortlisted teams to develop proposals. The final commission is a 14-day public installation at Goldsmiths’ Hall in London."
+    "outcome": "Goldsmiths’ Fair pays each shortlisted maker or team £500 to develop a proposal. The final commission is a 14-day public installation at Goldsmiths’ Hall in London.",
+    "eligibility": "Designers and makers can apply individually or as a team to create an interactive installation for Goldsmiths’ Hall in London.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.goldsmithsfair.co.uk/goldsmiths-fair-2027-intervention-open-call/"
+    ]
   },
   {
     "name": "Retail and Branded Spaces 2027: Paper Submission Deadline",
     "focus": "How AI changes the experience of shopping",
-    "outcome": "Authors present selected work at TU Dublin or online. Each ten-minute presentation has another ten minutes for discussion."
+    "outcome": "Authors present selected work at TU Dublin or online. Each ten-minute presentation has another ten minutes for discussion.",
+    "eligibility": "Researchers and professionals in design, management, marketing, the humanities or social sciences can submit work that examines design.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.tudublin.ie/explore/conferences/designing-retail-and-service-futures-colloquium/call-for-papers/"
+    ]
   },
   {
     "name": "Clemson DIA-LOGUE 2027: Interactive Design Abstract Deadline",
     "focus": "How people interact with technology in buildings and public spaces",
-    "outcome": "Clemson University’s doctoral program in design and the built environment reviews anonymous abstracts for presentations at its DIA-LOGUE symposium."
+    "outcome": "Clemson University’s doctoral program in design and the built environment reviews anonymous abstracts for presentations at its DIA-LOGUE symposium.",
+    "eligibility": "Authors studying how people interact with technology and the built environment can submit research, theory, historical studies or design projects.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.clemson.edu/caac/academics/architecture/programs/phd-dbe/symposium/"
+    ]
   },
   {
     "name": "ACSF 16 Kyoto: Proposal Deadline",
     "focus": "How architecture connects cultural traditions, ritual and the natural world",
-    "outcome": "The Architecture, Culture, and Spirituality Forum selects papers, projects and workshops for its June symposium with Kyoto University."
+    "outcome": "The Architecture, Culture, and Spirituality Forum selects papers, projects and workshops for its June symposium with Kyoto University.",
+    "eligibility": "Authors, project teams and workshop leaders can propose work on architecture, culture and spirituality. Presenters must register for the symposium in Kyoto.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://acsforum.org/symposium/acsf-16-kyoto/"
+    ]
   },
   {
     "name": "Instituto de Estudios Imaginativos 2027: Application Deadline",
     "focus": "Imagination as a way to study art, science and culture",
-    "outcome": "Museo Tamayo and the Institute Art Gender Nature select participants for in-person sessions in Mexico City from February through July."
+    "outcome": "Museo Tamayo and the Institute Art Gender Nature select participants for in-person sessions in Mexico City from February through July.",
+    "eligibility": "Anyone interested in art, science and culture can apply without prior experience. Participants must attend at least 80% of sessions in Mexico City, including weekends.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://museotamayo.org/agenda/instituto-de-estudios-imaginativos-2027"
+    ]
   },
   {
     "name": "RIXARCH 2027: Abstract Deadline",
     "focus": "How architects develop, test and teach design ideas",
-    "outcome": "RISEBA considers abstracts for presentations at its architecture conference in Riga, Latvia."
+    "outcome": "RISEBA considers abstracts for presentations at its architecture conference in Riga, Latvia.",
+    "eligibility": "Architects, researchers and educators can submit studies, experiments or accounts of their own projects.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://rixarch.riseba.eu/"
+    ]
   },
   {
     "name": "CLADE 2027: Presenter Submission Deadline",
     "focus": "Stage design, performance and technology in Latin America",
-    "outcome": "The CLADE organizers select presentations for their April conference in Florianópolis, Brazil."
+    "outcome": "The CLADE organizers select presentations for their April conference in Florianópolis, Brazil.",
+    "eligibility": "The conference welcomes authors from Argentina, Brazil and other countries who work in stage design.",
+    "scope": "worldwide",
+    "eligibility_sources": [
+      "https://congresolatdiscenico.com/",
+      "https://congresolatdiscenico.com/docs/instructivo-presentacion-ponencias.pdf"
+    ],
+    "submission": "Submit unpublished work as an individual or in a group of up to three. Include an abstract in both Spanish and Portuguese. Presenter fees vary."
   },
   {
     "name": "IEEE ISEC 2027: Full and Work-in-Progress Paper Deadline",
     "focus": "Teaching science, technology, engineering, arts and math together",
-    "outcome": "Authors present accepted papers at the IEEE conference in Baltimore or online. IEEE includes them in the proceedings and submits them for possible inclusion in IEEE Xplore."
+    "outcome": "Authors present accepted papers at the IEEE conference in Baltimore or online. IEEE includes them in the proceedings and submits them for possible inclusion in IEEE Xplore.",
+    "eligibility": "Educators and researchers can submit original studies or classroom experiences in teaching science, technology, engineering and math together.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://ewh.ieee.org/conf/stem/author.html"
+    ]
   },
   {
     "name": "Learn X Design 2027: Extended Submission Deadline",
     "focus": "How design teachers work across cultures and disciplines",
-    "outcome": "At least one author must present in person in Istanbul. The Design Research Society publishes qualifying contributions in the conference proceedings and its digital library."
+    "outcome": "At least one author must present in person in Istanbul. The Design Research Society publishes qualifying contributions in the conference proceedings and its digital library.",
+    "eligibility": "Independent researchers and authors affiliated with universities or professional organizations can submit. At least one author must present in person in Istanbul for publication.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.learnxdesign2027.com/submissions"
+    ]
   },
   {
     "name": "ACM DIS 2027: Paper and Pictorial Title and Abstract Deadline",
     "focus": "How people use their senses to interact with technology",
-    "outcome": "Authors register a title and summary for the Stockholm conference. Reviewers assess the full paper or visual study due January 18."
+    "outcome": "Authors register a title and summary for the Stockholm conference. Reviewers assess the full paper or visual study due January 18.",
+    "eligibility": "Researchers and designers can enter a paper or a visual study of how people interact with technology. This first step requires a title and abstract.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://dis.acm.org/2027/contributing/",
+      "https://dis.acm.org/2027/call-for-papers/",
+      "https://dis.acm.org/2027/pictorials/"
+    ]
   },
   {
     "name": "RCH 2027: Climate-Resilient Cultural Heritage Pre-Proposal Deadline",
     "focus": "Protecting cultural heritage from climate damage",
-    "outcome": "The European Partnership for Resilient Cultural Heritage reviews initial funding requests. Teams that advance submit a full proposal by June 16."
+    "outcome": "The European Partnership for Resilient Cultural Heritage reviews initial funding requests. Teams that advance submit a full proposal by June 16.",
+    "eligibility": "At least three independent partners from three of the 30 participating countries must qualify through different funding agencies. Up to seven partners can seek funding, with at most two per country.",
+    "scope": "restricted",
+    "eligibility_sources": [
+      "https://www.heritageresearch-hub.eu/call/rch-2027-call/",
+      "https://www.heritageresearch-hub.eu/app/uploads/2026/12/RCH_JTC_2027_Call_Text_V2-actualisee-15.12.2-026.pdf#page=22",
+      "https://www.heritageresearch-hub.eu/app/uploads/2026/12/RCH_JTC_2027_Call_Text_V2-actualisee-15.12.2-026.pdf#page=8"
+    ]
   },
   {
     "name": "EKSIG 2027: Full Paper and Practice-Based Contribution Deadline",
     "focus": "Craft skills, human judgment and AI in design",
-    "outcome": "Tongji University hosts the conference in Shanghai. The Design Research Society publishes accepted papers in its digital library once authors register and submit final versions."
+    "outcome": "Tongji University hosts the conference in Shanghai. The Design Research Society publishes accepted papers in its digital library once authors register and submit final versions.",
+    "eligibility": "Researchers, doctoral students, educators, designers, artists and technology specialists can submit.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://eksig2027.thedrs.org/"
+    ]
   },
   {
     "name": "Dutch L'Oréal-UNESCO For Women in Science Fellowships 2027: Application Window",
     "focus": "Research time for women working in science and engineering",
-    "outcome": "Two researchers based in the Netherlands receive five-month residencies at the Netherlands Institute for Advanced Study in Amsterdam."
+    "outcome": "Two researchers based in the Netherlands receive five-month residencies at the Netherlands Institute for Advanced Study in Amsterdam.",
+    "eligibility": "Women in science, technology, engineering or math must hold a position at a Dutch university or research institute. They must have earned their PhD 3 to 10 years ago, with adjustments for caregiving.",
+    "scope": "restricted",
+    "eligibility_sources": [
+      "https://unesco.nl/publicatie/het-loreal-unesco-women-in-science-programma"
+    ],
+    "submission": "Submit a project proposal, two recommendations and a résumé of up to three pages, including publications. The two five-month fellowships take place in Amsterdam."
   },
   {
     "name": "EDRA58: Proposal Submission Deadline",
     "focus": "How the places people use affect daily life",
-    "outcome": "The Environmental Design Research Association selects talks, posters, group sessions and digital work for its in-person conference in Miami."
+    "outcome": "The Environmental Design Research Association selects talks, posters, group sessions and digital work for its in-person conference in Miami.",
+    "eligibility": "Researchers, educators, design professionals, students, policymakers and community partners can submit. Presenters must register and attend in Miami.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.edra.org/edra58",
+      "https://www.edra.org/edra58-call-for-proposals"
+    ]
   },
   {
     "name": "ERQ 2027, panel 39: Ethnography meets participatory design in «reworlding» (abstract deadline)",
     "focus": "How communities help investigate and address environmental change",
-    "outcome": "The organizers of panel 39 consider contributions for discussion at the University of Milano-Bicocca in Milan."
+    "outcome": "The organizers of panel 39 consider contributions for discussion at the University of Milano-Bicocca in Milan.",
+    "eligibility": "Researchers who study everyday life and design with communities can submit a paper proposal in English for panel 39.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://erq-conference.soc.unitn.it/2026/11/07/39-ethnography-meets-participatory-design-in-reworlding/",
+      "https://erq-conference.soc.unitn.it/call-for-contributions/"
+    ]
   },
   {
     "name": "Global Futures of Work: Reimagining Labor and Life Proposal Deadline",
     "focus": "How AI and automation could change paid work and creative life",
-    "outcome": "The University of Oregon selects talks for its conference in Eugene. Selected off-campus participants receive $500 toward travel."
+    "outcome": "The University of Oregon selects talks for its conference in Eugene. Selected off-campus participants receive $500 toward travel.",
+    "eligibility": "Faculty, graduate students, independent scholars, artists, cultural producers and professionals from across disciplines and regions can submit.",
+    "scope": "worldwide",
+    "eligibility_sources": [
+      "https://global.uoregon.edu/research/global-futures-work-reimagining-labor-and-life"
+    ]
   },
   {
     "name": "ICASEMA 2027: Abstract Submission Deadline",
     "focus": "Architecture, engineering and mathematics in research and teaching",
-    "outcome": "International Balkan University hosts talks and student posters in Skopje. It plans to publish accepted papers that authors present at the conference."
+    "outcome": "International Balkan University hosts talks and student posters in Skopje. It plans to publish accepted papers that authors present at the conference.",
+    "eligibility": "Researchers, educators, professionals and students can apply. The poster option is for undergraduate, master’s and doctoral students. Presenters must attend in Skopje.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://ibu.edu.mk/events/icasema-2027-the-6th-international-conference-of-applied-sciences-1osfsbd",
+      "https://icasema.ibu.edu.mk/call-for-papers"
+    ]
   },
   {
     "name": "SID Annual Conference 2027: Contribution Deadline",
     "focus": "How designers work across fields and organizations",
-    "outcome": "The Italian Design Society reviews papers and poster proposals for its Bologna conference. It plans to publish the proceedings in December 2027."
+    "outcome": "The Italian Design Society reviews papers and poster proposals for its Bologna conference. It plans to publish the proceedings in December 2027.",
+    "eligibility": "Italian and international academics can submit research projects. The separate short paper and poster option for new ideas is limited to people under 35.",
+    "scope": "worldwide",
+    "eligibility_sources": [
+      "https://www.societaitalianadesign.it/en/events-communications/call-for-papers-sid-annual-conference-2027-design-intersections/",
+      "https://www.societaitalianadesign.it/wp-content/uploads/2026/11/Design-Intersections_unibo_call_eng.pdf#page=6"
+    ]
   },
   {
     "name": "VI Foro de la Red de Investigadores en Diseño 2027: Presentation Deadline",
     "focus": "Methods and findings from design research in progress",
-    "outcome": "Universidad de Palermo selects members of its research network to give short presentations at the online forum in February."
+    "outcome": "Universidad de Palermo selects members of its research network to give short presentations at the online forum in February.",
+    "eligibility": "The university invites members of its design research network. Other researchers and teachers should confirm eligibility before submitting.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.palermo.edu/dyc/red_investigacion/convocatoria.html",
+      "https://www.palermo.edu/dyc/avancesdc/"
+    ]
   },
   {
     "name": "Speculative Futures of AI: Abstract Submission Deadline",
     "focus": "How fiction and design help people imagine futures with AI",
-    "outcome": "The University of Oslo and SINTEF Digital host presentations in Oslo and online. They share selected abstracts publicly and keep recordings private unless presenters request release."
+    "outcome": "The University of Oslo and SINTEF Digital host presentations in Oslo and online. They share selected abstracts publicly and keep recordings private unless presenters request release.",
+    "eligibility": "Scholars, artists, scientists, technology specialists and others who work with AI can present in Oslo or online.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.hf.uio.no/imk/english/research/projects/humanities-hub-for-the-reimagination-of-ai/news/call-for-papers-sfai.html"
+    ]
   },
   {
     "name": "14vo. Foro Internacional del Conocimiento: Abstract Deadline",
     "focus": "Architecture, urban planning and design research",
-    "outcome": "The architecture faculty at Universidad Autónoma de Nuevo León selects presentations for its free online forum."
+    "outcome": "The architecture faculty at Universidad Autónoma de Nuevo León selects presentations for its free online forum.",
+    "eligibility": "Researchers, academic teams, teachers, students, graduates and others interested in architecture, planning or design can participate from Mexico and abroad.",
+    "scope": "worldwide",
+    "eligibility_sources": [
+      "https://arquitectura.uanl.mx/foro-internacional-del-conocimiento/"
+    ]
   },
   {
     "name": "ACM DIS 2027: Full Paper and Pictorial Deadline",
     "focus": "How people use their senses to interact with technology",
-    "outcome": "Authors present accepted papers and visual studies at the Stockholm conference. ACM publishes both formats in its digital library."
+    "outcome": "Authors present accepted papers and visual studies at the Stockholm conference. ACM publishes both formats in its digital library.",
+    "eligibility": "Researchers and designers who registered a title and abstract by January 11 can submit a full paper or visual study. Authors of full papers may present online.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://dis.acm.org/2027/contributing/",
+      "https://dis.acm.org/2027/call-for-papers/",
+      "https://dis.acm.org/2027/pictorials/"
+    ]
   },
   {
     "name": "ACM Creativity & Cognition 2027: Phase I Abstract Deadline",
     "focus": "The hidden work, memories and skills behind creative projects",
-    "outcome": "Authors and artists register summaries for the online Creativity & Cognition conference. The next step is a full submission by January 25."
+    "outcome": "Authors and artists register summaries for the online Creativity & Cognition conference. The next step is a full submission by January 25.",
+    "eligibility": "Researchers, designers and artists can submit summaries of papers, visual studies or artworks. At least one author of each accepted work must register and present online.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://cc.acm.org/2027/",
+      "https://cc.acm.org/2027/submit/papers/",
+      "https://cc.acm.org/2027/submit/pictorials/",
+      "https://cc.acm.org/2027/submit/artworks/"
+    ]
   },
   {
     "name": "SIGGRAPH 2027: Art Papers Submission Deadline",
     "focus": "How artists use computers to make and study art",
-    "outcome": "Authors present accepted work in Anaheim. ACM publishes the papers in a special journal issue and archives them in the ACM Digital Library."
+    "outcome": "Authors present accepted work in Anaheim. ACM publishes the papers in a special journal issue and archives them in the ACM Digital Library.",
+    "eligibility": "Artists, designers, engineers, scientists, architects, craftspeople and educators exploring art and technology can submit.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://s2027.siggraph.org/program/art-papers/"
+    ]
   },
   {
     "name": "ITESO Sixth Habitat and Sustainability Congress: Poster Design Deadline",
     "focus": "Poster design about environmental justice and changing cities",
-    "outcome": "ITESO exhibits selected posters in its university library in Mexico from April 7 to 9."
+    "outcome": "ITESO exhibits selected posters in its university library in Mexico from April 7 to 9.",
+    "eligibility": "Designers anywhere in the world can enter up to four original, unpublished posters.",
+    "scope": "worldwide",
+    "eligibility_sources": [
+      "https://congreso-sustentabilidad.iteso.mx/web/general/detalle?group_id=22661716"
+    ]
   },
   {
     "name": "OCAD U Teaching Expo 150 — Proposal Deadline",
     "focus": "New ways to teach art and design in Canadian colleges and universities",
-    "outcome": "OCAD University selects talks, demonstrations and examples of classroom work for its teaching conference in Toronto."
+    "outcome": "OCAD University selects talks, demonstrations and examples of classroom work for its teaching conference in Toronto.",
+    "eligibility": "Faculty, instructors, researchers, teaching assistants and staff supporting art or design education at Canadian colleges and universities can submit.",
+    "scope": "restricted",
+    "eligibility_sources": [
+      "https://www.ocadu.ca/events-and-exhibitions/ocad-u-teaching-expo-150"
+    ]
   },
   {
     "name": "Canadian Design Workshop 4: Proposal Deadline",
     "focus": "How engineering students learn to design together",
-    "outcome": "Selected contributors join the workshop in Waterloo or Saskatoon. Authors keep the option to publish elsewhere because the workshop issues no proceedings."
+    "outcome": "Selected contributors join the workshop in Waterloo or Saskatoon. Authors keep the option to publish elsewhere because the workshop issues no proceedings.",
+    "eligibility": "Educators and researchers from any discipline can contribute to engineering design education. Choose Waterloo or Saskatoon for in-person participation.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://uwaterloo.ca/canadian-design-workshop/call-proposals"
+    ]
   },
   {
     "name": "ENSUS 2027: Research Submission Deadline",
     "focus": "Materials, energy use and waste in products and buildings",
-    "outcome": "The Federal University of Santa Catarina offers conference presentations in Florianópolis or by recorded video. ENSUS publishes accepted research in its online proceedings."
+    "outcome": "The Federal University of Santa Catarina offers conference presentations in Florianópolis or by recorded video. ENSUS publishes accepted research in its online proceedings.",
+    "eligibility": "Researchers and undergraduate students can submit sustainability studies in Portuguese, Spanish or English.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://ensus2027.paginas.ufsc.br/cronograma/",
+      "https://ensus2027.paginas.ufsc.br/submissao-e-templates/"
+    ]
   },
   {
     "name": "MAI-Tagung 2027: Proposal Deadline",
     "focus": "Reliable AI and accessible digital services for museums",
-    "outcome": "The LVR museum team considers proposals for presentations at the Haus der Geschichte in Bonn, Germany."
+    "outcome": "The LVR museum team considers proposals for presentations at the Haus der Geschichte in Bonn, Germany.",
+    "eligibility": "People working on digital projects in museums can propose talks or workshops.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.lvr.de/kultur/beratung/museumsberatung/mai-tagung/index-1.html"
+    ]
   },
   {
     "name": "RGD Design Educators Conference 2027: Abstract Deadline",
     "focus": "Experiments in teaching graphic design",
-    "outcome": "Selected educators give a 20-minute talk or lead a one-hour workshop at the British Columbia Institute of Technology in Vancouver."
+    "outcome": "Selected educators give a 20-minute talk or lead a one-hour workshop at the British Columbia Institute of Technology in Vancouver.",
+    "eligibility": "Design educators can propose talks or hands-on workshops. Presenters cover their own travel and lodging in Vancouver.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://rgd.ca/articles/call-for-abstracts-design-educators-conference-2027"
+    ]
   },
   {
     "name": "ACM Creativity & Cognition 2027: Phase I Full Submission Deadline",
     "focus": "The hidden work, memories and skills behind creative projects",
-    "outcome": "ACM publishes accepted papers and visual studies in its digital library. A jury selects artworks for an exhibition at the online conference."
+    "outcome": "ACM publishes accepted papers and visual studies in its digital library. A jury selects artworks for an exhibition at the online conference.",
+    "eligibility": "Researchers, designers and artists who submitted their initial abstract by January 19 can complete their submission.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://cc.acm.org/2027/",
+      "https://www.cc.acm.org/2027/",
+      "https://cc.acm.org/2027/organizers/timeline/"
+    ]
   },
   {
     "name": "Futures Conference 2027: Paper and Workshop Abstract Deadline",
     "focus": "How people study possible futures and use that knowledge in decisions",
-    "outcome": "The conference’s scientific board selects presentations and workshops for the University of Turku meeting in Finland."
+    "outcome": "The conference’s scientific board selects presentations and workshops for the University of Turku meeting in Finland.",
+    "eligibility": "Futures researchers, doctoral students, professionals and decision-makers in any sector can submit.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://futuresconference2027.com/call-for-papers/"
+    ]
   },
   {
     "name": "Architecture SA: The Next Hundred Years Abstract Deadline",
     "focus": "The past century of South African architecture and the next",
-    "outcome": "Architecture SA editors review abstracts for the South African Institute of Architects’ centenary issue. Full submissions undergo a second review."
+    "outcome": "Architecture SA editors review abstracts for the South African Institute of Architects’ centenary issue. Full submissions undergo a second review.",
+    "eligibility": "Researchers, architects, critics and students can submit work on architecture in South Africa and the region. Nonmembers pay a publication fee if accepted.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.saia.org.za/open-calls/architecture-sa-call-for-papers"
+    ]
   },
   {
     "name": "ICED27: Workshop Submission Deadline",
     "focus": "How engineers develop and test designs",
-    "outcome": "The Design Society selects workshops for its August meeting in Hamburg. Research papers follow a separate review process."
+    "outcome": "The Design Society selects workshops for its August meeting in Hamburg. Research papers follow a separate review process.",
+    "eligibility": "The Design Society invites proposals from its special interest groups.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://iced.designsociety.org/participate",
+      "https://iced.designsociety.org/16/workshop_submission"
+    ]
   },
   {
     "name": "Upper Midwest Digital Collections Conference 2027: Proposal Deadline",
     "focus": "Preserving digital collections and making them easier to use",
-    "outcome": "The planning committee selects talks, panels and roundtables for the May 17–18 conference at Union Depot in Saint Paul, Minnesota."
+    "outcome": "The planning committee selects talks, panels and roundtables for the May 17–18 conference at Union Depot in Saint Paul, Minnesota.",
+    "eligibility": "Staff and students working with digital collections can submit. Vendors should partner with a library or cultural heritage organization.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://minitex.umn.edu/news/professional-development/2026-12/save-date-and-call-proposals-2027-upper-midwest-digital"
+    ],
+    "submission": "Propose a session on digital access, preservation, online collections, artificial intelligence or teaching with archives."
   },
   {
     "name": "CIDB Postgraduate Conference 2027: Doctoral Workshop Abstract Deadline",
     "focus": "Doctoral research on construction, materials and infrastructure",
-    "outcome": "At the University of the Witwatersrand’s July 13 workshop, selected doctoral students present their research and receive feedback from experienced researchers."
+    "outcome": "At the University of the Witwatersrand’s July 13 workshop, selected doctoral students present their research and receive feedback from experienced researchers.",
+    "eligibility": "Registered PhD candidates in construction and related fields need a signed consent form from their principal supervisor.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.wits.ac.za/cem/postgraduateconference2027/call-for-abstracts/",
+      "https://www.wits.ac.za/cem/postgraduateconference2027/"
+    ],
+    "submission": "Send an abstract and the signed consent form for the July 13 workshop. Check the workshop instructions for the required length."
   },
   {
     "name": "Design & Health World Congress 2027 — Abstract Deadline",
     "focus": "How buildings and public spaces affect health",
-    "outcome": "The Sydney congress selects talks and posters for its program and book of abstracts. The journal World Health Design publishes a further selection of papers."
+    "outcome": "The Sydney congress selects talks and posters for its program and book of abstracts. The journal World Health Design publishes a further selection of papers.",
+    "eligibility": "Researchers, health professionals, architects, designers, planners, government officials and industry leaders can submit. Presenters must pay for registration.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.wcdh2027designandhealth.com/abstracts.html"
+    ]
   },
   {
     "name": "CIIP 27: Fabriquer les futurs Abstract Deadline",
     "focus": "How AI could change design and communication",
-    "outcome": "Art’Com Sup Casablanca selects 15-minute talks for its conference in Morocco, with remote participation available. A second review determines which contributions may appear in a book."
+    "outcome": "Art’Com Sup Casablanca selects 15-minute talks for its conference in Morocco, with remote participation available. A second review determines which contributions may appear in a book.",
+    "eligibility": "Researchers, university faculty and doctoral candidates can submit in French, Arabic or English.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.ecole-artcom.com/appel-a-communications-ciip-27-fabriquer-les-futurs-les-2-et-3-avril-2027-a-artcom-sup-casablanca/"
+    ]
   },
   {
     "name": "Coloquio Internacional de Diseño 2027: Full paper deadline",
     "focus": "Housing, mobility, heritage and technology in everyday life",
-    "outcome": "Universidad Autónoma del Estado de México selects papers for its online colloquium. A separate editorial fee of MXN 1,000 applies to work selected for a digital book."
+    "outcome": "Universidad Autónoma del Estado de México selects papers for its online colloquium. A separate editorial fee of MXN 1,000 applies to work selected for a digital book.",
+    "eligibility": "Faculty, researchers, students and members of the public interested in design can submit.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://fad.uaemex.mx/eventos/coloquio.html",
+      "https://fad.uaemex.mx/images/2026/ciad/coloquio-2027.pdf"
+    ]
   },
   {
     "name": "DESRIST 2027: Full and Research-in-Progress Paper Deadline",
     "focus": "Building and testing new technologies, including AI",
-    "outcome": "DESRIST reviewers assess completed studies and work in progress for the Chicago conference. Authors of accepted papers can choose to publish them in Springer’s Lecture Notes in Computer Science."
+    "outcome": "DESRIST reviewers assess completed studies and work in progress for the Chicago conference. Authors of accepted papers can choose to publish them in Springer’s Lecture Notes in Computer Science.",
+    "eligibility": "Researchers and professionals can submit original, unpublished design science studies that are not under review elsewhere.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://desrist2027.com/keydates/",
+      "https://desrist2027.com/submissions/"
+    ]
   },
   {
     "name": "ECLAS 2027: Abstract Deadline",
     "focus": "Beauty, ecology and everyday use in landscape architecture",
-    "outcome": "The European Council of Landscape Architecture Schools selects talks, short slide presentations and installations for Budapest. The journal 4D will publish papers that pass its review."
+    "outcome": "The European Council of Landscape Architecture Schools selects talks, short slide presentations and installations for Budapest. The journal 4D will publish papers that pass its review.",
+    "eligibility": "People working in landscape architecture, teaching or the arts can propose a talk or creative work.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://conference.eclas.org/"
+    ]
   },
   {
     "name": "EKSIG 2027: Workshop Proposal Deadline",
     "focus": "What designers learn by working with their hands and with AI",
-    "outcome": "The conference team selects workshop leaders for hands-on sessions at Tongji University in Shanghai. Accepted proposals appear in the conference proceedings."
+    "outcome": "The conference team selects workshop leaders for hands-on sessions at Tongji University in Shanghai. Accepted proposals appear in the conference proceedings.",
+    "eligibility": "Researchers, doctoral students, educators, designers, artists and technology specialists can propose hands-on workshops.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://eksig2027.thedrs.org/"
+    ]
   },
   {
     "name": "IN:SENSE Design Award 2027: Regular Submission Deadline",
     "focus": "How objects, spaces and technology engage the senses",
-    "outcome": "An international jury gives feedback to finalists. The organizers exhibit winning designs online and offer winners the chance to show their work in Seoul."
+    "outcome": "An international jury gives feedback to finalists. The organizers exhibit winning designs online and offer winners the chance to show their work in Seoul.",
+    "eligibility": "Designers, studios, brands, researchers and students worldwide can enter.",
+    "scope": "worldwide",
+    "eligibility_sources": [
+      "https://insensedesign.com/award",
+      "https://insensedesign.com/about"
+    ]
   },
   {
     "name": "Jurnal Desain Vol. 14 No. 3: Manuscript Submission Deadline",
     "focus": "Typography, digital media, materials and design history",
-    "outcome": "Jurnal Desain considers manuscripts for its March 2027 issue. The editors decide which articles to publish after review and revisions."
+    "outcome": "Jurnal Desain considers manuscripts for its March 2027 issue. The editors decide which articles to publish after review and revisions.",
+    "eligibility": "Researchers, academics and designers can submit. The journal waives its publication fee when every author is affiliated with an organization outside Indonesia.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://newjournal.lppmunindra.ac.id/index.php/jurnal_desain/announcement/view/38"
+    ]
   },
   {
     "name": "Matter in Transit: Toward the Industrial Adoption of Bio-Based Materials in Ibero-America (manuscript deadline)",
     "focus": "Bringing materials from plants and other living sources into production",
-    "outcome": "Editors at Universidad del Desarrollo in Chile review studies for a special issue of Base Diseño e Innovación planned for July 2027. Readers and authors pay no fees."
+    "outcome": "Editors at Universidad del Desarrollo in Chile review studies for a special issue of Base Diseño e Innovación planned for July 2027. Readers and authors pay no fees.",
+    "eligibility": "Researchers studying how industries in Ibero-America use materials from living sources can submit in Spanish or English.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://revistas.udd.cl/index.php/BDI/en/announcement/view/180"
+    ]
   },
   {
     "name": "Moving With Robots Symposium: Submission Deadline",
     "focus": "How people and robots move together",
-    "outcome": "Swinburne University considers proposals for talks, demonstrations and live experiments at its symposium in Hawthorn, Australia."
+    "outcome": "Swinburne University considers proposals for talks, demonstrations and live experiments at its symposium in Hawthorn, Australia.",
+    "eligibility": "Researchers, designers, robotics specialists, dancers, choreographers and other artists working with movement can contribute.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://transformativemedia.swinburne.edu.au/event/moving-with-robots-symposium/"
+    ]
   },
   {
     "name": "NERD ∞: New Experimental Research in Design Abstract Deadline",
     "focus": "How researchers test ideas through design experiments",
-    "outcome": "BIRD selects early-career researchers to speak at Kiel University of Applied Sciences. Each speaker has 30 minutes to present and another 30 minutes to discuss the work with the audience."
+    "outcome": "BIRD selects early-career researchers to speak at Kiel University of Applied Sciences. Each speaker has 30 minutes to present and another 30 minutes to discuss the work with the audience.",
+    "eligibility": "Advanced graduate students, doctoral candidates and early-career postdoctoral researchers worldwide can submit.",
+    "scope": "worldwide",
+    "eligibility_sources": [
+      "https://www.bird-international-research-in-design.org/conferences"
+    ]
   },
   {
     "name": "Unstable Design Lab Alongside Residencies 2027-2028: Application Deadline",
     "focus": "Experimental weaving and new textile techniques",
-    "outcome": "Unstable Design Lab selects six residents for paid 12-week stays in Boulder, Colorado. Residents make the techniques and resources they develop available to the public."
+    "outcome": "Unstable Design Lab selects six residents for paid 12-week stays in Boulder, Colorado. Residents make the techniques and resources they develop available to the public.",
+    "eligibility": "Experienced weavers and collaborators worldwide can apply. Residents must commit to at least 30 hours a week and share their methods publicly.",
+    "scope": "worldwide",
+    "eligibility_sources": [
+      "https://unstable.design/work/ewresidency/"
+    ]
   },
   {
     "name": "UX Day 2027: Session Proposal Deadline",
     "focus": "Who makes design decisions and gets credit when teams use AI",
-    "outcome": "The University of Illinois selects sessions for UX Day in Champaign. Invited presenters provide their full plans, slides and materials by February 12."
+    "outcome": "The University of Illinois selects sessions for UX Day in Champaign. Invited presenters provide their full plans, slides and materials by February 12.",
+    "eligibility": "Presenters who can show how they make design decisions for users can propose a session.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://designcenter.illinois.edu/events/SignatureEvents/UXDay27"
+    ]
   },
   {
     "name": "Critical Ecologies of Heritage, Memory and Material Culture: Proposal Deadline",
     "focus": "How environmental change affects heritage and memory",
-    "outcome": "The University of Amsterdam considers talks, panels, screenings and installations for its conference. Some presenters may receive a separate invitation to submit a paper for a journal issue or book."
+    "outcome": "The University of Amsterdam considers talks, panels, screenings and installations for its conference. Some presenters may receive a separate invitation to submit a paper for a journal issue or book.",
+    "eligibility": "Researchers, artists and heritage professionals can submit alone or in groups. The organizers encourage work from underrepresented regions.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://ahmconference.humanities.uva.nl/call-for-papers/"
+    ]
   },
   {
     "name": "Latin American & Caribbean Digital Humanities Symposium 2027: Proposal Deadline",
     "focus": "Digital approaches to food, art and performance in Latin America and the Caribbean",
-    "outcome": "The symposium organizers select papers, panels, roundtables and posters for sessions in Oaxaca, Mexico, or online."
+    "outcome": "The symposium organizers select papers, panels, roundtables and posters for sessions in Oaxaca, Mexico, or online.",
+    "eligibility": "Students, faculty, staff, independent scholars and representatives of cultural organizations can submit work on Latin America and the Caribbean.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://guides.uflib.ufl.edu/lac-dh-symposium/2027-lacdh"
+    ]
   },
   {
     "name": "National Interdisciplinary Lookout Conference: Abstract Deadline",
     "focus": "Fire lookout towers, forest observation and new uses for historic buildings",
-    "outcome": "The University of Idaho selects talks for its meeting in Moscow, Idaho. Its journal Lookouts also publishes conference papers, interviews and essays."
+    "outcome": "The University of Idaho selects talks for its meeting in Moscow, Idaho. Its journal Lookouts also publishes conference papers, interviews and essays.",
+    "eligibility": "Fire lookout staff, owners, volunteers, artists and researchers can propose talks.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://cdil.lib.uidaho.edu/lookoutconference/participate/"
+    ]
   },
   {
     "name": "Sustainable Construction in Africa 2027: Abstract Deadline",
     "focus": "Building materials, housing and climate risks in Africa",
-    "outcome": "The conference team reviews summaries for the Dar es Salaam meeting. Full papers and longer summaries have a separate submission date in September."
+    "outcome": "The conference team reviews summaries for the Dar es Salaam meeting. Full papers and longer summaries have a separate submission date in September.",
+    "eligibility": "Researchers, architects, engineers, developers and public officials working on sustainable construction in Africa can submit.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://sca27.org/deadlines/",
+      "https://sca27.org/",
+      "https://indico.epfl.ch/event/31/abstracts/"
+    ]
   },
   {
     "name": "2027 SEGD Academic Summit: Extended Abstract Deadline",
     "focus": "Teaching and studying how people experience designed spaces",
-    "outcome": "The SEGD Academic Task Force reviews submissions anonymously. Selected authors receive invitations to speak at the online summit, and their work appears in the journal Communication + Place."
+    "outcome": "The SEGD Academic Task Force reviews submissions anonymously. Selected authors receive invitations to speak at the online summit, and their work appears in the journal Communication + Place.",
+    "eligibility": "Educators, students, researchers and professionals working in experiential design worldwide can submit.",
+    "scope": "worldwide",
+    "eligibility_sources": [
+      "https://segd.org/news/2027-segd-academic-summit-call-for-extended-abstracts-now-open/",
+      "https://cdn.segd.org/wp-content/uploads/2026/12/2027-SEGD_-Academic-Summit_Call-for-Papers.pdf"
+    ]
   },
   {
     "name": "EDRA58: Graduate Student Mentoring Workshop Application Deadline",
     "focus": "Mentoring for graduate students studying people and their surroundings",
-    "outcome": "The Environmental Design Research Association considers graduate students for a mentoring workshop at its Miami conference."
+    "outcome": "The Environmental Design Research Association considers graduate students for a mentoring workshop at its Miami conference.",
+    "eligibility": "Graduate students studying how people interact with their surroundings need a letter of support. Selected students must register for the full conference and attend the entire workshop.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.edra.org/news/edra58-call-for-proposals-now-available---submission-portal-open",
+      "https://www.edra.org/graduate-student-mentoring-workshop"
+    ],
+    "submission": "Apply by 11:59 p.m. Pacific time on February 5. The conference takes place in Miami from June 2 to 5.",
+    "submission_url": "https://www.edra.org/graduate-student-mentoring-workshop"
   },
   {
     "name": "National High School Design Competition 2027: Entry Deadline",
     "focus": "Designs that help people connect with one another",
-    "outcome": "Cooper Hewitt displays the work of finalists and honorable mentions online and in New York. Finalists work with mentors before presenting to judges in Washington, DC."
+    "outcome": "Cooper Hewitt displays the work of finalists and honorable mentions online and in New York. Finalists work with mentors before presenting to judges in Washington, DC.",
+    "eligibility": "Students in grades 9–12 must live in one of the 50 U.S. states or Washington, DC, when they enter. International and homeschooled students qualify. Previous winners cannot enter.",
+    "scope": "restricted",
+    "eligibility_sources": [
+      "https://www.cooperhewitt.org/design-competition-faq/",
+      "https://www.cooperhewitt.org/wp-content/uploads/2026/12/2027-Rules-and-Conditions.pdf"
+    ],
+    "submission": "Enter once, individually or in a team of up to three. Submissions open January 5 and close February 8 at 11:59 p.m. Eastern time. Check the consent and finalist participation rules."
   },
   {
     "name": "Bilarab Bin Haitham Award for Architectural Design: Reviving Hamasa Old Souq Stage One Deadline",
     "focus": "Restoring and adapting Hamasa Old Souq in Oman",
-    "outcome": "The award committee selects finalists to present their plans to a jury and prepare a second submission. The winning proposal may undergo further study before any construction decision."
+    "outcome": "The award committee selects finalists to present their plans to a jury and prepare a second submission. The winning proposal may undergo further study before any construction decision.",
+    "eligibility": "Omani citizens under 35 when registration opens must hold at least a diploma in architecture or a related field. Individuals may enter alone or in teams of up to three. An architect must lead each team’s design work.",
+    "scope": "restricted",
+    "eligibility_sources": [
+      "https://bilarab.om/hamasa/?lang=en"
+    ],
+    "submission": "Register online and send your first proposal by February 11. Submit in Arabic. You may explain technical details in English."
   },
   {
     "name": "Design History Society Conference 2027: Proposal Deadline",
     "focus": "Whose work goes uncredited in design history",
-    "outcome": "At least two committee members review each proposal without seeing the authors’ names. Selected contributors present at Chelsea College of Arts in London."
+    "outcome": "At least two committee members review each proposal without seeing the authors’ names. Selected contributors present at Chelsea College of Arts in London.",
+    "eligibility": "Design historians, researchers, educators, designers, museum professionals and research students may propose a session or paper.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.arts.ac.uk/colleges/chelsea-college-of-arts/research-at-chelsea/veiling-unveiling-design-conference"
+    ]
   },
   {
     "name": "Crafting Design Practices 2027: Submission Deadline",
     "focus": "How people learn, teach and assess design skills",
-    "outcome": "Organizers consider contributions for the Istanbul and Nanjing meetings. The Design Society publishes accepted research papers, case studies, workshop proposals and visual papers online."
+    "outcome": "Organizers consider contributions for the Istanbul and Nanjing meetings. The Design Society publishes accepted research papers, case studies, workshop proposals and visual papers online.",
+    "eligibility": "Designers, educators and researchers can submit work for Istanbul or Nanjing. Both meetings require in-person participation. The Bergen workshop is by invitation only.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://designliteracy.net/craftingdesign2027/"
+    ]
   },
   {
     "name": "History by Design 2027: Paper Abstract Deadline",
     "focus": "What architecture and design exhibitions tell us about history",
-    "outcome": "The University of Helsinki and the Architecture & Design Museum select speakers for their October conference in Helsinki."
+    "outcome": "The University of Helsinki and the Architecture & Design Museum select speakers for their October conference in Helsinki.",
+    "eligibility": "The organizers invite historians of art, architecture and design, curators, museum professionals and scholars who study exhibitions.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.helsinki.fi/en/conferences/history-design-2027/call-papers"
+    ]
   },
   {
     "name": "RTD Roams 2027: Extended Abstract Submission Deadline",
     "focus": "What designers discover by making and discussing objects",
-    "outcome": "Selected authors bring an object to Melbourne, York or Tokyo for exhibition and discussion. The organizers publish participating authors’ abstracts on Figshare and may invite longer articles for The Design Journal."
+    "outcome": "Selected authors bring an object to Melbourne, York or Tokyo for exhibition and discussion. The organizers publish participating authors’ abstracts on Figshare and may invite longer articles for The Design Journal.",
+    "eligibility": "Researchers, designers, artists and students in any field and at any career stage may apply. At least one author must attend in person and bring an object to discuss.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://researchthroughdesign.org/call-for-contributions/"
+    ]
   },
   {
     "name": "ACM DIS 2027: Interactivity & Arts Submission Deadline",
     "focus": "Interactive art, working prototypes and digital experiences",
-    "outcome": "A jury selects works for an exhibition at the Stockholm conference. The ACM Digital Library publishes the accompanying contributions and videos, and at least one author must attend in person."
+    "outcome": "A jury selects works for an exhibition at the Stockholm conference. The ACM Digital Library publishes the accompanying contributions and videos, and at least one author must attend in person.",
+    "eligibility": "Artists, designers and researchers can propose interactive work. At least one author must register and attend in Stockholm.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://dis.acm.org/2027/interactivity-arts/"
+    ]
   },
   {
     "name": "SIIU 2027: Extended Abstract Submission Deadline",
     "focus": "Housing, urban ecology and city planning",
-    "outcome": "The seminar considers proposals for Lisbon and São Paulo. Authors can also submit a short paper for separate review and possible publication in the seminar proceedings."
+    "outcome": "The seminar considers proposals for Lisbon and São Paulo. Authors can also submit a short paper for separate review and possible publication in the seminar proceedings.",
+    "eligibility": "People studying cities and planning can submit research in Spanish, Portuguese or English.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://siiu.upc.edu/siiu-2027",
+      "https://curdiur.conicet.gov.ar/convocatoria-siiu-2027-seminario-internacional-de-investigacion-en-urbanismo/"
+    ]
   },
   {
     "name": "Lebendige Sammlungskonzepte: Deutscher Museumsbund Call for Papers",
     "focus": "How museums decide what to keep and who can use it",
-    "outcome": "The German Museums Association selects up to five case studies for a session in Leipzig. It covers travel and accommodation for the speakers."
+    "outcome": "The German Museums Association selects up to five case studies for a session in Leipzig. It covers travel and accommodation for the speakers.",
+    "eligibility": "Staff from museums of any size or specialty can share how they involved colleagues or the public in planning their collections.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.museumsbund.de/call-for-papers-lebendige-sammlungskonzepte/"
+    ]
   },
   {
     "name": "Desplazamientos interdisciplinares en el taller de arquitectura: Abstract Deadline",
     "focus": "Teaching architecture across disciplines in Latin America and the Caribbean",
-    "outcome": "Universidad Católica de Colombia selects presentations for its Bogotá conference. Invited authors can submit articles for a separate review by Revista de Arquitectura for its 2028 special issue."
+    "outcome": "Universidad Católica de Colombia selects presentations for its Bogotá conference. Invited authors can submit articles for a separate review by Revista de Arquitectura for its 2028 special issue.",
+    "eligibility": "Architects, studio teachers, graduate students, researchers and other professionals can share work from architecture studios in Latin America and the Caribbean.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://revistadearquitectura.ucatolica.edu.co/announcement/view/101"
+    ]
   },
   {
     "name": "ACM CUI 2027: Paper Abstract Deadline",
     "focus": "How people interact with technology through conversation",
-    "outcome": "ACM CUI requires a summary and author details before it will consider a full paper for the Swansea conference. Only the full paper goes through the publication review."
+    "outcome": "ACM CUI requires a summary and author details before it will consider a full paper for the Swansea conference. Only the full paper goes through the publication review.",
+    "eligibility": "Researchers and professionals studying conversation with technology can submit a summary of original, unpublished work.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://cui.acm.org/2027/submit/full-papers.html"
+    ]
   },
   {
     "name": "Innovation for Resilient Futures 2027: Full-Paper Deadline",
     "focus": "Building cities that can withstand climate and social pressures",
-    "outcome": "The Fortaleza conference publishes accepted papers in its proceedings. A partner journal may offer an earlier review to some authors."
+    "outcome": "The Fortaleza conference publishes accepted papers in its proceedings. A partner journal may offer an earlier review to some authors.",
+    "eligibility": "Authors studying cities and construction may submit full papers even if they did not send an earlier summary.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.innovationresilientfutures.com/call-for-papers.html",
+      "https://www.innovationresilientfutures.com/index.html"
+    ]
   },
   {
     "name": "Africa Design & Innovation Symposium 2027: Full Paper Deadline",
     "focus": "Engineering design, local knowledge and accessible technology in Africa",
-    "outcome": "The Dakar symposium considers accepted papers for its proceedings. Editors may also consider a small number for a special collection in the journal Design Science."
+    "outcome": "The Dakar symposium considers accepted papers for its proceedings. Editors may also consider a small number for a special collection in the journal Design Science.",
+    "eligibility": "Researchers, engineers, designers, business owners and policymakers can submit work on design and technology in African communities.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.designsociety.org/2095/call_for_papers_1st_international_africa_design_innovation_symposium_%E2%80%93_dakar_2027"
+    ]
   },
   {
     "name": "SA-SBE27 + 1SBE: Abstract Deadline",
     "focus": "Architecture that helps restore local environments",
-    "outcome": "The Durbanville conference plans to publish accepted abstracts online and full papers in the South African Journal of Art and Architecture."
+    "outcome": "The Durbanville conference plans to publish accepted abstracts online and full papers in the South African Journal of Art and Architecture.",
+    "eligibility": "People working on buildings and public spaces can propose talks, posters or other presentations. Multiple submissions are welcome.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://sustainablebuiltenvironments.co.za/index.php"
+    ]
   },
   {
     "name": "eCAADe RIS 2027: Extended Abstract and Workshop Proposal Deadline",
     "focus": "How designers adapt fabrication methods to unpredictable materials",
-    "outcome": "The University of Minho symposium reviews paper summaries and workshop proposals separately. Accepted papers presented at the event appear in the digital proceedings and the CUMINCAD database."
+    "outcome": "The University of Minho symposium reviews paper summaries and workshop proposals separately. Accepted papers presented at the event appear in the digital proceedings and the CUMINCAD database.",
+    "eligibility": "Researchers, educators and people working in design or manufacturing can propose papers or workshops.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://ecaaderis2027.eu/call-for-papers/"
+    ]
   },
   {
     "name": "Primer Seminario DOCOMOMO Uruguay: Abstract deadline",
     "focus": "Protecting Uruguay’s modern buildings and landscapes",
-    "outcome": "DOCOMOMO Uruguay selects speakers for its first seminar in Maldonado. Accepted presenters must confirm their registration in May."
+    "outcome": "DOCOMOMO Uruguay selects speakers for its first seminar in Maldonado. Accepted presenters must confirm their registration in May.",
+    "eligibility": "People studying or conserving Uruguay’s modern buildings and landscapes may submit a case study or research proposal.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://patio.fadu.edu.uy/novedades/primer-seminario-docomomo-uruguay/"
+    ]
   },
   {
     "name": "ACM CUI 2027: Full Paper Deadline",
     "focus": "Testing speech and language tools through conversations with users",
-    "outcome": "External reviewers assess the papers, then the conference committee checks revisions before final acceptance. ACM publishes accepted papers online for anyone to read."
+    "outcome": "External reviewers assess the papers, then the conference committee checks revisions before final acceptance. ACM publishes accepted papers online for anyone to read.",
+    "eligibility": "Only authors who submitted a complete summary and author details by the earlier deadline may send a full paper. The research must be original and unpublished.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://cui.acm.org/2027/submit/full-papers.html"
+    ]
   },
   {
     "name": "Coloquio Internacional de Diseño 2027: Poster Deadline",
     "focus": "People, heritage and technology in design education",
-    "outcome": "The architecture and design faculty at Universidad Autónoma del Estado de México considers digital posters for its online research meeting."
+    "outcome": "The architecture and design faculty at Universidad Autónoma del Estado de México considers digital posters for its online research meeting.",
+    "eligibility": "Researchers, educators, students and members of the public interested in design can submit a digital poster.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://fad.uaemex.mx/eventos/coloquio.html",
+      "https://fad.uaemex.mx/images/2026/ciad/coloquio-2027.pdf"
+    ]
   },
   {
     "name": "iPRES 2027: Peer-Reviewed Submission Deadline",
     "focus": "Keeping digital collections usable over time",
-    "outcome": "Specialists review papers, workshops, tutorials, panels and posters for the iPRES conference in Québec City and online."
+    "outcome": "Specialists review papers, workshops, tutorials, panels and posters for the iPRES conference in Québec City and online.",
+    "eligibility": "People researching or preserving digital collections can apply. Each author needs an ORCID researcher ID.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://ipres2027.ca/submission",
+      "https://ipres2027.ca/pages/2e301ff1-81e2-463e-94e0-9a77969c6a43"
+    ]
   },
   {
     "name": "ACDHT 2027: Abstract Submission Deadline",
     "focus": "How design historians respond to current social issues",
-    "outcome": "The conference team selects speakers for sessions at Tsuda University in Tokyo. Each presenter has 15 to 20 minutes."
+    "outcome": "The conference team selects speakers for sessions at Tsuda University in Tokyo. Each presenter has 15 to 20 minutes.",
+    "eligibility": "People studying design history or theory may propose a talk in English for one of four sessions.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://acdht.com/"
+    ]
   },
   {
     "name": "EKSIG 2027: PhD Consortium Application Deadline",
     "focus": "Doctoral research on craft, human judgment and AI",
-    "outcome": "The organizers select doctoral students for mentoring at Tongji University in Shanghai. The conference does not publish their applications."
+    "outcome": "The organizers select doctoral students for mentoring at Tongji University in Shanghai. The conference does not publish their applications.",
+    "eligibility": "Doctoral students attending EKSIG in Shanghai may apply for mentoring. Selected students must register for the conference.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://eksig2027.thedrs.org/"
+    ]
   },
   {
     "name": "AI-HCD 2027: Full Paper Deadline",
     "focus": "How AI changes the way teams study users and test ideas",
-    "outcome": "AI-HCD reviewers assess full papers for the symposium in Garching, Germany. The German Informatics Society publishes accepted papers in its digital library with permanent identifiers."
+    "outcome": "AI-HCD reviewers assess full papers for the symposium in Garching, Germany. The German Informatics Society publishes accepted papers in its digital library with permanent identifiers.",
+    "eligibility": "Researchers and professionals in AI, design and computing may submit original work that is unpublished and not under review elsewhere.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://ai-hcd.github.io/2027/index.html"
+    ]
   },
   {
     "name": "Footprint 42: Mnemotechnics: Architecture, Archive and the Making of Memory (Submission Deadline)",
     "focus": "How buildings and archives influence what people remember",
-    "outcome": "Footprint editors select visual essays and send research articles to independent reviewers. TU Delft plans to publish the issue in spring 2028."
+    "outcome": "Footprint editors select visual essays and send research articles to independent reviewers. TU Delft plans to publish the issue in spring 2028.",
+    "eligibility": "Authors and visual artists can submit research articles or visual essays on architecture, archives and memory.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://journals.open.tudelft.nl/footprint/announcement/view/468"
+    ]
   },
   {
     "name": "Urban Plantscapes 2027: Abstract Deadline",
     "focus": "How plants and people share city streets and landscapes",
-    "outcome": "The University of Rzeszów selects speakers, artists and workshop leaders for its conference in Poland. The program includes online presentations and guided walks."
+    "outcome": "The University of Rzeszów selects speakers, artists and workshop leaders for its conference in Poland. The program includes online presentations and guided walks.",
+    "eligibility": "Researchers, artists, performers, botanists and landscape architects may propose work on urban plant life. Speakers can take part online or in person.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.ur.edu.pl/pl/konferencje/urban-plantscapes-cities-working-landscape-and-botanical-life/call-for-papers"
+    ]
   },
   {
     "name": "BICeBé 2027: International Poster Submission Deadline",
     "focus": "Print and motion posters for culture, advertising and social causes",
-    "outcome": "Bolivia’s poster biennial keeps submitted files in its archive while designers retain copyright. A selection committee chooses the posters that go forward to the jury."
+    "outcome": "Bolivia’s poster biennial keeps submitted files in its archive while designers retain copyright. A selection committee chooses the posters that go forward to the jury.",
+    "eligibility": "Design students, graphic designers, visual artists, photographers and graphic arts professionals worldwide may enter. The student category is for ages 18–25.",
+    "scope": "worldwide",
+    "eligibility_sources": [
+      "https://bicebebolivia.com/convocatorias/",
+      "https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf"
+    ]
   },
   {
     "name": "CIGT 2027: Abstract Submission and Contributor Registration Deadline",
     "focus": "Typography, printing, packaging and interactive media",
-    "outcome": "The University of Ljubljana sends instructions to authors whose summaries pass the first review. Editors then select full papers for the conference’s freely available publication."
+    "outcome": "The University of Ljubljana sends instructions to authors whose summaries pass the first review. Editors then select full papers for the conference’s freely available publication.",
+    "eligibility": "Researchers and professionals in graphic communication, printing and digital media may apply. The author handling correspondence must register before submitting the summary.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.ntf.uni-lj.si/igt/en/event/cigt2027/"
+    ]
   },
   {
     "name": "iPRES 2027: Non-Peer-Reviewed Submission Deadline",
     "focus": "Practical ways to preserve digital collections",
-    "outcome": "The iPRES program committee selects short talks, games, discussions and group coding sessions for the Québec City conference without sending them to outside reviewers."
+    "outcome": "The iPRES program committee selects short talks, games, discussions and group coding sessions for the Québec City conference without sending them to outside reviewers.",
+    "eligibility": "People interested in preserving digital collections can propose a short talk, game, discussion or group coding session.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://ipres2027.ca/submission",
+      "https://ipres2027.ca/pages/f31addeb-ff14-4d1c-97b3-e2b13f77f451"
+    ]
   },
   {
     "name": "IV Congreso Internacional de Arte+Ciencia: Energías — Proposal Deadline",
     "focus": "How artists and scientists explore the shift to renewable energy",
-    "outcome": "Universidad Nacional de San Martín considers papers, performances and works in sound and images for its October Art and Science Congress."
+    "outcome": "Universidad Nacional de San Martín considers papers, performances and works in sound and images for its October Art and Science Congress.",
+    "eligibility": "Artists, scientists and researchers from different fields may apply individually or as a team. Each person or team can send one proposal.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://noticias.unsam.edu.ar/2026/10/27/convocatoria-abierta-para-el-iv-congreso-internacional-de-arteciencia-energias/",
+      "https://noticias.unsam.edu.ar/wp-content/uploads/2026/10/BASES_Convocatoria-Arte-y-Ciencia-2027_nuevo.pdf"
+    ]
   },
   {
     "name": "Dearq: Hiper Imágenes — Submission Deadline",
     "focus": "How AI, laser scans and digital models change architecture",
-    "outcome": "Editors at Universidad de los Andes consider articles and visual studies for the Hiper Imágenes issue of Dearq. Contributors can use images, maps or diagrams to make their argument."
+    "outcome": "Editors at Universidad de los Andes consider articles and visual studies for the Hiper Imágenes issue of Dearq. Contributors can use images, maps or diagrams to make their argument.",
+    "eligibility": "Authors working on architecture and digital images can submit written studies or research through maps, diagrams and images.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://arqdis.uniandes.edu.co/clasificados/revista-dearq-convocatoria-hiper-imagenes/"
+    ]
   },
   {
     "name": "ICGrA 2027: Full Paper and Poster Submission Deadline",
     "focus": "Designing buildings that save energy and reuse materials",
-    "outcome": "The Dhaka conference considers papers and posters for presentation. A selection of papers may also go to journals for independent review."
+    "outcome": "The Dhaka conference considers papers and posters for presentation. A selection of papers may also go to journals for independent review.",
+    "eligibility": "Architects, engineers, researchers, policymakers and construction professionals can submit papers or posters on sustainable buildings.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://icgra.buet.ac.bd/2027/deadlines",
+      "https://icgra.buet.ac.bd/2027",
+      "https://icgra.buet.ac.bd/2027/submission-guidelines"
+    ]
   },
   {
     "name": "IAR-ARDE 2027: Abstract Submission Deadline",
     "focus": "Traditional building methods, conservation and climate adaptation",
-    "outcome": "Ankara Yıldırım Beyazıt University invites authors of accepted abstracts to submit full papers by June 30. Papers that pass a second review appear in the symposium proceedings."
+    "outcome": "Ankara Yıldırım Beyazıt University invites authors of accepted abstracts to submit full papers by June 30. Papers that pass a second review appear in the symposium proceedings.",
+    "eligibility": "Researchers, teachers, professionals and graduate students in architecture, art, design, conservation and related fields may participate in Ankara or online.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://aybu.edu.tr/iar-arde2027/en/duyuru/29196/%D8%AF%D8%B9%D9%88%D8%A9-%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%A3%D9%88%D8%B1%D8%A7%D9%82-%D8%A8%D8%AD%D8%AB%D9%8A%D8%A9-%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-IAR-ARDE-2027"
+    ]
   },
   {
     "name": "RCH 2027: Climate-Resilient Cultural Heritage Full-Proposal Deadline",
     "focus": "Protecting cultural heritage from climate damage and loss",
-    "outcome": "The European Partnership for Resilient Cultural Heritage considers full proposals from teams invited after the first review. Funding depends on the rules of each participating country."
+    "outcome": "The European Partnership for Resilient Cultural Heritage considers full proposals from teams invited after the first review. Funding depends on the rules of each participating country.",
+    "eligibility": "Only teams invited after the first review may apply. At least three independent organizations from three participating countries must qualify for funding from three different funders. Up to seven can request funding, with no more than two per country.",
+    "scope": "restricted",
+    "eligibility_sources": [
+      "https://www.heritageresearch-hub.eu/call/rch-2027-call/",
+      "https://www.heritageresearch-hub.eu/app/uploads/2026/12/RCH_JTC_2027_Call_Text_V2_18.12.2026.pdf",
+      "https://www.heritageresearch-hub.eu/app/uploads/2026/12/FAQ_RCH_JTC_2027_EM.pdf"
+    ]
   },
   {
     "name": "AI-HCD 2027: Short and Demo Paper Deadline",
     "focus": "Early tests and demonstrations of AI tools for designers",
-    "outcome": "Authors present accepted short papers as posters at the symposium in Garching. The German Informatics Society publishes accepted short papers and demonstration papers in its digital library."
+    "outcome": "Authors present accepted short papers as posters at the symposium in Garching. The German Informatics Society publishes accepted short papers and demonstration papers in its digital library.",
+    "eligibility": "Researchers and designers can share early results or demonstrate a prototype. Papers must be original, unpublished and not under review elsewhere.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://ai-hcd.github.io/2027/index.html"
+    ]
+  },
+  {
+    "name": "CIEB 2027: Abstract Deadline",
+    "focus": "How economic policy affects communities and the environment",
+    "outcome": "The organizers plan a digital book of abstracts presented at the congress. Authors can send a full paper by December 15, 2027, for separate review and possible publication.",
+    "eligibility": "Researchers, teachers, students, professionals, policymakers and community organizers can submit. At least one author must present in person in Mayagüez, Puerto Rico.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://www.uprm.edu/cieb2027/convocatoria/"
+    ]
+  },
+  {
+    "name": "ZEMCH 2027: Abstract Submission Deadline",
+    "focus": "Housing that uses less energy and produces fewer emissions",
+    "outcome": "The Jordan Engineers Association invites authors of selected abstracts to submit a full paper by February 15, 2027. Reviewers assess each paper separately.",
+    "eligibility": "Housing researchers, educators, industry professionals and policymakers can submit. The organizers welcome international contributors.",
+    "scope": "unspecified",
+    "eligibility_sources": [
+      "https://zemch2027.jea.org.jo/en/program"
+    ]
   }
 ]

@@ -1,4 +1,4 @@
-import {splitListings, sourceLink, callEntry, formatDate} from "./listings.mjs";
+import {splitListings, sourceLink, callEntry, formatDate} from "./listings.mjs?v=20261230eligibility";
 const $ = id=>document.getElementById(id);
 const callsPage = document.body.classList.contains("page-calls");
 const params = new URLSearchParams(location.search);
@@ -39,7 +39,7 @@ function render() {
     if ($("period").value==="month" && start>=nextMonth) return false;
     if (category && r.category!==category && !(category==="Design Week" && r.week)) return false;
     if (!callsPage && $("region").value && r.region!==$("region").value) return false;
-    return matchesQuery(q.toLowerCase(),[r.name,r.city,r.country,r.category,r.description,r.keywords,r.focus,r.outcome,r.program_focus,r.dateWords]);
+    return matchesQuery(q.toLowerCase(),[r.name,r.city,r.country,r.category,r.description,r.keywords,r.focus,r.outcome,r.eligibility,r.program_focus,r.dateWords]);
   });
   const total=found.length, pages=Math.max(1,Math.ceil(total/pageSize));
   page=Math.max(1,Math.min(page,pages));
@@ -85,7 +85,7 @@ async function init() {
   const years=new Set();
   for(const r of rows){
     const note=details.get(r.name);
-    if(note){r.focus=note.focus;r.outcome=note.outcome}
+    if(note){Object.assign(r,note)}
     const start=callsPage?r.end_date:r.start_date;
     const words=[start,r.end_date];
     for(let d=dt(start.slice(0,7)+"-01"); d<=dt(r.end_date);d.setUTCMonth(d.getUTCMonth()+1)){
