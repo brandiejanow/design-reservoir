@@ -2079,6 +2079,24 @@ DESCRIPTION:Announced dates\; confirm with organizer. Estonian Academy of
 URL:https://www.artun.ee/en/calendar/eka-design-showcase-2027-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:1mxj6nv@design-reservoir
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:ICDF 2027: International Conference on Designing the Future
+LOCATION:Chennai\, India
+DESCRIPTION:Announced dates\; confirm with organizer. National Institute 
+ of Fashion Technology Chennai and India's Ministry of Youth Affairs and 
+ Sports host a conference on design technologies\, creative economies\, s
+ ustainability and communication education. Attendance without a paper is
+  available\; registration closes January 22. Listed fees are INR 750 for
+  researchers and students\, INR 2000 for industry\, individuals and acad
+ emics\, and USD 150 for international delegates. Organizers state travel
+  and accommodation support for one in-person presenter per selected pape
+ r\; paper submissions have closed.
+URL:https://www.niftchmoyasic.in/
+END:VEVENT
+BEGIN:VEVENT
 UID:ej2oq8@design-reservoir
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270127
@@ -5803,6 +5821,22 @@ DESCRIPTION:Announced dates\; confirm with organizer. September construct
 URL:https://www.big5constructsaudi.com/event-info/
 END:VEVENT
 BEGIN:VEVENT
+UID:8igwpb@design-reservoir
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:ASLA+IFLA 2027 World Conference on Landscape Architecture
+LOCATION:Chicago\, Illinois\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Joint meeting of th
+ e American Society of Landscape Architects and International Federation 
+ of Landscape Architects at McCormick Place Lakeside Center. Education se
+ ssions and exchanges across landscape design\, planning and environmenta
+ l sciences. Open to allied professionals and students\; registration and
+  rates expected in May 2027.
+URL:https://www.asla.org/awards-events-main-landing/conferences-events/as
+ la-conference-on-landscape-architecture
+END:VEVENT
+BEGIN:VEVENT
 UID:y9gjce@design-reservoir
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270922
@@ -6287,6 +6321,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Building and constr
  Exhibition Center. Includes building materials\, equipment and construct
  ion technologies.
 URL:https://saudi-build.com/faqs/
+END:VEVENT
+BEGIN:VEVENT
+UID:1etqwgi@design-reservoir
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271105
+SUMMARY:Design Matters 27
+LOCATION:Copenhagen\, Denmark
+DESCRIPTION:Announced dates\; confirm with organizer. Conference on digit
+ al and service design examining how designers assess problems\, test res
+ ponses and evaluate what changes for users. Announced in-person venue is
+  the Royal Danish Academy\; online participation also advertised. Ticket
+ s are offered\; rates not verified.
+URL:https://designmatters.io/
 END:VEVENT
 BEGIN:VEVENT
 UID:12aec4m@design-reservoir
