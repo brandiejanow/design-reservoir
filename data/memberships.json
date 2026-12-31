@@ -256,22 +256,6 @@
     "last_checked": "2026-12-30"
   },
   {
-    "name": "Canadian Artists’ Representation / Le Front des artistes canadiens",
-    "short": "CARFAC",
-    "country": "Canada",
-    "field": "Arts",
-    "focus": "Fees and rights for visual artists",
-    "benefits": "Artists can consult guides to copyright, taxes, fees and grants.",
-    "eligibility": "Professional visual artists can vote. Students and others interested in art can join as associates. Apply through your province or the national office for the territories.",
-    "url": "https://www.carfac.ca/en/join",
-    "sources": [
-      "https://www.carfac.ca/en/join",
-      "https://www.carfac.ca/en/membership-benefits",
-      "https://www.carfac.ca/en/who-can-join"
-    ],
-    "last_checked": "2026-12-30"
-  },
-  {
     "name": "Design Institute of Australia",
     "short": "DIA",
     "country": "Australia",
@@ -422,21 +406,6 @@
     "last_checked": "2026-12-30"
   },
   {
-    "name": "International Society for Music Education",
-    "short": "ISME",
-    "country": "International",
-    "field": "Arts",
-    "focus": "Teaching and studying music",
-    "benefits": "Members can read music education journals, attend specialist seminars and get discounts on events.",
-    "eligibility": "Anyone interested in music education can join, including teachers, researchers, performers and students.",
-    "url": "https://www.isme.org/membership",
-    "sources": [
-      "https://www.isme.org/membership",
-      "https://www.isme.org/about-us/faq"
-    ],
-    "last_checked": "2026-12-30"
-  },
-  {
     "name": "Japan Graphic Designers Association",
     "short": "JAGDA",
     "country": "Japan",
@@ -539,21 +508,6 @@
       "https://www.riba.org/work/member-benefits/chartered-member/"
     ],
     "resource_url": "https://www.riba.org/",
-    "last_checked": "2026-12-30"
-  },
-  {
-    "name": "Royal Photographic Society",
-    "short": "RPS",
-    "country": "United Kingdom",
-    "field": "Arts",
-    "focus": "Photography",
-    "benefits": "Members receive the society’s photography journal and newsletters.",
-    "eligibility": "Anyone can join, with separate options for people in the UK and abroad.",
-    "url": "https://rps.org/membership/join-the-rps/",
-    "sources": [
-      "https://rps.org/membership/join-the-rps/",
-      "https://rps.org/membership"
-    ],
     "last_checked": "2026-12-30"
   },
   {

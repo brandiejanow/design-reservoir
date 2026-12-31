@@ -2,16 +2,15 @@
 const industries = {
   Architecture: "Architecture & Built Environment",
   Design: "Cross-disciplinary Design",
-  Galleries: "Arts & Cultural Heritage",
-  Museums: "Arts & Cultural Heritage",
+  Galleries: "GLAM",
+  Museums: "GLAM",
   Libraries: "Research, History & Education",
   Archives: "Research, History & Education",
-  Arts: "Arts & Cultural Heritage",
   Technology: "Digital / UX / Product"
 };
 export function family(field) {
   if (["Archives","Galleries","Libraries","Museums"].includes(field)) return "GLAM";
-  if (["Science","Technology","Engineering","Arts","Mathematics"].includes(field)) return "STEAM";
+  if (["Science","Technology","Engineering","Mathematics"].includes(field)) return "STEAM";
   return "Design";
 }
 export function memberName(m) {

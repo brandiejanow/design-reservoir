@@ -133,16 +133,6 @@
     ]
   },
   {
-    "name": "Instituto de Estudios Imaginativos 2027: Application Deadline",
-    "focus": "Imagination as a way to study art, science and culture",
-    "outcome": "Museo Tamayo and the Institute Art Gender Nature select participants for in-person sessions in Mexico City from February through July.",
-    "eligibility": "Anyone interested in art, science and culture can apply without prior experience. Participants must attend at least 80% of sessions in Mexico City, including weekends.",
-    "scope": "unspecified",
-    "eligibility_sources": [
-      "https://museotamayo.org/agenda/instituto-de-estudios-imaginativos-2027"
-    ]
-  },
-  {
     "name": "RIXARCH 2027: Abstract Deadline",
     "focus": "How architects develop, test and teach design ideas",
     "outcome": "RISEBA considers abstracts for presentations at its architecture conference in Riga, Latvia.",
@@ -337,16 +327,6 @@
       "https://cc.acm.org/2027/submit/papers/",
       "https://cc.acm.org/2027/submit/pictorials/",
       "https://cc.acm.org/2027/submit/artworks/"
-    ]
-  },
-  {
-    "name": "SIGGRAPH 2027: Art Papers Submission Deadline",
-    "focus": "How artists use computers to make and study art",
-    "outcome": "Authors present accepted work in Anaheim. ACM publishes the papers in a special journal issue and archives them in the ACM Digital Library.",
-    "eligibility": "Artists, designers, engineers, scientists, architects, craftspeople and educators exploring art and technology can submit.",
-    "scope": "unspecified",
-    "eligibility_sources": [
-      "https://s2027.siggraph.org/program/art-papers/"
     ]
   },
   {
@@ -736,16 +716,6 @@
     "scope": "unspecified",
     "eligibility_sources": [
       "https://researchthroughdesign.org/call-for-contributions/"
-    ]
-  },
-  {
-    "name": "ACM DIS 2027: Interactivity & Arts Submission Deadline",
-    "focus": "Interactive art, working prototypes and digital experiences",
-    "outcome": "A jury selects works for an exhibition at the Stockholm conference. The ACM Digital Library publishes the accompanying contributions and videos, and at least one author must attend in person.",
-    "eligibility": "Artists, designers and researchers can propose interactive work. At least one author must register and attend in Stockholm.",
-    "scope": "unspecified",
-    "eligibility_sources": [
-      "https://dis.acm.org/2027/interactivity-arts/"
     ]
   },
   {

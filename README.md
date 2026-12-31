@@ -1,6 +1,6 @@
 # Design Reservoir
 
-A curated academic-facing research index across design, futures and foresight, and STEAM (science, technology, engineering, arts and mathematics). It connects research, institutions, methods, education, professional pathways, opportunities and relevant recurring public platforms.
+A curated reference index for design, design-related futures and foresight, STEAM and GLAM. Standalone art programming and general cultural listings are outside its scope. It includes design collections, interdisciplinary scientific and technical research, and professional resources for galleries, libraries, archives and museums.
 
 **Design Reservoir** began circa 2020 as a collection maintained manually by [Brandie Janow](https://brandiejanow.com/) in spreadsheets and Airtable. In 2026, it moved to GitHub as a maintained, searchable and versioned public resource.
 
