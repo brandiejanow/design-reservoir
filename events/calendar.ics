@@ -49,17 +49,17 @@ URL:https://www.cca.qc.ca/en/events/102187/online-transcription-siza-sket
  chbooks
 END:VEVENT
 BEGIN:VEVENT
-UID:to0o4u@design-reservoir
+UID:vtmbow@design-reservoir
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20260213
-DTEND;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270122
 SUMMARY:PLATFORM: Simone Brewster
 LOCATION:London\, United Kingdom
 DESCRIPTION:Announced dates\; confirm with organizer. Free Design Museum 
- display exploring objects\, furniture and spatial installations by conte
- mporary British designer Simone Brewster\, with an accompanying museum p
- ublication.
-URL:https://designmuseum.org/exhibitions/platform-simone-brewster
+ display examining furniture\, jewelry and spatial installations by conte
+ mporary British designer Simone Brewster. Level 1\; no booking required.
+URL:https://designmuseum.org/exhibitions-and-displays/platform-simone-bre
+ wster
 END:VEVENT
 BEGIN:VEVENT
 UID:7bi6o6@design-reservoir
@@ -1334,6 +1334,21 @@ URL:https://www.design.upenn.edu/events/design-nature-now-ho-chi-minh-cit
  y
 END:VEVENT
 BEGIN:VEVENT
+UID:3uf42j@design-reservoir
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270130
+SUMMARY:MAD IAP 2027
+LOCATION:Cambridge\, Massachusetts\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. MIT Morningside Aca
+ demy for Design independent activities program covering museum activity 
+ carts\, material fabrication\, instrument design and collaboration with 
+ AI. Individual activities have separate dates and eligibility\; several 
+ are restricted to MIT students or community members. Registration or lot
+ tery may be required\; some sessions are full.
+URL:https://design.mit.edu/events/2027-mad-iap
+END:VEVENT
+BEGIN:VEVENT
 UID:t936qs@design-reservoir
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270105
@@ -1585,6 +1600,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. Free TOTO GALLERY·
 URL:https://info.jp.toto.com/gallerma/ex270114/top/index_e.htm
 END:VEVENT
 BEGIN:VEVENT
+UID:1nk79tq@design-reservoir
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270126
+SUMMARY:Damongo & Yendi: Strategies for two emerging capitals
+LOCATION:Damongo and Yendi\, Ghana
+DESCRIPTION:Announced dates\; confirm with organizer. Les Ateliers de Cer
+ gy urban planning workshops with Ghanaian and international professional
+ s. Two five-day sessions use field visits\, stakeholder meetings and tea
+ m proposals to inform local spatial plans. Application deadline passed N
+ ovember 8\, 2026\; public presentations are planned but access details a
+ re not stated.
+URL:https://www.ateliers.org/en/workshops/250/
+END:VEVENT
+BEGIN:VEVENT
 UID:qlwwep@design-reservoir
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270114
@@ -1646,6 +1676,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Sixth edition\, Rhy
 URL:https://www.afalula.com/en/alula-arts-festival-2027-opens-15-january-
  under-the-rhythms-of-the-earth-theme-led-by-flagship-exhibition-athar-al
  athar/
+END:VEVENT
+BEGIN:VEVENT
+UID:cc8pqb@design-reservoir
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:BOUNCE Live 2027
+LOCATION:Dublin\, Ireland
+DESCRIPTION:Announced dates\; confirm with organizer. Annual conference a
+ t Trinity College Dublin Arts Building\, 10 a.m. to 6 p.m. Speakers disc
+ uss letterpress\, publishing\, service design\, fashion\, digital techno
+ logy and universal design. Tickets are sold separately\; current price a
+ nd availability should be checked with organizer.
+URL:https://www.bouncecreative.ie/live-event
 END:VEVENT
 BEGIN:VEVENT
 UID:1rs48jr@design-reservoir
@@ -2578,6 +2622,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Fifth edition of a
 URL:https://www.capetownfurnitureweek.co.za/
 END:VEVENT
 BEGIN:VEVENT
+UID:19k8hj7@design-reservoir
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:Tokyo Design Forum 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Announced dates\; confirm with organizer. English-language de
+ sign and product conference in Shibuya with a welcome evening and two da
+ ys of talks by product designers\, researchers and educators. Topics inc
+ lude AI\, design tools\, decision-making and digital product development
+ . Organizer reports that passes are full\; waitlist only.
+URL:https://www.tokyodesignforum.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:35wugj@design-reservoir
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270218
@@ -2975,6 +3033,22 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of the W
  5\, 2026. Exact session venue\, online access and current fees not confi
  rmed\; homepage still contains the 2025 program.
 URL:https://fiveislandsaiconference.com/call-for-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:vwy65h@design-reservoir
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:21st International Conference on Design Principles & Practices: D
+ esign Tolerances
+LOCATION:Dublin / Online\, Ireland
+DESCRIPTION:Announced dates\; confirm with organizer. Interdisciplinary c
+ onference with TU Dublin School of Art & Design on design education\, ma
+ terial choices\, social and ecological questions\, and speculative appro
+ aches. In-person and online participation. Current regular presenter fee
+ s USD 555 in person or USD 245 online\; online audience pass USD 155. La
+ te proposal deadline February 10.
+URL:https://designprinciplesandpractices.com/2027-conference
 END:VEVENT
 BEGIN:VEVENT
 UID:1it8cm1@design-reservoir
