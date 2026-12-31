@@ -14,6 +14,12 @@ The repository is the source of truth. The human-readable master table lives in 
 
 The homepage combines resources, memberships and recurring design weeks. An association already in the directory counts once. Counts come from the current data files; the generated browse manifest records the totals for the static reference pages. Counts refer to separate collections and are not evidence of readership or institutional use.
 
+## Careers
+
+[Careers](careers/) links each position to the employer’s own vacancy or recruitment service. Keep these vacancies in [data/careers.json](data/careers.json), separate from calls and permanent resources. Record the official title, employer, location (country last), category (Design, GLAM or STEAM), direct HTTPS URL, deadline and date checked. Enter both dates as YYYY-MM-DD. Leave the deadline as an empty string when the employer gives none.
+
+Check each vacancy at the source daily. Confirm the role, location, date and availability of applications before updating `checked`. Remove filled, withdrawn or expired posts. Both the searchable directory and [plain list](browse/careers/) omit past deadlines and records that have gone more than a week without verification. Run `node scripts/build_reference.mjs` to refresh the plain list and validate the data.
+
 ## Memberships
 
 [Memberships](memberships/) lists professional associations that individuals can join. The location filter refers to the organization. Check the italic line for applicant requirements. Use [data/memberships.json](data/memberships.json) for the subject, benefits, eligibility, official membership link, sources and date checked. Include `resource_url` when the organization already has an entry in the master CSV. Use the same URL as that entry to keep it searchable once. Check both student and international options before adding a group.

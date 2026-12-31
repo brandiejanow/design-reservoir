@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Careers | Design Reservoir</title>
+  <meta name="description" content="Find jobs in design, science, technology, engineering, the arts, mathematics, galleries, libraries, archives and museums. Apply directly with each employer.">
+  <link rel="canonical" href="https://designreservoir.design/careers/">
+  <link rel="icon" type="image/png" href="../assets/favicon.png?v=20261018square">
+  <link rel="stylesheet" href="../styles.css?v=20261230members">
+  <link rel="stylesheet" href="./styles.css?v=20261231">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Careers | Design Reservoir">
+  <meta property="og:description" content="Search international positions in design, STEAM and GLAM. Each title opens the employer’s vacancy.">
+  <meta property="og:url" content="https://designreservoir.design/careers/">
+  <meta property="og:site_name" content="Design Reservoir">
+  <meta property="og:image" content="https://designreservoir.design/assets/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="page-careers">
+  <header id="top" class="site-nav">
+    <a class="site-home" href="../">Design Reservoir</a>
+    <nav class="desktop-nav" aria-label="Sections">
+
+      <a href="../atlas/">Design Atlas</a>
+      <a href="../design-weeks/">Design Weeks</a>
+      <a href="../events/">Events Calendar</a>
+      <a href="../calls/">Calls &amp; Deadlines</a>
+      <a href="../memberships/">Memberships</a>
+      <a href="../careers/" class="active" aria-current="page">Careers</a>
+      <a href="../events/archive.html">Archive</a>
+    </nav>
+    <details class="mobile-nav">
+      <summary>Explore <span class="menu-symbol" aria-hidden="true">☰</span></summary>
+      <nav aria-label="Mobile sections">
+        <a href="../">All Resources</a>
+
+        <a href="../atlas/">Design Atlas</a>
+        <a href="../design-weeks/">Design Weeks</a>
+        <a href="../events/">Events Calendar</a>
+        <a href="../calls/">Calls &amp; Deadlines</a>
+        <a href="../memberships/">Memberships</a>
+        <a href="../careers/" class="active" aria-current="page">Careers</a>
+        <a href="../events/archive.html">Archive</a>
+      </nav>
+    </details>
+    <span class="name" aria-label="Brandie Janow logo"><img src="../assets/b-logo.svg" alt=""></span>
+  </header>
+  <main>
+    <section class="hero compact-hero">
+      <h1>Careers</h1>
+      <p class="intro">Find positions around the world in design, science, technology, engineering, the arts and mathematics (STEAM), and in galleries, libraries, archives and museums (GLAM).</p>
+    </section>
+    <section class="directory" aria-label="Find a position">
+      <div class="toolbar" id="filters" hidden>
+        <label class="search"><span>Search</span><input id="q" type="search" placeholder="Position, employer or city…" autocomplete="off"></label>
+        <label><span>Field</span><select id="field">
+          <option value="">All fields</option><option>Design</option><option>GLAM</option><option>STEAM</option>
+        </select></label>
+        <label><span>Location</span><select id="place"><option value="">All locations</option></select></label>
+        <label class="order"><span>Sort by</span><select id="sort">
+          <option value="deadline">Closing date</option><option value="title">Position A–Z</option><option value="employer">Employer A–Z</option>
+        </select></label>
+      </div>
+      <div class="directory-head">
+        <p id="resultCount" role="status" aria-live="polite"></p>
+        <button type="button" id="clear" hidden>Clear filters</button>
+      </div>
+      <p id="fallback"><a href="../browse/careers/">View the list without filters</a></p>
+      <div id="results"></div>
+      <p id="empty" hidden>No positions match your search. Try a different term or clear the filters.</p>
+      <aside class="careers-note" aria-label="About these listings"><p>Design Reservoir is an independent directory. Each title links to the employer’s listing. Employers manage applications and may change or close a vacancy at any time. Please check eligibility and deadlines on the linked page.</p></aside>
+    </section>
+  </main>
+  <footer class="reservoir-footer"><p>Curated by Brandie Janow</p><nav aria-label="Footer navigation"><a href="https://www.brandiejanow.com/" target="_top">BrandieJanow.com</a><a href="#top" class="back-to-top">Back to top</a></nav></footer>
+  <script type="module" src="./app.js?v=20261231"></script>
+</body>
+</html>

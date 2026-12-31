@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://designreservoir.design/careers/</loc></url>
   <url><loc>https://designreservoir.design/atlas/</loc></url>
   <url><loc>https://designreservoir.design/research-tools/</loc></url>
   <url><loc>https://designreservoir.design/futures/</loc></url>
@@ -9,4 +10,5 @@
   <url><loc>https://designreservoir.design/research-notes/2026-12/</loc></url>
   <url><loc>https://designreservoir.design/memberships/</loc></url>
   <url><loc>https://designreservoir.design/browse/</loc></url>
+  <url><loc>https://designreservoir.design/browse/careers/</loc></url>
 </urlset>
