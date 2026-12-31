@@ -2695,6 +2695,20 @@ DESCRIPTION:Announced dates\; confirm with organizer. Bechtler Museum of
 URL:https://www.bechtler.org/upcoming/where-we-gather-snohetta
 END:VEVENT
 BEGIN:VEVENT
+UID:628v2b@design-reservoir
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Tulane Architecture Lecture: Shelby Doyle and Kelley Murphy
+LOCATION:New Orleans\, Louisiana\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Public invited lect
+ ure with editors of Claying Architecture\, a volume examining ceramic ad
+ ditive manufacturing and its relationships to technology\, environment a
+ nd culture. Tulane spring program lists Thomson Hall\, Room 202\; indivi
+ dual lecture time and admission fee not separately confirmed.
+URL:https://architecture.tulane.edu/events/2026-27-lecture-series
+END:VEVENT
+BEGIN:VEVENT
 UID:j3himg@design-reservoir
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270222
@@ -2924,6 +2938,21 @@ DESCRIPTION:Announced dates\; confirm with organizer. International sympo
   program. On-site in English. Free attendance with advance registration 
  and limited capacity\; optional activities may cost extra.
 URL:https://www.artun.ee/en/calendar/accessory-design-futures-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:1efsv06@design-reservoir
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Building Postcarbon Futures: Land\, Justice\, and Energy Transiti
+ ons
+LOCATION:New Orleans\, Louisiana\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Tulane Center on Cl
+ imate Change and Urbanism and the Gulf Coast Climate Futures Project con
+ vene Billy Fleming and contributors to discuss land\, justice and energy
+  transitions. Public spring lecture program\; 5:15–6:30 p.m. Central t
+ ime\, Thomson Hall\, Room 202. Admission fee not stated.
+URL:https://architecture.tulane.edu/events/2026-27-lecture-series
 END:VEVENT
 BEGIN:VEVENT
 UID:u57gof@design-reservoir
