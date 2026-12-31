@@ -9,7 +9,7 @@ The repository is the source of truth. The human-readable master table lives in 
 ## Reading the resource counts
 
 <!-- counts:start -->
-**751 searchable records**: 668 resources and 83 recurring design weeks. The directory includes 44 memberships. 447 current or forthcoming events and 101 calls for submissions.
+**708 searchable records**: 625 resources and 83 recurring design weeks. The directory includes 41 memberships. 390 current or forthcoming events and 98 calls for submissions.
 <!-- counts:end -->
 
 The homepage combines resources, memberships and recurring design weeks. An association already in the directory counts once. Counts come from the current data files; the generated browse manifest records the totals for the static reference pages. Counts refer to separate collections and are not evidence of readership or institutional use.

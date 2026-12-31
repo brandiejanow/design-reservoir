@@ -1,12 +1,12 @@
 {
-  "records": 751,
-  "resources": 668,
+  "records": 708,
+  "resources": 625,
   "weeks": 83,
-  "memberships": 44,
-  "groups": 281,
-  "events": 447,
-  "calls": 101,
-  "sitemapUrls": 309,
+  "memberships": 41,
+  "groups": 268,
+  "events": 390,
+  "calls": 98,
+  "sitemapUrls": 296,
   "paths": [
     {
       "name": "21_21 DESIGN SIGHT",
@@ -303,12 +303,6 @@
       "path": "browse/weeks/arctic-design-week-1k9zsl1/"
     },
     {
-      "name": "Art Basel",
-      "url": "https://www.artbasel.com/",
-      "description": "Global art-market platform with fairs in Basel, Hong Kong, Paris and Miami Beach, including significant design-adjacent programming.",
-      "path": "browse/resources/art-basel-tz3k0b/"
-    },
-    {
       "name": "Art Institute of Chicago Open Collection",
       "url": "https://www.artic.edu/collection",
       "description": "Art Institute of Chicago searchable artworks, photographs, prints and decorative arts collection records.",
@@ -327,12 +321,6 @@
       "path": "browse/resources/arts-at-cern-vn7uy7/"
     },
     {
-      "name": "Artvee",
-      "url": "https://artvee.com/",
-      "description": "Search and download historic artworks and illustrations identified as public domain, with item-level sourcing.",
-      "path": "browse/resources/artvee-1du717n/"
-    },
-    {
       "name": "arXiv",
       "url": "https://arxiv.org/",
       "description": "Open preprint repository spanning mathematics, physics, computer science and related research areas. Preprints are not necessarily peer reviewed.",
@@ -343,12 +331,6 @@
       "url": "https://www.ashrae.org/",
       "description": "Building-services society supporting heating, refrigeration, ventilation and air-conditioning practice through research, technical standards, handbooks and education. Addresses indoor environmental conditions and building energy performance.",
       "path": "browse/resources/ashrae-1pr7912/"
-    },
-    {
-      "name": "Asia Art Archive Research Collections",
-      "url": "https://aaa.org.hk/en/collections/",
-      "description": "Research archives and library collections documenting artistic and cultural practices across Asia, including original documents, exhibition records and visual materials.",
-      "path": "browse/resources/asia-art-archive-research-collections-1vzpgxj/"
     },
     {
       "name": "AskNature: Biomimicry Knowledge Base",
@@ -519,12 +501,6 @@
       "path": "browse/resources/awagami-factory-o96y5d/"
     },
     {
-      "name": "B Lab",
-      "url": "https://www.bcorporation.net/en-us/",
-      "description": "A nonprofit network transforming the global economy to benefit all people, communities, and the planet.",
-      "path": "browse/resources/b-lab-r72req/"
-    },
-    {
       "name": "Bangkok Design Week",
       "url": "https://www.bangkokdesignweek.com/bkkdw2027",
       "description": "Bangkok, Thailand. 18–28 February 2027. Bangkok Design Week's tenth edition on Design to Last, exploring how cities, communities, enterprises and creative disciplines adapt and evolve through long-term thinking and design practice.",
@@ -597,22 +573,10 @@
       "path": "browse/resources/biennale-architettura-venice-architecture-biennale-1rh5ewa/"
     },
     {
-      "name": "Biennale Arte (Venice Art Biennale)",
-      "url": "https://www.labiennale.org/en/art/2026",
-      "description": "La Biennale di Venezia's recurring international art exhibition, including national pavilions, commissions and public programs. The 2026 edition is In Minor Keys.",
-      "path": "browse/resources/biennale-arte-venice-art-biennale-xhny5p/"
-    },
-    {
       "name": "Biennale Internationale Design Saint-Étienne",
       "url": "https://www.biennale-design.com/saint-etienne/2025/en/",
       "description": "French international design biennial with exhibitions, conferences and workshops. The 2025 edition examined resources and possible futures.",
       "path": "browse/resources/biennale-internationale-design-saint-etienne-onp22h/"
-    },
-    {
-      "name": "Biennale of Sydney",
-      "url": "https://www.biennaleofsydney.art/",
-      "description": "Recurring international contemporary art exhibition with commissions, cultural exchange and public programs across Sydney institutions and venues.",
-      "path": "browse/resources/biennale-of-sydney-5n97p8/"
     },
     {
       "name": "Biennial of Design Ljubljana (BIO)",
@@ -651,12 +615,6 @@
       "path": "browse/resources/black-architects-and-interior-designers-association-baida-xmi72r/"
     },
     {
-      "name": "Blick Art Materials: Lesson Plans",
-      "url": "https://www.dickblick.com/lesson-plans/",
-      "description": "Retailer-produced collection of freely readable visual art lesson plans organized by grade level, with step-by-step material and technique demonstrations. Retained for the original teaching collection rather than its commercial supply catalog. Standards alignment is the publisher's claim; materials lists may promote products.",
-      "path": "browse/resources/blick-art-materials-lesson-plans-1e6fvox/"
-    },
-    {
       "name": "Board of Innovation",
       "url": "https://www.boardofinnovation.com/tools/",
       "description": "Open-access design methods and toolkits for developing products, services and business proposals.",
@@ -669,12 +627,6 @@
       "path": "browse/weeks/bogota-design-festival-b14dv4/"
     },
     {
-      "name": "BRAFA Art Fair",
-      "url": "https://www.brafa.art/en",
-      "description": "Brussels fair bringing together international galleries across art, decorative arts and collectible design.",
-      "path": "browse/resources/brafa-art-fair-yxp6qs/"
-    },
-    {
       "name": "Branches from the Same Tree: National Academies",
       "url": "https://www.nationalacademies.org/read/24988/chapter/1",
       "description": "2018 peer-reviewed National Academies consensus study examining evidence for integrating humanities and arts with science, engineering and medicine in higher education; freely readable online.",
@@ -685,18 +637,6 @@
       "url": "https://breadandheartfestival.al/",
       "description": "Tirana architecture festival bringing local and international architects together through talks, exhibitions, workshops and cultural programming.",
       "path": "browse/resources/bread-and-heart-festival-zs7fyf/"
-    },
-    {
-      "name": "British Council Cultural Relations and Development",
-      "url": "https://www.britishcouncil.org/sites/default/files/20240522_cultural_relations_development_report_pdf_v.02_0.pdf",
-      "description": "British Council research report exploring the role of cultural relations in development.",
-      "path": "browse/resources/british-council-cultural-relations-and-development-110el1d/"
-    },
-    {
-      "name": "British Council Global Perceptions 2023",
-      "url": "https://www.britishcouncil.org/sites/default/files/global_perceptions_2023_how_18-34_year_olds_see_the_uk_and_the_world.pdf",
-      "description": "British Council survey report on international perceptions among people aged 18 to 34.",
-      "path": "browse/resources/british-council-global-perceptions-2023-mop8sh/"
     },
     {
       "name": "British Library Endangered Archives Programme",
@@ -745,12 +685,6 @@
       "url": "https://praha.camp/",
       "description": "Prague-based platform for public discussion, exhibitions and education on architecture, urban development and metropolitan planning.",
       "path": "browse/resources/camp-center-for-architecture-and-metropolitan-planning-1vvudg4/"
-    },
-    {
-      "name": "Canadian Artists’ Representation / Le Front des artistes canadiens (CARFAC)",
-      "url": "https://www.carfac.ca/en/join",
-      "description": "Fees and rights for visual artists. Artists can consult guides to copyright, taxes, fees and grants.",
-      "path": "browse/resources/canadian-artists-representation-le-front-des-artistes-canadiens-carfac-1xgmu5m/"
     },
     {
       "name": "Canadian Centre for Architecture",
@@ -897,12 +831,6 @@
       "path": "browse/resources/collectible-118sjkp/"
     },
     {
-      "name": "College Art Association (CAA)",
-      "url": "https://www.collegeart.org/",
-      "description": "Scholarly and professional association for art history, visual art, design and museum education, publishing research and convening an annual conference of academics, artists, curators and educators.",
-      "path": "browse/resources/college-art-association-caa-tabdk0/"
-    },
-    {
       "name": "Commercial Real Estate Development Association (CREDA, formerly NAIOP)",
       "url": "https://www.credaglobal.org/",
       "description": "Commercial real estate development association offering industry research, education, advocacy and chapter networks. Formerly NAIOP, it adopted the Commercial Real Estate Development Association name on July 1, 2026.",
@@ -1029,12 +957,6 @@
       "path": "browse/resources/creative-industries-policy-and-evidence-centre-creative-pec-oq026j/"
     },
     {
-      "name": "Creative Mentor Network",
-      "url": "https://www.creativementornetwork.org/",
-      "description": "UK charity widening access to the creative industries through structured mentoring and career support.",
-      "path": "browse/resources/creative-mentor-network-1pbkutm/"
-    },
-    {
       "name": "CreativePro Week",
       "url": "https://creativeproweek.com/",
       "description": "Annual creative software training conference on publishing, design production and Adobe workflows. Next confirmed edition: Phoenix and online, June 7–11, 2027.",
@@ -1063,12 +985,6 @@
       "url": "https://composite-indicators.jrc.ec.europa.eu/cultural-creative-cities-monitor/",
       "description": "Benchmarking platform for cultural and creative activity across 196 selected European cities. The 2023 methodological update compares three reference years, most recently 2019 in that edition. Documentation covers indicators, city selection and statistical assessment. Useful for comparative cultural policy and index construction.",
       "path": "browse/resources/cultural-and-creative-cities-monitor-european-commission-jrc-6d7nui/"
-    },
-    {
-      "name": "Culturalyst Dallas",
-      "url": "https://dallas.culturalyst.com/explore",
-      "description": "Free Dallas arts and culture directory connecting artists, creative practitioners, organizations, public programs, events and calls for opportunities. Developed with TACA and the City of Dallas Office of Arts and Culture.",
-      "path": "browse/resources/culturalyst-dallas-gxn6wi/"
     },
     {
       "name": "Cumulus Association",
@@ -1569,12 +1485,6 @@
       "path": "browse/resources/dongdaemun-design-plaza-ddp-7tj9no/"
     },
     {
-      "name": "Dot Ateliers",
-      "url": "https://dotateliers.space/",
-      "description": "Accra-based creative residency and hub providing resources and collaborative opportunities for artists and designers.",
-      "path": "browse/resources/dot-ateliers-1wmnrw5/"
-    },
-    {
       "name": "Dovetail",
       "url": "https://dovetail.com/",
       "description": "Qualitative research repository and analysis platform for organizing interviews, transcripts, observations and user feedback, particularly for service, product and design research.",
@@ -1947,12 +1857,6 @@
       "path": "browse/resources/getty-art-architecture-thesaurus-aat-15f2ltv/"
     },
     {
-      "name": "Getty Open Content Program",
-      "url": "https://www.getty.edu/projects/open-content-program/",
-      "description": "Getty initiative providing high-resolution public-domain collection images for teaching and research.",
-      "path": "browse/resources/getty-open-content-program-lxhm3c/"
-    },
-    {
       "name": "Getty Research Institute",
       "url": "https://www.getty.edu/research-institute/",
       "description": "Research institute for art history and visual culture with a research library, special collections, archives and scholarly resources.",
@@ -2029,12 +1933,6 @@
       "url": "https://www.hackinggutenberg.berlin/",
       "description": "Berlin experimental letterpress workshop combining historical printing technologies with digital fabrication, research and publishing.",
       "path": "browse/resources/hacking-gutenberg-16shte/"
-    },
-    {
-      "name": "Hahnemühle FineArt",
-      "url": "https://www.hahnemuehle.com/",
-      "description": "German paper company providing archival materials for printmaking, photography, drawing and fine-art reproduction.",
-      "path": "browse/resources/hahnemuhle-fineart-d35pp1/"
     },
     {
       "name": "Hamilton Wood Type & Printing Museum",
@@ -2193,12 +2091,6 @@
       "path": "browse/resources/institution-of-engineering-and-technology-iet-1btnxzc/"
     },
     {
-      "name": "Instituto Moreira Salles Archives",
-      "url": "https://ims.com.br/",
-      "description": "Brazilian cultural institute with collections related to photography, music, literature, print and cultural history.",
-      "path": "browse/resources/instituto-moreira-salles-archives-1o31eo1/"
-    },
-    {
       "name": "Intentional Spaces: The Power of Place (Roadmap, 2026)",
       "url": "https://www.artsandmindlab.org/resource/the-intentional-spaces-the-power-of-place-roadmap/",
       "description": "Strategic roadmap from the International Arts + Mind Lab at Johns Hopkins School of Medicine. Proposes research, education, evaluation and policy priorities for neuroarchitecture and environmental design, informed by literature and stakeholder consultation. Free to read; no explicit reuse license was identified.",
@@ -2295,12 +2187,6 @@
       "path": "browse/resources/international-museum-day-1rygy6t/"
     },
     {
-      "name": "International Society for Music Education (ISME)",
-      "url": "https://www.isme.org/membership",
-      "description": "Teaching and studying music. Members can read music education journals, attend specialist seminars and get discounts on events.",
-      "path": "browse/resources/international-society-for-music-education-isme-f9jt00/"
-    },
-    {
       "name": "International Union of Architects (UIA)",
       "url": "https://www.uia-architectes.org/en/",
       "description": "Global federation of national architecture organizations promoting architecture, professional exchange and international cooperation.",
@@ -2349,34 +2235,10 @@
       "path": "browse/resources/iss-african-futures-1xiamu8/"
     },
     {
-      "name": "Istanbul Biennial",
-      "url": "https://bienal.iksv.org/en",
-      "description": "International contemporary art biennial organized by the Istanbul Foundation for Culture and Arts, with exhibitions, public programs and publications.",
-      "path": "browse/resources/istanbul-biennial-d4vtve/"
-    },
-    {
       "name": "Ithra: Charting the Transformation",
       "url": "https://www.ithra.com/files/2216/6186/1276/ITHRA_CHARTING_THE_TRANSFORMATION_EN_Website_compressed.pdf",
       "description": "Ithra research report examining the development of Saudi cultural and creative industries.",
       "path": "browse/resources/ithra-charting-the-transformation-zgc5w3/"
-    },
-    {
-      "name": "Ithra: Culture in the 21st Century",
-      "url": "https://www.ithra.com/files/3516/6186/1250/ITHRA_MAPPING_CULTRE_EN_Website_compressed.pdf",
-      "description": "Ithra study documenting cultural participation and consumption patterns across the Middle East and North Africa.",
-      "path": "browse/resources/ithra-culture-in-the-21st-century-c70blr/"
-    },
-    {
-      "name": "Jackson's Art",
-      "url": "https://www.jacksonsart.com/",
-      "description": "Art-materials retailer providing painting, printmaking and drawing supplies with educational articles.",
-      "path": "browse/resources/jackson-s-art-1xz02gw/"
-    },
-    {
-      "name": "Jan van Eyck Academie",
-      "url": "https://www.janvaneyck.nl/",
-      "description": "Multidisciplinary post-academic institute offering residencies, studios, laboratories and research for artists and designers.",
-      "path": "browse/resources/jan-van-eyck-academie-4rssiu/"
     },
     {
       "name": "Japan Graphic Designers Association (JAGDA)",
@@ -2427,12 +2289,6 @@
       "path": "browse/resources/kek-contemporary-architecture-centre-1u1xsqo/"
     },
     {
-      "name": "Khan Academy Art History",
-      "url": "https://www.khanacademy.org/humanities/art-history",
-      "description": "Free digital lessons in art history, material culture and global visual traditions.",
-      "path": "browse/resources/khan-academy-art-history-hgp0f2/"
-    },
-    {
       "name": "King Abdulaziz Center for World Culture (Ithra)",
       "url": "https://www.ithra.com/en",
       "description": "Saudi cultural center offering exhibitions, library services, film programs and public cultural learning.",
@@ -2443,12 +2299,6 @@
       "url": "https://www.darah.org.sa/",
       "description": "Saudi historical research institution preserving documentary archives, manuscripts, photographs and historical materials.",
       "path": "browse/resources/king-abdulaziz-foundation-for-research-and-archives-darah-1x9x3fi/"
-    },
-    {
-      "name": "Kingdom Creatives Public Resources",
-      "url": "https://kingdomcreatives.io/resources/",
-      "description": "Reference page collecting Saudi cultural institutions, field sources and sector reports.",
-      "path": "browse/resources/kingdom-creatives-public-resources-193v176/"
     },
     {
       "name": "Knowledge of Design",
@@ -2683,12 +2533,6 @@
       "url": "https://www.materiom.org/solutions/commons",
       "description": "Biomaterials database and contributor community sharing formulations, processes and material-property information for design and research. Free account access is advertised. Recipes and contributed measurements support experimentation, not certification that a material is safe or suitable for a particular product.",
       "path": "browse/resources/materiom-commons-gc1ixf/"
-    },
-    {
-      "name": "Mathaf Encyclopedia of Modern and Contemporary Arab Art",
-      "url": "https://mathaf.org.qa/en/encyclopedia/",
-      "description": "Bilingual scholarly reference from Mathaf offering peer-reviewed artist biographies, essays, contributor profiles and contextual material on modern and contemporary Arab art. Provides a regional research collection distinct from the museum's general visitor information.",
-      "path": "browse/resources/mathaf-encyclopedia-of-modern-and-contemporary-arab-art-pf0tqf/"
     },
     {
       "name": "MAXQDA",
@@ -2943,12 +2787,6 @@
       "path": "browse/resources/national-fire-protection-association-nfpa-1ywcjmf/"
     },
     {
-      "name": "National Gallery of Art Open Access",
-      "url": "https://www.nga.gov/artworks/free-images-and-open-access",
-      "description": "Official image access program for public-domain artworks in the U.S. National Gallery of Art's holdings.",
-      "path": "browse/resources/national-gallery-of-art-open-access-wbrtp5/"
-    },
-    {
       "name": "National Industrial Design Day",
       "url": "https://www.idsa.org/events/national-industrial-design-day/",
       "description": "U.S. annual observance on 5 March led by IDSA to recognize industrial design and its contribution to society and the economy.",
@@ -3061,12 +2899,6 @@
       "url": "https://www.nomad-circle.com/",
       "description": "Traveling collectible design and art fair staged in distinctive architectural settings around the world.",
       "path": "browse/resources/nomad-1r39y45/"
-    },
-    {
-      "name": "Norient: Sound, Culture and Research",
-      "url": "https://norient.com/specials",
-      "description": "Independent Swiss publishing and curatorial platform examining music, sound and cultural life through essays, podcasts, films, photography and research. Its collections include Norient City Sounds, TIMEZONES and the Norient Academic Online Journal archive, with named contributors and editors. Public material coexists with paid membership for archive search and selected digital publications; books and event participation have separate terms.",
-      "path": "browse/resources/norient-sound-culture-and-research-1ahdu2r/"
     },
     {
       "name": "NYCxDESIGN Festival",
@@ -3375,12 +3207,6 @@
       "path": "browse/resources/red-dot-design-museum-singapore-6tni0c/"
     },
     {
-      "name": "Red Sea International Film Festival",
-      "url": "https://redseafilmfest.com/",
-      "description": "Saudi film festival and professional platform connecting cinema, makers, screenings and related industry initiatives.",
-      "path": "browse/resources/red-sea-international-film-festival-1rzp3cw/"
-    },
-    {
       "name": "Regenerative Ecologies of Design & Production (RED&Pro)",
       "url": "https://cordis.europa.eu/project/id/101286792",
       "description": "Horizon Europe research and innovation project coordinated by Fab Lab Barcelona at IAAC (2026–2029). Thirteen consortium partners across nine countries plan six bioregional pilot laboratories linking regenerative design, local materials, traditional craft, digital fabrication and social participation. Planned research deliverables include a regenerative design framework, six Research-through-Design pilot studies, an 18-module Hybrid Design Academy, an open digital materials repository and policy briefs. These are project aims, not demonstrated outcomes.",
@@ -3477,12 +3303,6 @@
       "path": "browse/resources/royal-institute-of-british-architects-riba-1k02miq/"
     },
     {
-      "name": "Royal Photographic Society (RPS)",
-      "url": "https://rps.org/membership/join-the-rps/",
-      "description": "Photography. Members receive the society’s photography journal and newsletters.",
-      "path": "browse/resources/royal-photographic-society-rps-1u0cr70/"
-    },
-    {
       "name": "Royal Society of Chemistry (RSC)",
       "url": "https://www.rsc.org/membership/membership-categories/affiliate-member",
       "description": "Chemistry and its applications. Affiliates can read Chemistry World, use the online library and get career advice.",
@@ -3529,18 +3349,6 @@
       "url": "https://bienaldearquitetura.org.br/en/",
       "description": "Brazilian international architecture biennial presenting exhibitions and research on urban environments. The 14th edition took place in 2025.",
       "path": "browse/resources/sao-paulo-international-architecture-biennale-ibkt50/"
-    },
-    {
-      "name": "Saudi State of Culture 2023 Report",
-      "url": "https://spa.gov.sa/N2165521",
-      "description": "Saudi Press Agency announcement describing the Ministry of Culture's 2023 State of Culture report and its coverage.",
-      "path": "browse/resources/saudi-state-of-culture-2023-report-n10345/"
-    },
-    {
-      "name": "Saudi Vision 2030 Annual Report 2023",
-      "url": "https://www.vision2030.gov.sa/media/xi2jlj0y/english_vision2030_annual_report_2023.pdf",
-      "description": "Saudi government annual progress report including national indicators and cultural-sector initiatives.",
-      "path": "browse/resources/saudi-vision-2030-annual-report-2023-bd7k4y/"
     },
     {
       "name": "School of Critical Design",
@@ -3615,12 +3423,6 @@
       "path": "browse/resources/sharjah-architecture-triennial-rydoxc/"
     },
     {
-      "name": "Sharjah Biennial",
-      "url": "https://www.sharjahart.org/en/sharjah-biennial/sb-17",
-      "description": "International contemporary art biennial presented by Sharjah Art Foundation across venues in the emirate. Its 17th edition is scheduled for 2027.",
-      "path": "browse/resources/sharjah-biennial-mnqxep/"
-    },
-    {
       "name": "Sharpen",
       "url": "https://sharpen.design/",
       "description": "A free design challenge generator used by tens of thousands of designers and educators worldwide to practice and teach graphic design, UX, branding, and more.",
@@ -3639,12 +3441,6 @@
       "path": "browse/weeks/shenzhen-design-week-1sfeha/"
     },
     {
-      "name": "Singapore Art Week",
-      "url": "https://www.artweek.sg/",
-      "description": "Annual visual arts program presented in museums, galleries, independent venues and public locations across Singapore.",
-      "path": "browse/resources/singapore-art-week-5oqthz/"
-    },
-    {
       "name": "Singapore Design Biennale",
       "url": "https://sdb.designsingapore.org/",
       "description": "Singapore, Singapore. 14 May–20 June 2027. Inaugural Singapore Design Biennale, successor to Singapore Design Week, connecting design, architecture, art, science and international futures research under the theme 1.35°N.",
@@ -3661,12 +3457,6 @@
       "url": "https://learninglab.si.edu/",
       "description": "Free digital learning platform for exploring Smithsonian museum objects, images, recordings, texts and videos across art, design, science, cultural history and STEAM. Educators and learners can assemble, annotate and share teaching collections using the institution's digital resources.",
       "path": "browse/resources/smithsonian-learning-lab-yvn5e2/"
-    },
-    {
-      "name": "Smithsonian National Museum of African Art",
-      "url": "https://africa.si.edu/",
-      "description": "Smithsonian institution documenting African art, objects and material culture through exhibitions and collections.",
-      "path": "browse/resources/smithsonian-national-museum-of-african-art-156u0k9/"
     },
     {
       "name": "Smithsonian Open Access",
@@ -3763,12 +3553,6 @@
       "url": "https://swe.org/",
       "description": "Engineering and technology professional organization supporting women through career resources, mentoring, scholarships, education and professional networks. Offers student and professional participation pathways.",
       "path": "browse/resources/society-of-women-engineers-swe-13bttbk/"
-    },
-    {
-      "name": "Sotheby's Institute of Art — Online Continuing Education",
-      "url": "https://sothebysinstitute.com/continuing-education/online/",
-      "description": "Sotheby's Institute of Art provides instructor-led online courses and self-paced certificates covering art history, curating, collecting, art business, contemporary art and the international art market. Course lengths and completion credentials vary by program.",
-      "path": "browse/resources/sotheby-s-institute-of-art-online-continuing-education-1kw7y38/"
     },
     {
       "name": "South African Institute of Architects (SAIA)",
@@ -3925,12 +3709,6 @@
       "url": "https://www.designsociety.org/",
       "description": "International academic and professional association for design research, conferences, publications and interdisciplinary exchange.",
       "path": "browse/resources/the-design-society-1qcg41k/"
-    },
-    {
-      "name": "The Dots",
-      "url": "https://the-dots.com/",
-      "description": "Professional networking for the new world of work. Get advice. Meet collaborators. Find jobs. Upskill at events.",
-      "path": "browse/resources/the-dots-wunmnk/"
     },
     {
       "name": "The Experiential Design Index",
@@ -4215,18 +3993,6 @@
       "path": "browse/resources/university-of-brighton-design-archives-1qvqzvv/"
     },
     {
-      "name": "University of the South Pacific: Oceania Centre for Arts, Culture and Pacific Studies",
-      "url": "https://www.usp.ac.fj/oceania-centre-for-arts-culture-and-pacific-studies/",
-      "description": "Suva-based university center for Pacific studies, cultural heritage and contemporary arts, with the Epeli Hau'ofa Art Gallery and artist development programs. Residency eligibility varies; no open 2027 application is asserted.",
-      "path": "browse/resources/university-of-the-south-pacific-oceania-centre-for-arts-culture-and-pacific-studies-vgtow7/"
-    },
-    {
-      "name": "University of Wyoming Ann Simpson Artmobile",
-      "url": "https://www.uwyo.edu/artmuseum/education/ann-simpson-artmobile/index.html",
-      "description": "University museum outreach program with documented methods for close observation, discussion and art making in schools, libraries and other Wyoming communities. Provides a planning guide, collection-linked exhibition information and educational visits arranged with hosts. The current Curious Creatures program examines animals in art, stories and science; individual school visits are not general public events. The linked 2024-2026 planning guide describes the previous exhibition.",
-      "path": "browse/resources/university-of-wyoming-ann-simpson-artmobile-v1g60a/"
-    },
-    {
       "name": "Unstable Design Lab (University of Colorado Boulder)",
       "url": "https://unstable.design/",
       "description": "University research lab connecting weaving, craft knowledge, computational design, interactive textiles and engineering. Publishes project documentation and scholarly references alongside AdaCAD weave-drafting software, experimental-textiles curricula, an open textbook, sample catalogs and fabrication resources. Design Bookkeeping examines how small working decisions and practical know-how are documented and shared. The continuing Experimental Weaving Residency supports exchange between artists, craftspeople and technical researchers; application notices are listed separately.",
@@ -4377,12 +4143,6 @@
       "path": "browse/resources/world-architecture-day-4jwzia/"
     },
     {
-      "name": "World Art Day",
-      "url": "https://www.unesco.org/en/days/world-art",
-      "description": "UNESCO observance on 15 April promoting art, creativity, cultural diversity and arts education.",
-      "path": "browse/resources/world-art-day-bpawv7/"
-    },
-    {
       "name": "World Bank DataBank",
       "url": "https://databank.worldbank.org/",
       "description": "World Bank database for querying and comparing time-series indicators on education, cities, labor, science, public policy and economic development through tables, charts and downloadable data.",
@@ -4443,28 +4203,10 @@
       "path": "browse/resources/world-intellectual-property-day-2sov0w/"
     },
     {
-      "name": "World Mental Health Day",
-      "url": "https://www.who.int/campaigns/world-mental-health-day",
-      "description": "WHO annual observance on 10 October raising awareness of mental health and mobilizing support for better mental-health systems.",
-      "path": "browse/resources/world-mental-health-day-115l083/"
-    },
-    {
       "name": "World Science Day for Peace and Development",
       "url": "https://www.unesco.org/en/days/science-peace-development",
       "description": "UNESCO observance on 10 November connecting science with society, public engagement and sustainable development.",
       "path": "browse/resources/world-science-day-for-peace-and-development-1gu2gdq/"
-    },
-    {
-      "name": "World Thinking Day",
-      "url": "https://www.wagggs.org/en/what-we-do/world-thinking-day/",
-      "description": "Annual 22 February observance led by WAGGGS, centered on international friendship, learning and collective action.",
-      "path": "browse/resources/world-thinking-day-qcwyu5/"
-    },
-    {
-      "name": "World Tourism Day",
-      "url": "https://www.unwto.org/world-tourism-day",
-      "description": "UN Tourism's annual 27 September observance focused on tourism's social, cultural and economic role.",
-      "path": "browse/resources/world-tourism-day-y6i1ou/"
     },
     {
       "name": "World Urbanism Day / World Town Planning Day",
