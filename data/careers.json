@@ -241,5 +241,50 @@
     "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8175254",
     "deadline": "",
     "checked": "2027-01-02"
+  },
+  {
+    "title": "Editorial Assistant",
+    "employer": "British Museum",
+    "location": "London, United Kingdom",
+    "category": "GLAM",
+    "url": "https://bmrecruit.ciphr-irecruit.com/Applicants/vacancy/9289/Editorial-Assistant",
+    "deadline": "2027-01-08",
+    "checked": "2027-01-02"
+  },
+  {
+    "title": "Events and Fundraising Coordinator",
+    "employer": "British Library",
+    "location": "London, United Kingdom",
+    "category": "GLAM",
+    "url": "https://ce0752li.webitrent.com/ce0752li_webrecruitment/wrd/run/etrec179gf.open?WVID=5071482BMD&LANG=USA&VACANCY_ID=836510ClBB",
+    "deadline": "2027-01-10",
+    "checked": "2027-01-02"
+  },
+  {
+    "title": "Executive Assistant",
+    "employer": "Leila Heller Gallery",
+    "location": "New York, NY, United States",
+    "category": "GLAM",
+    "url": "https://www.nyfa.org/jobs/job-info/?id=82dabeff-0665-4485-a1b1-c024741ae354&title=executive-assistant",
+    "deadline": "2027-01-15",
+    "checked": "2027-01-02"
+  },
+  {
+    "title": "Curatorial Assistant",
+    "employer": "Amant",
+    "location": "Brooklyn, NY, United States",
+    "category": "GLAM",
+    "url": "https://www.nyfa.org/jobs/job-info/?id=4b36127b-dd62-414b-a76d-60e1b9d8ef5d",
+    "deadline": "2027-01-31",
+    "checked": "2027-01-02"
+  },
+  {
+    "title": "Environmental Graphic Designer",
+    "employer": "RSM Design",
+    "location": "Dallas, TX, United States",
+    "category": "Design",
+    "url": "https://rsmdesign.com/careers/environmental-graphics-designer",
+    "deadline": "",
+    "checked": "2027-01-02"
   }
 ]
