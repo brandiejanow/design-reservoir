@@ -3,6 +3,11 @@ on:
   push:
     branches: [main]
     paths:
+      - .github/workflows/build-reference.yml
+      - data/careers.json
+      - careers/app.js
+      - careers/listings.mjs
+      - careers/index.html
       - data/resources.csv
       - data/memberships.json
       - memberships/directory.mjs
@@ -35,6 +40,8 @@ jobs:
       - name: Generate and validate reference pages
         run: |
           node --check app.js
+          node --check careers/app.js
+          node --check careers/listings.mjs
           node --check memberships/app.js
           node --check events/app.js
           node --check events/archive.js
