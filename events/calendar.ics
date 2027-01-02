@@ -4257,19 +4257,6 @@ DESCRIPTION:Announced dates\; confirm with organizer. IAAC and COAC confe
 URL:https://www.fabricate.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:1mvbzez@design-reservoir
-DTSTAMP:20270102T000000Z
-DTSTART;VALUE=DATE:20270514
-DTEND;VALUE=DATE:20270621
-SUMMARY:Singapore Design Biennale
-LOCATION:Singapore\, Singapore
-DESCRIPTION:Announced dates\; confirm with organizer. Inaugural Singapore
-  Design Biennale\, successor to Singapore Design Week\, connecting desig
- n\, architecture\, art\, science and international futures research unde
- r the theme 1.35°N.
-URL:https://sdb.designsingapore.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:cl7jyc@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270514

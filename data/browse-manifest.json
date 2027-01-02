@@ -1,10 +1,10 @@
 {
-  "records": 708,
+  "records": 713,
   "resources": 625,
-  "weeks": 83,
+  "weeks": 88,
   "memberships": 41,
   "groups": 268,
-  "events": 460,
+  "events": 459,
   "calls": 91,
   "sitemapUrls": 295,
   "paths": [
@@ -241,6 +241,12 @@
       "url": "https://anticipationconference.net/",
       "description": "International interdisciplinary conference on anticipation, futures, uncertainty, foresight and design.",
       "path": "browse/resources/anticipation-conference-s4cip5/"
+    },
+    {
+      "name": "Antwerp Design Week",
+      "url": "https://www.adw.life/",
+      "description": "Antwerp, Belgium. 5–8 June 2027. Design route and program across Antwerp showrooms and design businesses.",
+      "path": "browse/weeks/antwerp-design-week-slyxek/"
     },
     {
       "name": "Arabic Design Archive",
@@ -623,7 +629,7 @@
     {
       "name": "Bogotá Design Festival",
       "url": "https://www.bogotadesignfestival.co/",
-      "description": "Bogotá, Colombia. Next dates not announced. City design festival presenting industrial, graphic, digital, interior and fashion design through exhibitions and public programs.",
+      "description": "Bogotá, Colombia. 27–30 April 2027. City design festival presenting industrial, graphic, digital, interior and fashion design through exhibitions and public programs.",
       "path": "browse/weeks/bogota-design-festival-b14dv4/"
     },
     {
@@ -1105,6 +1111,12 @@
       "url": "https://www.decorex.com/",
       "description": "London event for high-end interior design, furniture, materials, craft and professional sourcing.",
       "path": "browse/resources/decorex-london-rfjk79/"
+    },
+    {
+      "name": "Desert Design Week",
+      "url": "https://www.desertdesignweek.com/about",
+      "description": "Phoenix / Scottsdale, United States. Next dates not announced. Regional design program connecting architecture, product design, talks and studio activity in Phoenix and Scottsdale.",
+      "path": "browse/weeks/desert-design-week-1qklv7j/"
     },
     {
       "name": "Design & Technology Association",
@@ -1875,6 +1887,12 @@
       "path": "browse/resources/github-1hcoq7z/"
     },
     {
+      "name": "GLUE Amsterdam",
+      "url": "https://www.glue.amsterdam/",
+      "description": "Amsterdam, Netherlands. 16–18 September 2027. Annual three-day design route linking Amsterdam studios and participating locations.",
+      "path": "browse/weeks/glue-amsterdam-1cwmv0f/"
+    },
+    {
       "name": "GlyphIndex Unicode Inspector",
       "url": "https://glyphindex.site/tools/unicode-inspector/",
       "description": "Browser-based text diagnostic for inspecting Unicode code points, grapheme clusters, invisible characters and encoding lengths, and comparing exact or normalized strings. Useful for multilingual typography, publication preparation and archival text checks. The provider documents its Unicode reference data and browser-dependent segmentation.",
@@ -2441,7 +2459,7 @@
     {
       "name": "London Design Festival",
       "url": "https://londondesignfestival.com/",
-      "description": "London, United Kingdom. Next dates not announced. Major citywide festival promoting London design through installations, institutions, design districts, exhibitions and the Global Design Forum.",
+      "description": "London, United Kingdom. 18–26 September 2027. Major citywide festival promoting London design through installations, institutions, design districts, exhibitions and the Global Design Forum.",
       "path": "browse/weeks/london-design-festival-wjp0ye/"
     },
     {
@@ -2611,6 +2629,12 @@
       "url": "https://doi.org/10.3390/buildings16122437",
       "description": "Dong Yao, Bingcheng He and Xiaoxi Zhao (Tongji University) describe a bounded experimental workflow connecting multimodal AI, structured design intent and Rhino through Model Context Protocol. The paper tests code generation, execution feedback and repair for a single architectural facade case, with a ten-repetition diagnostic ablation. This is a feasibility study, not a validated autonomous architecture system or a claim of production-ready BIM automation.",
       "path": "browse/resources/mllmto3d-agentic-architectural-modeling-research-2026-fhcc6l/"
+    },
+    {
+      "name": "Modernism Week",
+      "url": "https://modernismweek.com/",
+      "description": "Palm Springs, United States. 11–21 February 2027. Annual program examining midcentury architecture, interiors, landscape design and preservation through tours and talks.",
+      "path": "browse/weeks/modernism-week-1y080ik/"
     },
     {
       "name": "Mohammed Mashary Alnaim | Architecture and Urbanism Research",
@@ -3389,7 +3413,7 @@
     {
       "name": "Seoul Design Festival",
       "url": "https://seoul.designfestival.co.kr/",
-      "description": "Seoul, South Korea. Last scheduled edition 26–29 November 2026; next dates not announced. Recurring Korean design festival at COEX presenting exhibitions, products and contemporary design programs. The 25th edition was scheduled November 26–29, 2026. Next dates not established.",
+      "description": "Seoul, South Korea. 18–21 November 2027. Recurring Korean design festival at COEX presenting exhibitions, products and contemporary design programs. The 25th edition was scheduled November 26–29, 2026. Next dates not established.",
       "path": "browse/weeks/seoul-design-festival-1wbbdzi/"
     },
     {
@@ -3441,9 +3465,15 @@
       "path": "browse/weeks/shenzhen-design-week-1sfeha/"
     },
     {
+      "name": "Shoreditch Design Week",
+      "url": "https://shoreditchdesignweek.com/",
+      "description": "London, United Kingdom. 21–26 September 2027. London Design Festival district program connecting design organizations and studios in Shoreditch.",
+      "path": "browse/weeks/shoreditch-design-week-1vqu0yr/"
+    },
+    {
       "name": "Singapore Design Biennale",
       "url": "https://sdb.designsingapore.org/",
-      "description": "Singapore, Singapore. 14 May–20 June 2027. Inaugural Singapore Design Biennale, successor to Singapore Design Week, connecting design, architecture, art, science and international futures research under the theme 1.35°N.",
+      "description": "Singapore, Singapore. 14 May–27 June 2027. Inaugural Singapore Design Biennale, successor to Singapore Design Week, connecting design, architecture, art, science and international futures research under the theme 1.35°N.",
       "path": "browse/weeks/singapore-design-biennale-hbakfw/"
     },
     {
@@ -4253,7 +4283,7 @@
     {
       "name": "Zurich Design Weeks",
       "url": "https://designweeks.ch/",
-      "description": "Zurich, Switzerland. Next dates not announced. Switzerland's citywide design festival connecting designers, showrooms, brands and institutions through exhibitions, tours, talks and workshops.",
+      "description": "Zurich, Switzerland. 9–19 September 2027. Switzerland's citywide design festival connecting designers, showrooms, brands and institutions through exhibitions, tours, talks and workshops.",
       "path": "browse/weeks/zurich-design-weeks-1i93naf/"
     }
   ]
