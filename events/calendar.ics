@@ -5532,6 +5532,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. Annual urban design
 URL:https://helsinkidesignweek.com/?lang=en
 END:VEVENT
 BEGIN:VEVENT
+UID:1xpl4xw@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270911
+SUMMARY:Maison Shanghai 2027
+LOCATION:Shanghai\, China
+DESCRIPTION:Announced dates\; confirm with organizer. Home furnishings an
+ d interior design trade exhibition at Shanghai World Expo Exhibition and
+  Convention Center.
+URL:https://reg.maison-shanghai.cn/zh-cn/pre_registration/closed
+END:VEVENT
+BEGIN:VEVENT
 UID:z6toz2@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270908
