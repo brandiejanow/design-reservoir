@@ -1208,6 +1208,19 @@ URL:https://aiacolumbus.org/events/january-design-lecture-mind-the-matter
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:k192w@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Light + Intelligent Building Middle East 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Announced dates\; confirm with organizer. Lighting\, building
+  controls and smart building technology trade program with a professiona
+ l summit.
+URL:https://dwtc.com/en/events/light-intelligent-building-middle-east-202
+ 7/
+END:VEVENT
+BEGIN:VEVENT
 UID:1uvsfz4@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270113
@@ -1492,6 +1505,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. MoMA exhibition in
 URL:https://www.moma.org/calendar/exhibitions/5944
 END:VEVENT
 BEGIN:VEVENT
+UID:8rvpvx@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:Formex 2027 (January)
+LOCATION:Stockholm\, Sweden
+DESCRIPTION:Announced dates\; confirm with organizer. Nordic interior des
+ ign trade fair featuring products\, materials and professional programmi
+ ng.
+URL:https://formex.se/en/
+END:VEVENT
+BEGIN:VEVENT
 UID:10ct878@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270119
@@ -1503,6 +1528,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. In-person Museum-iD
  ildren under 10 through disability justice\, human rights\, multisensory
   learning and inclusive exhibition design.
 URL:https://museum-id.com/designing-for-children-in-museums-19-january/
+END:VEVENT
+BEGIN:VEVENT
+UID:1l25b1l@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270124
+SUMMARY:Istanbul International Furniture Fair 2027
+LOCATION:Istanbul\, Türkiye
+DESCRIPTION:Announced dates\; confirm with organizer. Furniture industry 
+ fair at Tüyap Fair Center and Istanbul Expo Center.
+URL:https://www.istanbulfurniturefair.com/en
 END:VEVENT
 BEGIN:VEVENT
 UID:wwaagw@design-reservoir
@@ -1648,6 +1684,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. Twenty-first ACM co
 URL:https://tei.acm.org/2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:17goz3g@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270127
+SUMMARY:Destination Design 2027
+LOCATION:Eindhoven\, Netherlands
+DESCRIPTION:Announced dates\; confirm with organizer. Industry event for 
+ interior design and furniture at Klokgebouw.
+URL:https://www.destinationdesign.nl/en/over-destination-design/
+END:VEVENT
+BEGIN:VEVENT
 UID:ctl360@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270125
@@ -1677,6 +1724,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. Guided tour of the
  ng.
 URL:https://www.gardinermuseum.on.ca/event/reimagining-the-museum-experie
  nce-gardiner-museum/
+END:VEVENT
+BEGIN:VEVENT
+UID:9fjwyx@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270130
+SUMMARY:ABIMAD 2027
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Announced dates\; confirm with organizer. Brazilian trade fai
+ r for furniture and interior products.
+URL:https://abimad.com.br/en/faq
 END:VEVENT
 BEGIN:VEVENT
 UID:1kox1wi@design-reservoir
@@ -2130,6 +2188,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. Joint University of
 URL:https://www.yssefma.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:mmil4c@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270222
+SUMMARY:Modernism Week 2027
+LOCATION:Palm Springs\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Tours and public pr
+ ograms examining midcentury architecture\, interiors and landscape desig
+ n.
+URL:https://modernismweek.com/2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:1heu9f9@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270211
@@ -2327,6 +2397,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. Digital Preservatio
  50 for other attendees. Proposal deadline has passed.
 URL:https://www.dpconline.org/events/eventdetail/873/-/around-the-world-i
  n-80-preservation-tools
+END:VEVENT
+BEGIN:VEVENT
+UID:6umzcp@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270228
+SUMMARY:Seoul Living Design Fair 2027
+LOCATION:Seoul\, South Korea
+DESCRIPTION:Announced dates\; confirm with organizer. Furniture\, interio
+ rs and product design exhibition at COEX.
+URL:https://www.livingdesignfair.co.kr/en
 END:VEVENT
 BEGIN:VEVENT
 UID:iy5bsz@design-reservoir
@@ -2598,6 +2679,17 @@ URL:https://forecasters.org/events/foresight-practitioner-conference-2027
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:4yo16g@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270309
+SUMMARY:MATTER and SHAPE 2027
+LOCATION:Paris\, France
+DESCRIPTION:Announced dates\; confirm with organizer. Design salon in the
+  Jardin des Tuileries presenting product\, object and furniture design.
+URL:https://matterandshape.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:vksx0w@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270308
@@ -2625,6 +2717,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. Public exhibition o
  s are required. Galleries are closed March 13-21 for spring break.
 URL:https://www.masongross.rutgers.edu/calendar-event/bfa-design-thesis-e
  xhibition-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:3ay69n@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270313
+SUMMARY:London Design Week 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Announced dates\; confirm with organizer. Interior design sho
+ wroom program at Design Centre Chelsea Harbour\, separate from September
+ 's citywide event.
+URL:https://www.dcch.co.uk/london-design-week
 END:VEVENT
 BEGIN:VEVENT
 UID:82vyg5@design-reservoir
@@ -2756,6 +2860,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. Ticketed horticultu
  ticket categories differ. A public exhibition and fundraiser\, not a sch
  olarly conference\; no livestream confirmed.
 URL:https://phsonline.org/the-flower-show/
+END:VEVENT
+BEGIN:VEVENT
+UID:3yqszp@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:ISH Frankfurt 2027
+LOCATION:Frankfurt\, Germany
+DESCRIPTION:Announced dates\; confirm with organizer. Trade exhibition on
+  heating\, ventilation\, water systems and building services.
+URL:https://ish.messefrankfurt.com/content/dam/messefrankfurt-redaktion/i
+ sh/2027/press/fpk/en/11-ish27-factsheet-en.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:e103z5@design-reservoir
@@ -3393,6 +3509,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of the W
 URL:https://global.uwi.edu/climate-conference-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:f5q35r@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:CONSTRUMA and HOMEDesign 2027
+LOCATION:Budapest\, Hungary
+DESCRIPTION:Announced dates\; confirm with organizer. HUNGEXPO exhibition
+ s on residential building\, interiors and related materials.
+URL:https://hungexpo.hu/en/events/construma/for-visitors/general-informat
+ ion/
+END:VEVENT
+BEGIN:VEVENT
 UID:3m1wb6@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270408
@@ -3755,6 +3883,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of Embu
 URL:https://agsf.embuni.ac.ke/
 END:VEVENT
 BEGIN:VEVENT
+UID:dns7k1@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270501
+SUMMARY:Bogotá Design Festival 2027
+LOCATION:Bogotá\, Colombia
+DESCRIPTION:Announced dates\; confirm with organizer. Thirteenth citywide
+  edition with exhibitions\, design talks and programs across design disc
+ iplines.
+URL:https://www.bogotadesignfestival.co/
+END:VEVENT
+BEGIN:VEVENT
 UID:8yxbu6@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270427
@@ -4011,17 +4151,14 @@ DESCRIPTION:Announced dates\; confirm with organizer. ACM SIGCHI conferen
 URL:https://chi2027.acm.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:1wl34wi@design-reservoir
+UID:tz7a5d@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270517
-SUMMARY:Munich Creative Business Week
+SUMMARY:Munich Creative Business Week 2027
 LOCATION:Munich\, Germany
-DESCRIPTION:Announced dates\; confirm with organizer. German design week 
- with public exhibitions\, events and interdisciplinary discussion. The 2
- 027 theme SIGNAL — NOISE considers perception and judgment in technolo
- gy-intensive environments. Individual program and access details should 
- be checked with the organizer.
+DESCRIPTION:Announced dates\; confirm with organizer. Bayern design progr
+ am bringing design practitioners\, businesses and research together.
 URL:https://www.mcbw.de/en/
 END:VEVENT
 BEGIN:VEVENT
@@ -4133,6 +4270,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. Inaugural Singapore
 URL:https://sdb.designsingapore.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:cl7jyc@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270628
+SUMMARY:Singapore Design Biennale 2027
+LOCATION:Singapore\, Singapore
+DESCRIPTION:Announced dates\; confirm with organizer. Inaugural DesignSin
+ gapore Council biennale under the theme 1.35°N.
+URL:https://sdb.designsingapore.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:c8543c@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270517
@@ -4194,16 +4342,28 @@ URL:https://www.aia.org/community/events/aia-conference-architecture-desi
  gn
 END:VEVENT
 BEGIN:VEVENT
-UID:wv6uxq@design-reservoir
+UID:voz3yz@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270527
-SUMMARY:Lisbon Design Week
+SUMMARY:Lisbon Design Week 2027
 LOCATION:Lisbon\, Portugal
-DESCRIPTION:Announced dates\; confirm with organizer. Citywide program fo
- cused on contemporary design and high craft\, bringing makers\, studios 
- and venues together across Lisbon.
-URL:https://lisbondesignweek.com/
+DESCRIPTION:Announced dates\; confirm with organizer. Fifth edition of th
+ e citywide program with contemporary design\, collectible objects and cr
+ aft.
+URL:https://www.lisbondesignweek.com/en
+END:VEVENT
+BEGIN:VEVENT
+UID:12knk8l@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270524
+SUMMARY:Révélations 2027
+LOCATION:Paris\, France
+DESCRIPTION:Announced dates\; confirm with organizer. Biennial of contemp
+ orary craft and design at the Grand Palais\, organized by Ateliers d’A
+ rt de France.
+URL:https://www.revelations-grandpalais.com/en/
 END:VEVENT
 BEGIN:VEVENT
 UID:1iwjcfy@design-reservoir
@@ -4245,6 +4405,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. National Gallery of
  workshops\, installations\, studio openings and proposals spanning diver
  se design disciplines.
 URL:https://designweek.melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:wgpcat@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
+SUMMARY:UX Copenhagen 2027
+LOCATION:Copenhagen\, Denmark
+DESCRIPTION:Announced dates\; confirm with organizer. User experience con
+ ference with the 2027 theme UX as an Approach.
+URL:https://uxcopenhagen.com/about-ux-copenhagen-conference/
 END:VEVENT
 BEGIN:VEVENT
 UID:j9ajmx@design-reservoir
@@ -4438,6 +4609,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. OCAD University Cen
 URL:https://www.ocadu.ca/events-and-exhibitions/ocad-u-teaching-expo-150
 END:VEVENT
 BEGIN:VEVENT
+UID:14lwev8@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:ORGATEC Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Announced dates\; confirm with organizer. Trade fair for work
+ place design\, office furniture and facilities planning.
+URL:https://www.orgatec-tokyo.com/public/fair/about
+END:VEVENT
+BEGIN:VEVENT
 UID:y0by9e@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270603
@@ -4455,6 +4637,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. Eleventh ERQ confer
 URL:https://erq-conference.soc.unitn.it/
 END:VEVENT
 BEGIN:VEVENT
+UID:1o4096p@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+SUMMARY:Decorex Cape Town 2027
+LOCATION:Cape Town\, South Africa
+DESCRIPTION:Announced dates\; confirm with organizer. Interior design and
+  decoration trade event at the Cape Town International Convention Centre
+ .
+URL:https://www.decorex.co.za/cape-town/en-gb/WHATSON.html
+END:VEVENT
+BEGIN:VEVENT
 UID:fpc2at@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270603
@@ -4469,6 +4663,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of Minho
  tudent discounts. Registration milestone dates differ across organizer p
  ages\; confirm before payment.
 URL:https://ecaaderis2027.eu/
+END:VEVENT
+BEGIN:VEVENT
+UID:r4h1bi@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270609
+SUMMARY:Antwerp Design Week 2027
+LOCATION:Antwerp\, Belgium
+DESCRIPTION:Announced dates\; confirm with organizer. Design program conn
+ ecting local showrooms\, brands and professionals.
+URL:https://www.adw.life/
 END:VEVENT
 BEGIN:VEVENT
 UID:1y76h1o@design-reservoir
@@ -4557,6 +4762,28 @@ DESCRIPTION:Announced dates\; confirm with organizer. Copenhagen Design W
 URL:https://www.3daysofdesign.dk/
 END:VEVENT
 BEGIN:VEVENT
+UID:pa1y21@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+SUMMARY:UX Scotland 2027
+LOCATION:Edinburgh\, United Kingdom
+DESCRIPTION:Announced dates\; confirm with organizer. Conference for user
+  experience\, service design and human-centered digital work.
+URL:https://uxscotland.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:z1pf5n@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270709
+SUMMARY:WOW!house 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Announced dates\; confirm with organizer. Room-scale interior
+ s exhibition at Design Centre Chelsea Harbour.
+URL:https://www.dcch.co.uk/wowhouse/
+END:VEVENT
+BEGIN:VEVENT
 UID:geg0q3@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270610
@@ -4586,6 +4813,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. MODE Society confer
 URL:https://www.modesummit.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:moblml@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:Taiwan International Interior Design Expo 2027
+LOCATION:Taipei\, Taiwan
+DESCRIPTION:Announced dates\; confirm with organizer. Interior design tra
+ de exhibition focused on materials and spatial design.
+URL:https://www.tide.com.tw/about/
+END:VEVENT
+BEGIN:VEVENT
 UID:opgs1x@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270612
@@ -4609,6 +4847,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. ACM SIGCHI virtual
  laboration. Registration fee not confirmed\; abstract deadline January 1
  9 and full submissions January 25.
 URL:https://cc.acm.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:1aln5to@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270617
+SUMMARY:NeoCon 2027
+LOCATION:Chicago\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Commercial interior
+  design trade program at The Mart.
+URL:https://neocon.com/exhibit-at-neocon
 END:VEVENT
 BEGIN:VEVENT
 UID:15ag60e@design-reservoir
@@ -4824,6 +5073,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. University of Calga
 URL:https://2027.caadfutures.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:136ps00@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270704
+SUMMARY:New Designers 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Announced dates\; confirm with organizer. Graduate design exh
+ ibition at the Business Design Centre.
+URL:https://www.immediatelive.com/live-events/new-designers/
+END:VEVENT
+BEGIN:VEVENT
 UID:1n9wcu9@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270630
@@ -4869,6 +5129,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. Eighth BIRD confere
  d presentations and extended question sessions. English-language program
  \; attendance fees and registration details not confirmed.
 URL:https://www.designforschung.org/2026/11/06/nerd-8-call-for-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:k1s7vg@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270706
+SUMMARY:PAD Saint-Tropez 2027
+LOCATION:Saint-Tropez\, France
+DESCRIPTION:Announced dates\; confirm with organizer. Collectible design 
+ fair from the PAD organizers.
+URL:https://www.pad-fairs.com/en/saint-tropez/
 END:VEVENT
 BEGIN:VEVENT
 UID:xt4dtx@design-reservoir
@@ -5139,6 +5410,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. Ninth International
 URL:https://icida.knust.edu.gh/
 END:VEVENT
 BEGIN:VEVENT
+UID:webb10@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:Decorex Johannesburg 2027
+LOCATION:Johannesburg\, South Africa
+DESCRIPTION:Announced dates\; confirm with organizer. Interior design and
+  furniture event at Sandton Convention Centre.
+URL:https://www.decorex.co.za/joburg/en-gb/TICKETREGSALES.html
+END:VEVENT
+BEGIN:VEVENT
 UID:1tp06ii@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270729
@@ -5171,6 +5453,17 @@ URL:https://museum-gestaltung.ch/en/exhibition/niklaus-troxler-graphic-im
  provisations
 END:VEVENT
 BEGIN:VEVENT
+UID:ovpeah@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270809
+SUMMARY:INDEXPLUS New Delhi 2027
+LOCATION:New Delhi\, India
+DESCRIPTION:Announced dates\; confirm with organizer. Commercial exhibiti
+ on for interiors\, architecture and materials at Yashobhoomi.
+URL:https://indexplus.in/index-plus
+END:VEVENT
+BEGIN:VEVENT
 UID:1akkkon@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270808
@@ -5198,6 +5491,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. The Design Society'
  26\; the full-paper deadline is extended to December 14. Paid registrati
  on opens February 1\, 2027.
 URL:https://iced.designsociety.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:1kpttd2@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270828
+SUMMARY:Forward Festival Berlin 2027
+LOCATION:Berlin\, Germany
+DESCRIPTION:Announced dates\; confirm with organizer. Conference for visu
+ al communication\, branding\, typography and digital design.
+URL:https://www.forward-festival.com/berlin/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6gec93@design-reservoir
@@ -5241,6 +5545,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. Annual urban design
 URL:https://helsinkidesignweek.com/?lang=en
 END:VEVENT
 BEGIN:VEVENT
+UID:z6toz2@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270913
+SUMMARY:Habitare 2027
+LOCATION:Helsinki\, Finland
+DESCRIPTION:Announced dates\; confirm with organizer. Design\, furniture 
+ and interior products fair at Helsinki Expo and Convention Centre.
+URL:https://habitare.messukeskus.com/en/info/?lang=en
+END:VEVENT
+BEGIN:VEVENT
 UID:1e8tmlw@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270908
@@ -5268,6 +5583,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. CAFx citywide archi
 URL:https://www.cafx.dk/biennial/biennial-home
 END:VEVENT
 BEGIN:VEVENT
+UID:1vyb4vm@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270914
+SUMMARY:Maison&Objet Pulse 2027
+LOCATION:Paris\, France
+DESCRIPTION:Announced dates\; confirm with organizer. September trade pro
+ gram for interiors\, furniture\, decorative objects and materials.
+URL:https://www.maison-objet.com/en/pulse
+END:VEVENT
+BEGIN:VEVENT
 UID:858lyb@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270909
@@ -5280,6 +5606,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. Citywide program as
  9–18\, 2027\; detailed 2027 program and individual access requirements
   are pending.
 URL:https://www.maison-objet.com/en/paris-design-week
+END:VEVENT
+BEGIN:VEVENT
+UID:l7emkh@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270920
+SUMMARY:Zurich Design Weeks 2027
+LOCATION:Zurich\, Switzerland
+DESCRIPTION:Announced dates\; confirm with organizer. Citywide design pro
+ gram with talks\, exhibitions and design studio participation.
+URL:https://www.zuerich.com/en/events-nightlife/event-highlights/zurich-d
+ esign-weeks
 END:VEVENT
 BEGIN:VEVENT
 UID:shixn5@design-reservoir
@@ -5323,6 +5661,28 @@ DESCRIPTION:Announced dates\; confirm with organizer. Annual European Cou
   participation announced\; includes a doctoral colloquium and excursion 
  day. Registration opens April 19\; fees are not yet published.
 URL:https://conference.eclas.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:m0qg42@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270919
+SUMMARY:GLUE Amsterdam 2027
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Announced dates\; confirm with organizer. Three-day design ro
+ ute across Amsterdam studios and participating locations.
+URL:https://www.glue.amsterdam/terms-and-conditions
+END:VEVENT
+BEGIN:VEVENT
+UID:igyvn1@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270919
+SUMMARY:La Feria de Diseño Medellín 2027
+LOCATION:Medellín\, Colombia
+DESCRIPTION:Announced dates\; confirm with organizer. Professional furnit
+ ure\, interiors and architecture trade fair presented with idd cologne.
+URL:https://laferiadediseno.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:1ygyzqd@design-reservoir
@@ -5379,6 +5739,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. Joint meeting of th
   rates expected in May 2027.
 URL:https://www.asla.org/awards-events-main-landing/conferences-events/as
  la-conference-on-landscape-architecture
+END:VEVENT
+BEGIN:VEVENT
+UID:1b5zle2@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270927
+SUMMARY:Shoreditch Design Week 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Announced dates\; confirm with organizer. Official London Des
+ ign Festival district program in Shoreditch.
+URL:https://shoreditchdesignweek.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:y9gjce@design-reservoir
@@ -5467,6 +5838,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. Vitra Design Museum
  s and public participation across architecture\, objects\, graphics and 
  media. Exhibition-specific ticket details not announced.
 URL:https://www.design-museum.de/en/exhibitions/preview.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1uxm5bc@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:Feria Hábitat València 2027
+LOCATION:Valencia\, Spain
+DESCRIPTION:Announced dates\; confirm with organizer. Furniture\, lightin
+ g and interior design trade fair at Feria Valencia.
+URL:https://www.feriahabitatvalencia.com/feria-habitat-valencia-fija-del-
+ 27-al-30-de-septiembre-de-2027-las-fechas-de-su-proxima-edicion/
 END:VEVENT
 BEGIN:VEVENT
 UID:5gez2d@design-reservoir
@@ -5605,6 +5988,28 @@ URL:https://www.teien-art-museum.ne.jp/exhibition/20271009-1219_yamanaaya
  o/
 END:VEVENT
 BEGIN:VEVENT
+UID:1pfuozs@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271014
+SUMMARY:Decorex London 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Announced dates\; confirm with organizer. Interior design fai
+ r at Olympia featuring furniture\, textiles and lighting.
+URL:https://www.decorex.com/about/faq/
+END:VEVENT
+BEGIN:VEVENT
+UID:hpz908@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271018
+SUMMARY:PAD London 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Announced dates\; confirm with organizer. Collectible contemp
+ orary and historical design fair.
+URL:https://www.padesignart.com/en/london/information/
+END:VEVENT
+BEGIN:VEVENT
 UID:2376z3@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20271012
@@ -5665,6 +6070,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. Alvar Aalto Museum
  e. Current standard museum admission EUR 18\; 2027 prices may change.
 URL:https://www.alvaraalto.fi/en/news/exhibitions-of-aalto2-for-2027-have
  -been-announced/
+END:VEVENT
+BEGIN:VEVENT
+UID:xzlxwz@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271022
+SUMMARY:ARCHITECT@WORK Paris 2027
+LOCATION:Paris\, France
+DESCRIPTION:Announced dates\; confirm with organizer. Professional archit
+ ecture event for specification\, materials and building products.
+URL:https://xpok-awd-prd-web-ase-01.azurewebsites.net/en/events/a%40w-par
+ is/practical?skipLangSplash=true
 END:VEVENT
 BEGIN:VEVENT
 UID:1rv9jv7@design-reservoir
@@ -5780,6 +6197,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. Three-day conferenc
 URL:https://designliteracy.net/craftingdesign2027/about/
 END:VEVENT
 BEGIN:VEVENT
+UID:ftjbe1@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271031
+SUMMARY:Warsaw Home & Contract 2027
+LOCATION:Nadarzyn / Warsaw\, Poland
+DESCRIPTION:Announced dates\; confirm with organizer. Interior industry e
+ xhibition and congress with furniture\, materials and design products.
+URL:https://warsawhome.eu/en/conferences/
+END:VEVENT
+BEGIN:VEVENT
 UID:191jgb4@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20271029
@@ -5825,6 +6253,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. Building and constr
 URL:https://saudi-build.com/faqs/
 END:VEVENT
 BEGIN:VEVENT
+UID:2eqpgd@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271106
+SUMMARY:BAU China 2027
+LOCATION:Shanghai\, China
+DESCRIPTION:Announced dates\; confirm with organizer. Building systems an
+ d materials exhibition at Shanghai New International Expo Centre.
+URL:https://en.bauchina.com/Discover
+END:VEVENT
+BEGIN:VEVENT
 UID:1etqwgi@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20271103
@@ -5837,6 +6276,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. Conference on digit
   the Royal Danish Academy\; online participation also advertised. Ticket
  s are offered\; rates not verified.
 URL:https://designmatters.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:18m5hs0@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271111
+SUMMARY:Brussels Furniture Fair 2027
+LOCATION:Brussels\, Belgium
+DESCRIPTION:Announced dates\; confirm with organizer. Ninetieth edition o
+ f the professional furniture fair.
+URL:https://www.meubelbeurs.be/en/news/relive-brussels-furniture-fair-202
+ 6
 END:VEVENT
 BEGIN:VEVENT
 UID:12aec4m@design-reservoir
@@ -5869,6 +6320,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. Conference on const
 URL:https://cyprusconferences.org/constructionism2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:1h2oasr@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271114
+SUMMARY:FIND - Design Fair Asia 2027
+LOCATION:Bangkok\, Thailand
+DESCRIPTION:Announced dates\; confirm with organizer. Trade exhibition fo
+ r interiors\, furniture and lighting at Queen Sirikit National Conventio
+ n Center.
+URL:https://www.designfairasia.com/event-info/
+END:VEVENT
+BEGIN:VEVENT
 UID:ukuike@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20271113
@@ -5880,6 +6343,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. ACM conference on i
  s and emerging computing technologies. Specific venue and fees not confi
  rmed.
 URL:https://iss.acm.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:1yuoleb@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271116
+SUMMARY:BDNY 2027
+LOCATION:New York\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. Boutique hospitalit
+ y design trade fair.
+URL:https://bdny.com/about-bdny/
 END:VEVENT
 BEGIN:VEVENT
 UID:2dhnlz@design-reservoir
@@ -5969,6 +6443,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. International Acade
 URL:https://www.wcdh2027designandhealth.com/index.html
 END:VEVENT
 BEGIN:VEVENT
+UID:13654xc@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:ORGATEC India 2027
+LOCATION:Mumbai\, India
+DESCRIPTION:Announced dates\; confirm with organizer. Workplace design an
+ d office furniture trade exhibition.
+URL:https://orgatec-india.com/visitor-faqs.html
+END:VEVENT
+BEGIN:VEVENT
 UID:1tmwymc@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20271117
@@ -5998,6 +6483,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. Santa Cruz dates fo
 URL:https://bicebebolivia.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:ltar1v@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271122
+SUMMARY:Seoul Design Festival 2027
+LOCATION:Seoul\, South Korea
+DESCRIPTION:Announced dates\; confirm with organizer. Design program at C
+ OEX covering contemporary design disciplines.
+URL:https://www.coex.co.kr/en/exhibitions/seoul-design-festival-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:oak50@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20271122
@@ -6009,6 +6505,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. La Paz dates for th
  onal poster winners are scheduled to be announced November 24. Exact ven
  ue\, session schedule and attendance fees remain pending.
 URL:https://bicebebolivia.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:33imt5@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271126
+SUMMARY:Big 5 Global 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Announced dates\; confirm with organizer. Building and constr
+ uction industry exhibition at Dubai Exhibition Centre.
+URL:https://www.big5global.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:10gut4@design-reservoir
@@ -6068,6 +6575,17 @@ DESCRIPTION:Announced dates\; confirm with organizer. Second symposium at
  aluation\, human agency and ethical questions. No attendance or publicat
  ion fees announced\; program details pending.
 URL:https://ai-hcd.github.io/2027/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dp6vob@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271213
+SUMMARY:The Architect Show 2027
+LOCATION:Athens\, Greece
+DESCRIPTION:Announced dates\; confirm with organizer. Architecture and bu
+ ilding materials exhibition for design professionals.
+URL:https://thearchitectshow.gr/en/
 END:VEVENT
 BEGIN:VEVENT
 UID:1sjdag1@design-reservoir
