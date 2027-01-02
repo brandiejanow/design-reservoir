@@ -105,6 +105,18 @@ URL:https://www.design-museum.de/en/exhibitions/detailpages/verner-panton
  -form-colour-space.html
 END:VEVENT
 BEGIN:VEVENT
+UID:yxrg9d@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20270201
+SUMMARY:Biodiseño Mx. Territorios vivos
+LOCATION:Mexico City\, Mexico
+DESCRIPTION:Announced dates\; confirm with organizer. Museo Franz Mayer e
+ xhibition on biodesign\, living systems\, material experiments and knowl
+ edge from traditional practices.
+URL:https://franzmayer.org.mx/EXPOSICION/BIODISENO-MX-TERRITORIOS-VIVOS/
+END:VEVENT
+BEGIN:VEVENT
 UID:143kh6l@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20260611
@@ -312,6 +324,19 @@ DESCRIPTION:Announced dates\; confirm with organizer. Designmuseum Danmar
 URL:https://designmuseum.dk/en/exhibition/henrik-vibskov/
 END:VEVENT
 BEGIN:VEVENT
+UID:po4qii@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20270201
+SUMMARY:A Chair and You
+LOCATION:Rotterdam\, Netherlands
+DESCRIPTION:Announced dates\; confirm with organizer. Kunsthal exhibition
+  of more than 150 chairs from the Thierry Barbier-Mueller collection\, p
+ resented using stage lighting\, sound and themed spaces conceived by Rob
+ ert Wilson.
+URL:https://kunsthal.nl/en/exhibitions/a-chair-and-you/
+END:VEVENT
+BEGIN:VEVENT
 UID:i5mw83@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20260925
@@ -488,6 +513,19 @@ DESCRIPTION:Announced dates\; confirm with organizer. Hirshhorn Museum ex
  ation within visual art and design.
 URL:https://hirshhorn.si.edu/exhibitions/carlotta-corpron-light-is-a-plas
  tic-medium/
+END:VEVENT
+BEGIN:VEVENT
+UID:1oepoxk@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20270215
+SUMMARY:Mockups Before Fuckups: Maquetas\, prototipos y el oficio del dis
+ eño
+LOCATION:Mexico City\, Mexico
+DESCRIPTION:Announced dates\; confirm with organizer. Jorge Diego Etienne
+  exhibition at Museo Franz Mayer documenting industrial design through p
+ rototypes\, tests\, models and revisions from the studio archive.
+URL:https://www.mockupsbeforefuckups.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:1wr9w4p@design-reservoir
@@ -1199,6 +1237,19 @@ DESCRIPTION:Announced dates\; confirm with organizer. UC San Diego Design
   and Benjamin Bratton on planetary computation. February 10 speaker not 
  announced\; register for individual sessions. Fees not stated.
 URL:https://designlab.ucsd.edu/education/design-at-large/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1jwpoi5@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270119
+SUMMARY:Maison&Objet In the City 2027
+LOCATION:Paris\, France
+DESCRIPTION:Announced dates\; confirm with organizer. Professional progra
+ m across Parisian interior architecture studios\, design showrooms\, fur
+ niture houses and specialist workshops. Separate from the main trade fai
+ r at Villepinte.
+URL:https://www.maison-objet.com/en/in-the-city
 END:VEVENT
 BEGIN:VEVENT
 UID:1163nhf@design-reservoir
@@ -2033,6 +2084,19 @@ URL:https://museum-id.com/reimagining-participation-in-museums-9-february
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:y5kzqw@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270213
+SUMMARY:Stockholm Furniture Fair 2027
+LOCATION:Stockholm\, Sweden
+DESCRIPTION:Announced dates\; confirm with organizer. Biennial trade fair
+  at Stockholmsmässan for furniture\, lighting and architecture\, featur
+ ing product launches and emerging designers. Public access February 11 d
+ uring designated hours.
+URL:https://stockholmfurniturefair.se/en/for-visitors/tickets/
+END:VEVENT
+BEGIN:VEVENT
 UID:18ch5u7@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270210
@@ -2610,6 +2674,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. Interdisciplinary c
 URL:https://designprinciplesandpractices.com/2027-conference
 END:VEVENT
 BEGIN:VEVENT
+UID:q2jljp@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:COLLECTIBLE Brussels 2027
+LOCATION:Brussels\, Belgium
+DESCRIPTION:Announced dates\; confirm with organizer. Tenth edition of a 
+ fair for limited-edition furniture\, objects and experimental contempora
+ ry design. Preview March 10.
+URL:https://collectible.design/overview-brussels/
+END:VEVENT
+BEGIN:VEVENT
 UID:uudn2y@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270311
@@ -3087,6 +3163,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. Thirteenth internat
  g attendees USD 140. Presenter rates vary. Abstract deadline December 15
  \, 2026\; optional Petra tour March 31 is separate.
 URL:https://zemch2027.jea.org.jo/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:1rb97l1@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270405
+SUMMARY:PAD Paris 2027
+LOCATION:Paris\, France
+DESCRIPTION:Announced dates\; confirm with organizer. Specialist fair for
+  collectors of historical and contemporary design\, presented by French 
+ and international galleries. Collector preview March 31.
+URL:https://www.padesignart.com/en/paris/information/
 END:VEVENT
 BEGIN:VEVENT
 UID:83krb6@design-reservoir
@@ -5253,6 +5341,18 @@ URL:https://www.curtin.edu.au/jcg/exhibitions/indian-ocean-craft-triennia
  l-australia-2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:55hlsm@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270927
+SUMMARY:London Design Festival 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Announced dates\; confirm with organizer. Twenty-fifth annive
+ rsary edition of London's citywide design program. Detailed 2027 events 
+ and registration remain pending.
+URL:https://londondesignfestival.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:1l5mfva@design-reservoir
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270919
@@ -5941,6 +6041,18 @@ DESCRIPTION:Announced dates\; confirm with organizer. BUET and MIST acade
  tes apply. Authors unable to attend physically may present online at a d
  iscounted rate. General remote access unconfirmed.
 URL:https://icgra.buet.ac.bd/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:rrujuz@design-reservoir
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271206
+SUMMARY:Design Miami 2027
+LOCATION:Miami Beach\, United States
+DESCRIPTION:Announced dates\; confirm with organizer. International colle
+ ctible design fair featuring historical and contemporary furniture\, lig
+ hting\, objects and related professional programs.
+URL:https://www.miamibeachconvention.com/events/design-miami-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:7coeng@design-reservoir
